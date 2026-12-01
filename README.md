@@ -25,7 +25,7 @@
 </p>
 
 <p align="center">
-<img src="cards/activity.svg" width="100%" alt="Section: Activity Contributions per month, Dec 2025 to Nov 2026: 4089 in total. Current streak 12 days, longest 39, 229 active days, busiest day Aug 29, 2026 with 87 contributions. Languages across my repositories: JavaScript 23.0%, HTML 22.2%, TypeScript 15.2%, Dart 13.7%, CSS 11.6%, Python 9.6%, C++ 2.8%, Other 1.8% (bytes of code). Contribution graph for the last year in red: 4089 contributions in the last year, 4743 all time.">
+<img src="cards/activity.svg" width="100%" alt="Section: Activity Contributions per month, Jan 2026 to Dec 2026: 3858 in total. Current streak 0 days, longest 39, 229 active days, busiest day Aug 29, 2026 with 87 contributions. Languages across my repositories: JavaScript 23.0%, HTML 22.2%, TypeScript 15.2%, Dart 13.7%, CSS 11.6%, Python 9.6%, C++ 2.8%, Other 1.8% (bytes of code). Contribution graph for the last year in red: 4089 contributions in the last year, 4743 all time.">
 </p>
 
 <p align="center">
