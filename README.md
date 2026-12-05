@@ -11,11 +11,11 @@
 </p>
 
 <details>
-<summary><picture><img src="cards/wrapped-2026-button-3c18e420.svg" width="96%" alt="2026 Wrapped: my year in code. 3,870 contributions and 217 active days. Click to unwrap."></picture></summary>
+<summary><picture><img src="cards/wrapped-2026-button-45d8403a.svg" width="96%" alt="2026 Wrapped: my year in code. 3,871 contributions and 217 active days. Click to unwrap."></picture></summary>
 <br>
 
 <p align="center">
-<img src="cards/wrapped-2026-d58f6199.svg" width="100%" alt="2026 Wrapped (Jan 1 - Dec 5, 2026): 3,870 contributions, 217 active days of 339, longest streak 39 days, busiest day Aug 29, 2026 with 87, peak month July with 741, favourite day Sundays. Developer type: The Streak Machine.">
+<img src="cards/wrapped-2026-1626903b.svg" width="100%" alt="2026 Wrapped (Jan 1 - Dec 5, 2026): 3,871 contributions, 217 active days of 339, longest streak 39 days, busiest day Aug 29, 2026 with 87, peak month July with 741, favourite day Sundays. Developer type: The Streak Machine.">
 </p>
 
 </details>
