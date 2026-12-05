@@ -206,6 +206,7 @@ ICONS = {  # 24x24 stroke icons
     "globe": '<circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15 15 0 0 1 0 20a15 15 0 0 1 0-20z"/>',
     "linkedin": '<rect x="2" y="2" width="20" height="20" rx="5"/><path d="M8 10v7M8 6.8v.01M12 17v-4a2.5 2.5 0 0 1 5 0v4M12 10v7"/>',
     "pen": '<path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/>',
+    "gift": '<rect x="3" y="9" width="18" height="12" rx="2"/><path d="M12 9v12M3 13h18"/><path d="M12 9C10 5 6.5 4.5 6.5 7S9.5 9 12 9c2.5 0 5.5-.5 5.5-2S14 5 12 9z"/>',
     "arrow": '<path d="M7 17L17 7M8 7h9v9"/>',
     "book": '<path d="M4 19.5V5a2 2 0 0 1 2-2h13v15H6a2 2 0 0 0-2 2z"/><path d="M4 19.5a2 2 0 0 0 2 2h13"/>',
     "fork": '<path d="M6 3v12"/><circle cx="18" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M18 9a9 9 0 0 1-9 9"/>',
@@ -773,9 +774,249 @@ def graph(base: float, data: dict) -> Card:
 
 
 # --------------------------------------------------------------------------- layout + README
+# --------------------------------------------------------------------------- wrapped (year in review)
+WEEKDAYS = ["Mondays", "Tuesdays", "Wednesdays", "Thursdays", "Fridays", "Saturdays", "Sundays"]
+
+
+def year_stats(data: dict) -> dict | None:
+    """Everything the Wrapped cards show, from data["wrapped"] (exact calendar year) or, before the
+    first refresh with it, the last-year calendar filtered to this year."""
+    w = data.get("wrapped") or {}
+    year = int(w.get("year") or (data.get("generated") or dt.date.today().isoformat())[:4])
+    src = w.get("days") or data.get("days") or []
+    days = [(dt.date.fromisoformat(d), n) for d, n in src if d.startswith(f"{year}-")]
+    if not days:
+        return None
+    total = sum(n for _, n in days)
+    best, run, start = (0, None, None), 0, None
+    for d, n in days:
+        if n > 0:
+            start = d if run == 0 else start
+            run += 1
+            if run > best[0]:
+                best = (run, start, d)
+        else:
+            run = 0
+    months, wd = [0] * 12, [0] * 7
+    for d, n in days:
+        months[d.month - 1] += n
+        wd[d.weekday()] += n
+    active = sum(1 for _, n in days if n > 0)
+    peak = max(range(12), key=lambda i: months[i])
+    fav = max(range(7), key=lambda i: wd[i])
+    weekend = (wd[5] + wd[6]) / total if total else 0
+    prev = (data.get("years") or {}).get(str(year - 1))
+
+    langs: dict[str, list] = {}
+    for r in w.get("repos") or []:
+        if r.get("language"):
+            e = langs.setdefault(r["language"], [0, r.get("color")])
+            e[0] += r["commits"]
+    top_lang = max(langs.items(), key=lambda kv: kv[1][0]) if langs else None
+
+    s = dict(year=year, days=days, through=days[-1][0], total=w.get("total") or total, active=active, ndays=len(days),
+             streak=best, months=months, peak=peak, wd=wd, fav=fav, weekend=weekend, prev=prev,
+             busiest=max(days, key=lambda x: x[1]), counts=None, repos=[], lang=top_lang)
+    if "commits" in w:
+        s["counts"] = [("COMMITS", w["commits"]), ("PULL REQUESTS", w["prs"]), ("ISSUES", w["issues"]),
+                       ("NEW REPOS", w["new_repos"])]
+        s["repos"] = sorted(w.get("repos") or [], key=lambda r: -r["commits"])[:4]
+
+    # a light-hearted "developer type", first rule that fits wins
+    if best[0] >= 30:
+        s["type"] = ("THE STREAK MACHINE", f"{best[0]} days in a row without missing one")
+    elif weekend >= 0.35:
+        s["type"] = ("THE WEEKEND WARRIOR", f"{round(weekend * 100)}% of the work landed on weekends")
+    elif total and months[peak] / total >= 0.25:
+        s["type"] = ("THE SPRINTER", f"{round(months[peak] / total * 100)}% of the year happened in {calendar.month_name[peak + 1]}")
+    elif active / len(days) >= 0.6:
+        s["type"] = ("THE DAILY SHIPPER", f"active on {round(active / len(days) * 100)}% of days")
+    else:
+        s["type"] = ("THE STEADY BUILDER", f"{active} active days, one commit at a time")
+    return s
+
+
+def wrapped_button(base: float, s: dict | None) -> Card:
+    """The clickable banner inside <summary>: opening it reveals the full Wrapped card."""
+    year = s["year"] if s else dt.date.today().year
+    desc = (f"{year} Wrapped: my year in code. {s['total']:,} contributions and {s['active']} active days. Click to unwrap."
+            if s else f"{year} Wrapped: my year in code. Click to unwrap.")
+    c = Card(f"wrapped-{year}-button", 900, 120, f"{year} Wrapped", desc, base)
+    c.defs.append(f'<linearGradient id="wg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="{P["deep"]}" stop-opacity=".55"/>'
+                  f'<stop offset=".55" stop-color="{P["deep"]}" stop-opacity=".12"/><stop offset="1" stop-color="{P["deep"]}" stop-opacity="0"/></linearGradient>')
+    c.frame(20)
+    c.add('<rect width="900" height="120" fill="url(#wg)"/>')
+    # gift box
+    c.add(f'<g {c.at("pop", 0.1)}><rect x="34" y="26" width="68" height="68" rx="18" fill="{P["brand"]}"/>'
+          f'{icon("gift", 46, 38, 44, "#FFFFFF", 2.2)}</g>')
+    c.add(c.smil(f'<circle cx="68" cy="60" r="34" fill="none" stroke="{P["brand"]}" stroke-width="2" opacity="0">'
+                 f'<animate attributeName="r" values="34;50" dur="2.4s" begin="{c.base + 1:.2f}s" repeatCount="indefinite"/>'
+                 f'<animate attributeName="opacity" values=".7;0" dur="2.4s" begin="{c.base + 1:.2f}s" repeatCount="indefinite"/></circle>'))
+    c.text("jb7", f"// {year} WRAPPED", 124, 50, 14, P["brand"], ls=2, anim="up", off=0.15)
+    c.text("sg7", "Unwrap my year in code", 124, 86, 30, P["text"], anim="up", off=0.25)
+    if s:
+        c.text("sg7", f"{s['total']:,}", 760, 62, 34, P["text"], anchor="end", anim="up", off=0.35)
+        c.text("jb5", "CONTRIBUTIONS", 760, 84, 11.5, P["mute"], anchor="end", ls=1, anim="up", off=0.4)
+    c.add(f'<g {c.at("pop", 0.5)}><circle cx="822" cy="60" r="24" fill="{P["surf2"]}" stroke="{P["brand"]}" stroke-width="2"/>'
+          f'<path d="M812 56l10 10 10-10" fill="none" stroke="{P["text"]}" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></g>')
+    c.add(c.smil(f'<g><animateTransform attributeName="transform" type="translate" values="0 0;0 4;0 0" dur="1.6s" begin="{c.base + 1:.2f}s" repeatCount="indefinite"/>'
+                 f'<circle cx="822" cy="60" r="24" fill="none" stroke="{P["glow"]}" stroke-width="1" opacity=".5"/></g>'))
+    return c
+
+
+def wrapped_card(base: float, s: dict | None, data: dict) -> Card:
+    if not s:
+        c = Card("wrapped-empty", 900, 140, "Wrapped", "Wrapped appears after the first data refresh.", base)
+        c.frame()
+        c.text("sg5", "Wrapped appears after the next data refresh.", 40, 78, 20, P["mute"])
+        return c
+    y0, yr = s["year"], s["year"]
+    thru = s["through"]
+    full_year = thru >= dt.date(yr, 12, 31)
+    span = f"JAN 1 - DEC 31, {yr}" if full_year else f"JAN 1 - {calendar.month_abbr[thru.month].upper()} {thru.day}, {yr}"
+    st_len, st_a, st_b = s["streak"]
+    bd, bn = s["busiest"]
+    peak = s["peak"]
+    desc = (f"{yr} Wrapped ({span.title()}): {s['total']:,} contributions, {s['active']} active days of {s['ndays']}, "
+            f"longest streak {st_len} days, busiest day {fmt_date(bd)} with {bn}, peak month {calendar.month_name[peak + 1]} "
+            f"with {s['months'][peak]:,}, favourite day {WEEKDAYS[s['fav']]}. Developer type: {s['type'][0].title()}.")
+    has_counts = bool(s["counts"])
+    H = 1112 + (136 if has_counts else 0)  # sections below are laid out top-down to fit exactly
+    c = Card(f"wrapped-{yr}", 900, H, f"{yr} Wrapped", desc, base)
+    c.defs.append(f'<linearGradient id="wh" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="{P["deep"]}" stop-opacity=".35"/>'
+                  f'<stop offset="1" stop-color="{P["deep"]}" stop-opacity="0"/></linearGradient>')
+    c.frame()
+    c.add(f'<rect width="900" height="300" fill="url(#wh)"/>')
+
+    # ---- 1. headline number
+    c.text("jb7", f"// {yr} WRAPPED", 40, 56, 15, P["brand"], ls=2, anim="up", off=0.1)
+    c.text("jb5", span, 860, 56, 13, P["dim"], anchor="end", ls=1, anim="fade", off=0.15)
+    c.text("sg5", "This year I made", 40, 108, 22, P["mute"], anim="up", off=0.2)
+    big = f"{s['total']:,}"
+    c.text("sg7", big, 36, 196, 96, P["text"], anim="up", off=0.3)
+    c.text("sg7", "contributions", 40, 234, 28, P["brand"], anim="up", off=0.4)
+    per_day = s["total"] / max(1, s["ndays"])
+    line = f"That's about {per_day:.1f} a day"
+    if s["prev"]:
+        ratio = s["total"] / s["prev"]
+        line += f", {ratio:.1f}x my {yr - 1} total ({s['prev']:,})." if ratio >= 1.15 else f". {yr - 1}: {s['prev']:,}."
+    else:
+        line += "."
+    c.text("sg5", line, 40, 272, 18, P["soft"], anim="up", off=0.5)
+
+    # ---- developer type badge (right side of the headline)
+    t_name, t_why = s["type"]
+    nl, wl = wrap("sg7", t_name, 22, 216, 2), wrap("sg5", t_why, 13.5, 216, 2)
+    bh = 66 + len(nl) * 26 + len(wl) * 18
+    c.add(f'<g {c.at("pop", 0.7)}><rect x="604" y="84" width="256" height="{bh}" rx="18" fill="{P["surf2"]}" stroke="{P["brand"]}" stroke-width="2"/>'
+          f'<rect x="624" y="85" width="44" height="3" rx="1.5" fill="{P["brand"]}"/></g>')
+    c.text("jb5", "DEVELOPER TYPE", 624, 114, 11.5, P["mute"], ls=1.5, anim="fade", off=0.8)
+    for k, ln in enumerate(nl):
+        c.text("sg7", ln, 624, 146 + k * 26, 22, P["text"], anim="up", off=0.85 + k * 0.05)
+    for k, ln in enumerate(wl):
+        c.text("sg5", ln, 624, 146 + len(nl) * 26 + 4 + k * 18, 13.5, P["mute"], anim="fade", off=0.95)
+
+    y = 312
+
+    # ---- 2. what kind of contributions (needs the yearly query)
+    def tiles(items, y, o):
+        for k, (label, val, sub) in enumerate(items):
+            x = 40 + k * 207
+            c.add(f'<g {c.at("up", o + k * 0.08)}><rect x="{x}" y="{y}" width="195" height="108" rx="16" fill="{P["surf2"]}" stroke="{P["line"]}" stroke-width="2"/>'
+                  f'<rect x="{x + 16}" y="{y + 1}" width="40" height="3" rx="1.5" fill="{P["brand"]}"/></g>')
+            c.text("jb5", label, x + 16, y + 30, 11.5, P["mute"], ls=1, anim="up", off=o + 0.04 + k * 0.08)
+            c.text("sg7", val, x + 16, y + 74, fit("sg7", clean("sg7", val), 36, 165, 20), P["text"], anim="up", off=o + 0.08 + k * 0.08)
+            if sub:
+                c.text("jb5", sub, x + 16, y + 95, 11.5, P["dim"], anim="up", off=o + 0.1 + k * 0.08)
+
+    if has_counts:
+        tiles([(lab, f"{v:,}", None) for lab, v in s["counts"]], y, 1.0)
+        y += 136
+    pct = round(s["active"] / s["ndays"] * 100)
+    st_sub = f"{calendar.month_abbr[st_a.month]} {st_a.day} - {calendar.month_abbr[st_b.month]} {st_b.day}" if st_a else "days"
+    tiles([("ACTIVE DAYS", str(s["active"]), f"{pct}% of {s['ndays']} days"),
+           ("LONGEST STREAK", f"{st_len} days", st_sub),
+           ("BUSIEST DAY", str(bn), fmt_date(bd)),
+           ("PEAK MONTH", calendar.month_abbr[peak + 1], f"{s['months'][peak]:,} contributions")], y, 1.2)
+    y += 150
+
+    # ---- 3. month by month
+    c.add(f'<rect x="40" y="{y}" width="820" height="1" fill="{P["line"]}"/>')
+    y += 44
+    c.text("jb5", "// MONTH BY MONTH", 40, y, 14, P["brand"], ls=2, anim="up", off=1.4)
+    c.text("sg5", f"{calendar.month_name[peak + 1]} was the peak.", 860, y, 15, P["mute"], anchor="end", anim="fade", off=1.45)
+    top_y, base_y = y + 34, y + 190
+    mx = max(s["months"]) or 1
+    bw_, gap = 52, 17.45
+    for i, v in enumerate(s["months"]):
+        x = 40 + i * (bw_ + gap)
+        future = dt.date(yr, i + 1, 1) > thru
+        h = 3 if future else max(4, (base_y - top_y) * v / mx)
+        fill = P["surf2"] if future else P["brand"] if i == peak else P["deep"]
+        c.add(f'<rect {c.at("grow", 1.5 + i * 0.05)} x="{x:.1f}" y="{base_y - h:.1f}" width="{bw_}" height="{h:.1f}" rx="7" fill="{fill}"/>')
+        if not future and v:
+            c.text("jb5", f"{v:,}", x + bw_ / 2, base_y - h - 9, 12, P["text"] if i == peak else P["mute"], anchor="middle", anim="fade", off=1.9 + i * 0.04)
+        c.text("jb5", calendar.month_abbr[i + 1].upper(), x + bw_ / 2, base_y + 22, 12, P["dim"], anchor="middle", ls=0.5, anim="fade", off=1.6 + i * 0.03)
+    y = base_y + 52
+
+    # ---- 4. favourite weekday + top repos / language
+    c.add(f'<rect x="40" y="{y}" width="820" height="1" fill="{P["line"]}"/>')
+    y += 44
+    c.text("jb5", "// FAVOURITE DAY", 40, y, 14, P["brand"], ls=2, anim="up", off=2.0)
+    c.text("sg7", f"I code most on {WEEKDAYS[s['fav']]}", 40, y + 38, 24, P["text"], anim="up", off=2.05)
+    wmax = max(s["wd"]) or 1
+    wb_top, wb_base = y + 62, y + 172
+    for i, v in enumerate(s["wd"]):
+        x = 40 + i * 52
+        h = max(4, (wb_base - wb_top) * v / wmax)
+        c.add(f'<rect {c.at("grow", 2.1 + i * 0.05)} x="{x}" y="{wb_base - h:.1f}" width="36" height="{h:.1f}" rx="6" fill="{P["brand"] if i == s["fav"] else P["deep"]}"/>')
+        c.text("jb5", "MTWTFSS"[i], x + 18, wb_base + 22, 12, P["text"] if i == s["fav"] else P["dim"], anchor="middle", anim="fade", off=2.2)
+    c.text("jb5", f"WEEKENDS: {round(s['weekend'] * 100)}% OF THE WORK", 40, wb_base + 50, 11.5, P["mute"], ls=1, anim="fade", off=2.3)
+
+    rx = 440
+    if s["repos"]:
+        c.text("jb5", "// WHERE THE COMMITS WENT", rx, y, 14, P["brand"], ls=2, anim="up", off=2.0)
+        rmax = s["repos"][0]["commits"] or 1
+        for k, r in enumerate(s["repos"]):
+            ry = y + 36 + k * 44
+            name = r["name"] or "a private repo"
+            c.text("sg5", name if len(name) <= 34 else name[:33] + "...", rx, ry, 15, P["text"] if r["name"] else P["mute"], anim="up", off=2.1 + k * 0.06)
+            c.text("jb5", f"{r['commits']:,}", 860, ry, 13, P["mute"], anchor="end", anim="fade", off=2.15 + k * 0.06)
+            c.add(f'<rect x="{rx}" y="{ry + 9}" width="420" height="6" rx="3" fill="{P["surf2"]}"/>'
+                  f'<rect {c.at("sweep", 2.2 + k * 0.06)} x="{rx}" y="{ry + 9}" width="{max(6, 420 * r["commits"] / rmax):.1f}" height="6" rx="3" fill="{P["brand"] if k == 0 else P["deep"]}"/>')
+        if s["lang"]:
+            ln, (cm, col) = s["lang"]
+            c.text("jb5", "TOP LANGUAGE BY COMMITS", rx, y + 214, 11.5, P["mute"], ls=1, anim="fade", off=2.4)
+            col = col if col and len(col) == 7 else P["brand"]
+            c.add(f'<circle {c.at("pop", 2.45)} cx="{rx + 7}" cy="{y + 237}" r="7" fill="{col}"/>')
+            c.text("sg7", ln, rx + 24, y + 244, 22, P["text"], anim="up", off=2.45)
+    else:
+        rows, basis = lang_shares(data)
+        c.text("jb5", "// MOST-WRITTEN LANGUAGES", rx, y, 14, P["brand"], ls=2, anim="up", off=2.0)
+        for k, (ln, sh) in enumerate(rows[:4]):
+            ry = y + 36 + k * 44
+            c.text("sg5", ln, rx, ry, 15, P["text"], anim="up", off=2.1 + k * 0.06)
+            c.text("jb5", f"{sh * 100:.1f}%", 860, ry, 13, P["mute"], anchor="end", anim="fade", off=2.15 + k * 0.06)
+            c.add(f'<rect x="{rx}" y="{ry + 9}" width="420" height="6" rx="3" fill="{P["surf2"]}"/>'
+                  f'<rect {c.at("sweep", 2.2 + k * 0.06)} x="{rx}" y="{ry + 9}" width="{max(6, 420 * sh / rows[0][1]):.1f}" height="6" rx="3" fill="{P["brand"] if k == 0 else P["deep"]}"/>')
+        c.text("jb5", f"ALL REPOS, {basis.upper()}", rx, y + 214, 11.5, P["dim"], ls=1, anim="fade", off=2.4)
+
+    # ---- footer
+    c.add(f'<rect x="40" y="{H - 62}" width="820" height="1" fill="{P["line"]}"/>')
+    c.text("jb5", f"GITHUB WRAPPED {yr} - @{GITHUB_USER}", 40, H - 30, 12, P["dim"], ls=1, anim="fade", off=2.5)
+    c.text("jb5", "FROM GITHUB DATA - REFRESHED DAILY", 860, H - 30, 12, P["dim"], anchor="end", ls=1, anim="fade", off=2.5)
+    return c
+
+
 def readme(rows: list) -> str:
     out = ["<!-- Generated by scripts/render_cards.py (daily workflow). Edit the layout in main() there, not this file. -->"]
     for row in rows:
+        if isinstance(row, dict):  # collapsible block: the summary card toggles it (a <picture> is not turned into a link)
+            b = row["summary"]
+            inner = readme(row["rows"]).split("\n", 1)[1].strip()
+            out.append(f'<details>\n<summary><picture><img src="cards/{b.name}.svg" width="96%" '
+                       f'alt="{html.escape(b.desc, quote=True)}"></picture></summary>\n<br>\n\n{inner}\n\n</details>')
+            continue
         items = []
         for card, href, width in row:
             img = f'<img src="cards/{card.name}.svg" width="{width}" alt="{html.escape(card.desc, quote=True)}">'
@@ -804,6 +1045,10 @@ def main() -> None:
     one(hero(base()))
     rows.append([(tile(i, base(i)), TILES[i][5], "32.5%") for i in range(len(TILES))]); n[0] += 1
 
+    ys = year_stats(data)  # "<year> Wrapped": collapsed by default, the banner opens it
+    btn = wrapped_button(base(), ys); n[0] += 1
+    rows.append({"summary": btn, "rows": [[(wrapped_card(0.1, ys, data), None, "100%")]]})
+
     # About + tech stack + the "Pinned projects" heading share one file (nothing in them is a link)
     strip("intro", [lambda: section(1, "// 01", "About", base()), lambda: about(base()), lambda: skills(base()),
                     lambda: section(2, "// 02", "Pinned projects", base())])
@@ -824,7 +1069,15 @@ def main() -> None:
             rows.append([(c, href, "49.5%") for c, href in cells[r:r + 2]]); n[0] += 1
     one(footer(base()), "https://sourav.com.bd")
 
-    cards = [c for row in rows for c, _, _ in row]  # files to write (a Strip is one file)
+    def flat(rs):
+        for row in rs:
+            if isinstance(row, dict):
+                yield row["summary"]
+                yield from flat(row["rows"])
+            else:
+                yield from (c for c, _, _ in row)
+
+    cards = list(flat(rows))  # files to write (a Strip is one file)
     OUT.mkdir(parents=True, exist_ok=True)
     keep = {f"{c.name}.svg" for c in cards}
     for old in OUT.glob("*.svg"):  # drop cards that no longer exist (e.g. fewer pinned repos)
@@ -839,7 +1092,7 @@ def main() -> None:
         body = "".join(
             "<div style='display:flex;justify-content:center;gap:1%;margin-bottom:14px'>"
             + "".join(f"<img src='{c.name}.svg' style='width:{w}'>" for c, _, w in row) + "</div>"
-            for row in rows)
+            for row in [r for x in rows for r in ([[(x["summary"], None, "96%")]] + x["rows"] if isinstance(x, dict) else [x])])
         (OUT / "preview.html").write_text(
             "<!doctype html><meta charset=utf-8><title>README preview</title>"
             f"<body style='background:#0d1117;margin:0;padding:24px'><main style='width:830px;margin:auto;font-size:0'>{body}</main>",

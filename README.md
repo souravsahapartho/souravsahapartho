@@ -10,6 +10,16 @@
 <a href="https://blog.sourav.com.bd"><img src="cards/tile-blog.svg" width="32.5%" alt="Writing: TechTalk with Sourav. Tech, AI and digital growth."></a>
 </p>
 
+<details>
+<summary><picture><img src="cards/wrapped-2026-button.svg" width="96%" alt="2026 Wrapped: my year in code. 3,858 contributions and 216 active days. Click to unwrap."></picture></summary>
+<br>
+
+<p align="center">
+<img src="cards/wrapped-2026.svg" width="100%" alt="2026 Wrapped (Jan 1 - Dec 5, 2026): 3,858 contributions, 216 active days of 339, longest streak 39 days, busiest day Aug 29, 2026 with 87, peak month July with 741, favourite day Sundays. Developer type: The Streak Machine.">
+</p>
+
+</details>
+
 <p align="center">
 <img src="cards/intro.svg" width="100%" alt="Section: About About me. CSE student at UIU, Dhaka. I build full-stack web apps with Node.js, Express and MySQL, and Android apps with Flutter. Most of what I ship serves the UIU community. I also write about tech at TechTalk with Sourav. B.Sc. in CSE, United International University, Dhaka, Bangladesh · Ongoing. Tech stack: JavaScript, Node.js, Express, Flutter, MySQL, C, C++, Java, HTML, CSS. Section: Pinned projects">
 </p>

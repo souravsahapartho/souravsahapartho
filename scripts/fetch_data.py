@@ -125,6 +125,35 @@ def pinned():
     return {"pinned": items}
 
 
+def wrapped():
+    """Year-in-review numbers for the "Wrapped" card: Jan 1 of WRAP_YEAR (default: this year) to now."""
+    year = int(os.environ.get("WRAP_YEAR") or dt.date.today().year)
+    now = dt.datetime.now(dt.timezone.utc)
+    end = min(dt.datetime(year, 12, 31, 23, 59, 59, tzinfo=dt.timezone.utc), now)
+    q = """query($login: String!, $from: DateTime!, $to: DateTime!) { user(login: $login) {
+      contributionsCollection(from: $from, to: $to) {
+        totalCommitContributions totalPullRequestContributions totalIssueContributions
+        totalPullRequestReviewContributions totalRepositoryContributions restrictedContributionsCount
+        commitContributionsByRepository(maxRepositories: 25) {
+          repository { name isPrivate primaryLanguage { name color } } contributions { totalCount } }
+        contributionCalendar { totalContributions weeks { contributionDays { date contributionCount } } } } } }"""
+    cc = gql(q, {"login": LOGIN, "from": f"{year}-01-01T00:00:00Z", "to": end.strftime("%Y-%m-%dT%H:%M:%SZ")})["user"]["contributionsCollection"]
+    cal = cc["contributionCalendar"]
+    days = sorted((x["date"], x["contributionCount"]) for w in cal["weeks"] for x in w["contributionDays"]
+                  if x["date"].startswith(f"{year}-"))
+    repos = []
+    for r in cc["commitContributionsByRepository"]:
+        repo, lang = r["repository"], r["repository"].get("primaryLanguage") or {}
+        repos.append({"name": None if repo["isPrivate"] else repo["name"], "private": repo["isPrivate"],
+                      "language": lang.get("name"), "color": lang.get("color"), "commits": r["contributions"]["totalCount"]})
+    return {"wrapped": {
+        "year": year, "through": end.strftime("%Y-%m-%d"), "total": cal["totalContributions"],
+        "commits": cc["totalCommitContributions"], "prs": cc["totalPullRequestContributions"],
+        "issues": cc["totalIssueContributions"], "reviews": cc["totalPullRequestReviewContributions"],
+        "new_repos": cc["totalRepositoryContributions"], "private": cc["restrictedContributionsCount"],
+        "repos": repos, "days": [list(d) for d in days]}}
+
+
 def articles():
     root = ET.fromstring(call(FEED, auth=False))
     items = []
@@ -174,7 +203,7 @@ def main():
     data.update(calendar())  # required: any failure aborts and keeps the old file
     data["login"] = LOGIN
     data["generated"] = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d")
-    for label, fn in (("repos", repos), ("years", years), ("pinned", pinned), ("articles", articles)):
+    for label, fn in (("repos", repos), ("years", years), ("pinned", pinned), ("wrapped", wrapped), ("articles", articles)):
         try:
             data.update(fn())
         except Exception as exc:
