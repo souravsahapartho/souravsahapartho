@@ -845,7 +845,8 @@ def wrapped_button(base: float, s: dict | None) -> Card:
     year = s["year"] if s else dt.date.today().year
     desc = (f"{year} Wrapped: my year in code. {s['total']:,} contributions and {s['active']} active days. Click to unwrap."
             if s else f"{year} Wrapped: my year in code. Click to unwrap.")
-    c = Card(f"wrapped-{year}-button", 900, 120, f"{year} Wrapped", desc, base)
+    tag = hashlib.sha1(desc.encode()).hexdigest()[:8]
+    c = Card(f"wrapped-{year}-button-{tag}", 900, 120, f"{year} Wrapped", desc, base)
     c.defs.append(f'<linearGradient id="wg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="{P["deep"]}" stop-opacity=".55"/>'
                   f'<stop offset=".55" stop-color="{P["deep"]}" stop-opacity=".12"/><stop offset="1" stop-color="{P["deep"]}" stop-opacity="0"/></linearGradient>')
     c.frame(20)
@@ -886,7 +887,9 @@ def wrapped_card(base: float, s: dict | None, data: dict) -> Card:
             f"with {s['months'][peak]:,}, favourite day {WEEKDAYS[s['fav']]}. Developer type: {s['type'][0].title()}.")
     has_counts = bool(s["counts"])
     H = 1112 + (136 if has_counts else 0)  # sections below are laid out top-down to fit exactly
-    c = Card(f"wrapped-{yr}", 900, H, f"{yr} Wrapped", desc, base)
+    # content hash in the file name: new numbers get a new URL, so GitHub's image cache never shows stale ones
+    tag = hashlib.sha1(json.dumps([desc, s["counts"], s["repos"], s["lang"]], default=str).encode()).hexdigest()[:8]
+    c = Card(f"wrapped-{yr}-{tag}", 900, H, f"{yr} Wrapped", desc, base)
     c.defs.append(f'<linearGradient id="wh" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="{P["deep"]}" stop-opacity=".35"/>'
                   f'<stop offset="1" stop-color="{P["deep"]}" stop-opacity="0"/></linearGradient>')
     c.frame()
