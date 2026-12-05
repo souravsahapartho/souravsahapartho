@@ -1263,9 +1263,9 @@ def articles_more_m(i: int, base: float) -> Card:
 PHONE = "(max-width: 600px)"
 
 
-def pic(card, mcard, width: str) -> str:
+def pic(card, mcard, width: str, extra: str = "") -> str:
     src = f'<source media="{PHONE}" srcset="cards/{mcard.name}.svg">\n' if mcard else ""
-    return (f'<picture>\n{src}<img src="cards/{card.name}.svg" width="{width}" '
+    return (f'<picture>\n{src}<img src="cards/{card.name}.svg" width="{width}"{extra} '
             f'alt="{html.escape(card.desc, quote=True)}">\n</picture>')
 
 
@@ -1276,7 +1276,8 @@ def readme(rows: list) -> str:
         if isinstance(row, dict):  # collapsible block; GitHub's arrow beside the banner flips between open and closed
             b, mb = row["summary"]
             inner = readme(row["rows"]).split("\n", 1)[1].strip()
-            out.append(f'<details>\n<summary>{pic(b, mb, "94%")}</summary>\n<br>\n\n{inner}\n\n</details>')
+            top = pic(b, mb, "94%", ' align="middle"')  # centres the open/closed arrow on the banner
+            out.append(f'<details>\n<summary>{top}</summary>\n<br>\n\n{inner}\n\n</details>')
             continue
         items = []
         for card, mcard, href, width in row:

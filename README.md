@@ -17,7 +17,7 @@
 <details>
 <summary><picture>
 <source media="(max-width: 600px)" srcset="cards/wrapped-2026-button-73ba81cf-m.svg">
-<img src="cards/wrapped-2026-button-648076a4.svg" width="94%" alt="2026 Wrapped: my year in code. 3,873 contributions. Click to open or close.">
+<img src="cards/wrapped-2026-button-648076a4.svg" width="94%" align="middle" alt="2026 Wrapped: my year in code. 3,873 contributions. Click to open or close.">
 </picture></summary>
 <br>
 
