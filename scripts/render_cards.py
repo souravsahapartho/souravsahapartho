@@ -820,7 +820,11 @@ def year_stats(data: dict) -> dict | None:
     if "commits" in w:
         s["counts"] = [("COMMITS", w["commits"]), ("PULL REQUESTS", w["prs"]), ("ISSUES", w["issues"]),
                        ("NEW REPOS", w["new_repos"])]
-        s["repos"] = sorted(w.get("repos") or [], key=lambda r: -r["commits"])[:4]
+        pub = [r for r in w.get("repos") or [] if r.get("name")]
+        priv = [r for r in w.get("repos") or [] if not r.get("name")]
+        if priv:  # private repos stay anonymous: one combined row
+            pub.append({"name": None, "commits": sum(r["commits"] for r in priv), "count": len(priv)})
+        s["repos"] = sorted(pub, key=lambda r: -r["commits"])[:4]
 
     # a light-hearted "developer type", first rule that fits wins
     if best[0] >= 30:
@@ -979,7 +983,7 @@ def wrapped_card(base: float, s: dict | None, data: dict) -> Card:
         rmax = s["repos"][0]["commits"] or 1
         for k, r in enumerate(s["repos"]):
             ry = y + 36 + k * 44
-            name = r["name"] or "a private repo"
+            name = r["name"] or (f"{r['count']} private repos" if r.get("count", 1) > 1 else "a private repo")
             c.text("sg5", name if len(name) <= 34 else name[:33] + "...", rx, ry, 15, P["text"] if r["name"] else P["mute"], anim="up", off=2.1 + k * 0.06)
             c.text("jb5", f"{r['commits']:,}", 860, ry, 13, P["mute"], anchor="end", anim="fade", off=2.15 + k * 0.06)
             c.add(f'<rect x="{rx}" y="{ry + 9}" width="420" height="6" rx="3" fill="{P["surf2"]}"/>'
