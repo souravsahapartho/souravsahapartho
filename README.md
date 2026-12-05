@@ -11,11 +11,11 @@
 </p>
 
 <details>
-<summary><picture><img src="cards/wrapped-2026-button.svg" width="96%" alt="2026 Wrapped: my year in code. 3,858 contributions and 216 active days. Click to unwrap."></picture></summary>
+<summary><picture><img src="cards/wrapped-2026-button.svg" width="96%" alt="2026 Wrapped: my year in code. 3,870 contributions and 217 active days. Click to unwrap."></picture></summary>
 <br>
 
 <p align="center">
-<img src="cards/wrapped-2026.svg" width="100%" alt="2026 Wrapped (Jan 1 - Dec 5, 2026): 3,858 contributions, 216 active days of 339, longest streak 39 days, busiest day Aug 29, 2026 with 87, peak month July with 741, favourite day Sundays. Developer type: The Streak Machine.">
+<img src="cards/wrapped-2026.svg" width="100%" alt="2026 Wrapped (Jan 1 - Dec 5, 2026): 3,870 contributions, 217 active days of 339, longest streak 39 days, busiest day Aug 29, 2026 with 87, peak month July with 741, favourite day Sundays. Developer type: The Streak Machine.">
 </p>
 
 </details>
@@ -35,7 +35,7 @@
 </p>
 
 <p align="center">
-<img src="cards/activity.svg" width="100%" alt="Section: Activity Contributions per month, Jan 2026 to Dec 2026: 3858 in total. Current streak 0 days, longest 39, 229 active days, busiest day Aug 29, 2026 with 87 contributions. Languages across my repositories: JavaScript 23.0%, HTML 22.2%, TypeScript 15.2%, Dart 13.7%, CSS 11.6%, Python 9.6%, C++ 2.8%, Other 1.8% (bytes of code). Contribution graph for the last year in red: 4089 contributions in the last year, 4743 all time.">
+<img src="cards/activity.svg" width="100%" alt="Section: Activity Contributions per month, Jan 2026 to Dec 2026: 3870 in total. Current streak 1 days, longest 39, 230 active days, busiest day Aug 29, 2026 with 87 contributions. Languages across my repositories: JavaScript 23.0%, HTML 22.5%, TypeScript 15.1%, Dart 13.6%, CSS 11.6%, Python 9.6%, C++ 2.8%, Other 1.8% (bytes of code). Contribution graph for the last year in red: 4101 contributions in the last year, 4755 all time.">
 </p>
 
 <p align="center">
