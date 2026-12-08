@@ -16,15 +16,15 @@
 
 <details>
 <summary><picture>
-<source media="(max-width: 600px)" srcset="cards/wrapped-2026-button-570b3db2-m.svg">
-<img src="cards/wrapped-2026-button-10c7d20d.svg" width="94%" align="middle" alt="2026 Wrapped: my year in code. 4,107 contributions. Click to open or close.">
+<source media="(max-width: 600px)" srcset="cards/wrapped-2026-button-41db8e76-m.svg">
+<img src="cards/wrapped-2026-button-59b6d757.svg" width="94%" align="middle" alt="2026 Wrapped: my year in code. 4,137 contributions. Click to open or close.">
 </picture></summary>
 <br>
 
 <p align="center">
 <picture>
-<source media="(max-width: 600px)" srcset="cards/wrapped-2026-48e35496-m.svg">
-<img src="cards/wrapped-2026-27cc111d.svg" width="100%" alt="2026 Wrapped (Jan 1 - Dec 7, 2026): 4,107 contributions, 223 active days, longest streak 39 days, peak month July with 741, busiest day Aug 29, 2026 with 87. Developer type: The Streak Machine.">
+<source media="(max-width: 600px)" srcset="cards/wrapped-2026-152b693a-m.svg">
+<img src="cards/wrapped-2026-0cd06e37.svg" width="100%" alt="2026 Wrapped (Jan 1 - Dec 8, 2026): 4,137 contributions, 224 active days, longest streak 39 days, peak month July with 741, busiest day Aug 29, 2026 with 87. Developer type: The Streak Machine.">
 </picture>
 </p>
 
@@ -62,7 +62,7 @@
 <p align="center">
 <picture>
 <source media="(max-width: 600px)" srcset="cards/activity-m.svg">
-<img src="cards/activity.svg" width="100%" alt="Section: Activity Contributions per month, Jan 2026 to Dec 2026: 4107 in total. Current streak 3 days, longest 39, 236 active days, busiest day Aug 29, 2026 with 87 contributions. Languages across my repositories: JavaScript 22.9%, HTML 22.4%, TypeScript 15.0%, Dart 13.5%, CSS 11.5%, Python 9.9%, C++ 2.8%, Other 1.8% (bytes of code). Contribution graph for the last year in red: 4338 contributions in the last year, 4992 all time.">
+<img src="cards/activity.svg" width="100%" alt="Section: Activity Contributions per month, Jan 2026 to Dec 2026: 4137 in total. Current streak 4 days, longest 39, 237 active days, busiest day Aug 29, 2026 with 87 contributions. Languages across my repositories: JavaScript 22.9%, HTML 22.4%, TypeScript 15.0%, Dart 13.5%, CSS 11.5%, Python 9.9%, C++ 2.8%, Other 1.8% (bytes of code). Contribution graph for the last year in red: 4368 contributions in the last year, 5022 all time.">
 </picture>
 </p>
 
@@ -74,31 +74,31 @@
 </p>
 
 <p align="center">
-<a href="https://blog.sourav.com.bd/article/gemini-omni-google-flow"><picture>
+<a href="https://blog.sourav.com.bd/article/ai-found-encryption-flaws"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-1-m.svg">
-<img src="cards/art-1.svg" width="49.5%" alt="Article: Gemini Omni and Google Flow: The Future of AI-Powered Content Creation, May 29, 2026">
+<img src="cards/art-1.svg" width="49.5%" alt="Article: AI Found Encryption Flaws: What It Means for You, Dec 8, 2026">
+</picture></a>
+<a href="https://blog.sourav.com.bd/article/uk-social-media-ban-under-16s"><picture>
+<source media="(max-width: 600px)" srcset="cards/art-2-m.svg">
+<img src="cards/art-2.svg" width="49.5%" alt="Article: UK Social Media Ban for Under-16s: What Changes on 26 May 2027, Dec 8, 2026">
+</picture></a>
+</p>
+
+<p align="center">
+<a href="https://blog.sourav.com.bd/article/gemini-omni-google-flow"><picture>
+<source media="(max-width: 600px)" srcset="cards/art-3-m.svg">
+<img src="cards/art-3.svg" width="49.5%" alt="Article: Gemini Omni and Google Flow: The Future of AI-Powered Content Creation, May 29, 2026">
 </picture></a>
 <a href="https://blog.sourav.com.bd/article/instagram-instants"><picture>
-<source media="(max-width: 600px)" srcset="cards/art-2-m.svg">
-<img src="cards/art-2.svg" width="49.5%" alt="Article: Instagram Instants Is Here — But Users Are Still Trying to Figure Out Why, May 25, 2026">
+<source media="(max-width: 600px)" srcset="cards/art-4-m.svg">
+<img src="cards/art-4.svg" width="49.5%" alt="Article: Instagram Instants Is Here — But Users Are Still Trying to Figure Out Why, May 25, 2026">
 </picture></a>
 </p>
 
 <p align="center">
 <a href="https://blog.sourav.com.bd/article/claude-ai-2026"><picture>
-<source media="(max-width: 600px)" srcset="cards/art-3-m.svg">
-<img src="cards/art-3.svg" width="49.5%" alt="Article: Why Developers and Power Users Are Switching to Claude in 2026, May 20, 2026">
-</picture></a>
-<a href="https://blog.sourav.com.bd/article/ip-phone"><picture>
-<source media="(max-width: 600px)" srcset="cards/art-4-m.svg">
-<img src="cards/art-4.svg" width="49.5%" alt="Article: IP Phone Systems Drive Global Shift Toward Cloud-Based Business Communication, Feb 28, 2026">
-</picture></a>
-</p>
-
-<p align="center">
-<a href="https://blog.sourav.com.bd/article/how-to-buy-bitcoin"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-5-m.svg">
-<img src="cards/art-5.svg" width="49.5%" alt="Article: How to Buy Bitcoin: A Beginner&#x27;s Guide, Feb 27, 2026">
+<img src="cards/art-5.svg" width="49.5%" alt="Article: Why Developers and Power Users Are Switching to Claude in 2026, May 20, 2026">
 </picture></a>
 <a href="https://blog.sourav.com.bd"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-6-m.svg">
