@@ -181,19 +181,26 @@ def write(data):
 
 
 def sync_pins():
-    """--pins-only: rewrite just the pinned list, and tell the workflow whether it changed."""
+    """--pins-only: refresh just the pinned list and the latest articles, and tell the workflow whether anything changed."""
     if not TOKEN:
         sys.exit("GH_TOKEN is required")
     data = json.loads(OUT.read_text(encoding="utf-8"))
-    fresh = pinned()["pinned"]
-    changed = fresh != data.get("pinned")
+    changed, names = False, []
+    for key, fn in (("pinned", pinned), ("articles", articles)):
+        try:
+            fresh = fn()[key]
+        except Exception as exc:  # one source being down must not block the other
+            print(f"warning: {key} not refreshed: {exc}", file=sys.stderr)
+            continue
+        if fresh != data.get(key):
+            data[key], changed = fresh, True
+            names.append(key)
     if changed:
-        data["pinned"] = fresh
         write(data)
     if os.environ.get("GITHUB_OUTPUT"):
         with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as fh:
             fh.write(f"changed={str(changed).lower()}" + chr(10))
-    print(("pins changed: " if changed else "pins unchanged: ") + ", ".join(p["name"] for p in fresh))
+    print("changed: " + ", ".join(names) if changed else "unchanged: pins and articles")
 
 
 def main():

@@ -1,7 +1,7 @@
-name: Sync pinned repos
+name: Sync pinned repos and articles
 
-# GitHub sends no event when pins change, so this polls. It only renders and commits when they differ.
-# For an immediate update: Actions -> "Sync pinned repos" -> Run workflow.
+# GitHub sends no event when pins change (and the blog has no push hook), so this polls pins and the blog feed. It only renders and commits when they differ.
+# For an immediate update: Actions -> "Sync pinned repos and articles" -> Run workflow.
 on:
   schedule:
     - cron: "3-58/5 * * * *" # every 5 minutes at most; GitHub often delays scheduled runs
@@ -22,7 +22,7 @@ jobs:
         with:
           ref: main
 
-      - name: Check pinned repositories
+      - name: Check pinned repositories and articles
         id: pins
         run: python3 scripts/fetch_data.py --pins-only
         env:
@@ -50,6 +50,6 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A data cards README.md
           git diff --cached --quiet && exit 0
-          git commit -m "chore(cards): sync pinned repositories"
+          git commit -m "chore(cards): sync pinned repositories and articles"
           git pull --rebase origin main
           git push

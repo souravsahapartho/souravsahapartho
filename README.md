@@ -74,31 +74,31 @@
 </p>
 
 <p align="center">
-<a href="https://blog.sourav.com.bd/article/check-if-email-was-in-data-breach"><picture>
+<a href="https://blog.sourav.com.bd/article/gemini-agent-minis-google-workspace"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-1-m.svg">
-<img src="cards/art-1.svg" width="49.5%" alt="Article: How to Check if Your Email Was in a Data Breach, Dec 8, 2026">
+<img src="cards/art-1.svg" width="49.5%" alt="Article: Gemini Agent Goes Global: What Google&#x27;s New Minis Do, Dec 9, 2026">
 </picture></a>
-<a href="https://blog.sourav.com.bd/article/ai-found-encryption-flaws"><picture>
+<a href="https://blog.sourav.com.bd/article/google-search-console-setup-small-blog"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-2-m.svg">
-<img src="cards/art-2.svg" width="49.5%" alt="Article: AI Found Encryption Flaws: What It Means for You, Dec 8, 2026">
+<img src="cards/art-2.svg" width="49.5%" alt="Article: Google Search Console Setup for a Small Blog, Step by Step, Dec 9, 2026">
 </picture></a>
 </p>
 
 <p align="center">
-<a href="https://blog.sourav.com.bd/article/uk-social-media-ban-under-16s"><picture>
+<a href="https://blog.sourav.com.bd/article/passkeys-explained"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-3-m.svg">
-<img src="cards/art-3.svg" width="49.5%" alt="Article: UK Social Media Ban for Under-16s: What Changes on 26 May 2027, Dec 8, 2026">
+<img src="cards/art-3.svg" width="49.5%" alt="Article: Passkeys Explained: How to Log In Without a Password, Dec 9, 2026">
 </picture></a>
-<a href="https://blog.sourav.com.bd/article/gemini-omni-google-flow"><picture>
+<a href="https://blog.sourav.com.bd/article/prompt-injection-explained"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-4-m.svg">
-<img src="cards/art-4.svg" width="49.5%" alt="Article: Gemini Omni and Google Flow: The Future of AI-Powered Content Creation, May 29, 2026">
+<img src="cards/art-4.svg" width="49.5%" alt="Article: Prompt Injection: How Hidden Text Can Hijack Your AI, Dec 9, 2026">
 </picture></a>
 </p>
 
 <p align="center">
-<a href="https://blog.sourav.com.bd/article/instagram-instants"><picture>
+<a href="https://blog.sourav.com.bd/article/instagram-recent-follow-requests-file"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-5-m.svg">
-<img src="cards/art-5.svg" width="49.5%" alt="Article: Instagram Instants Is Here — But Users Are Still Trying to Figure Out Why, May 25, 2026">
+<img src="cards/art-5.svg" width="49.5%" alt="Article: Instagram recent_follow_requests: What the File Means, Dec 9, 2026">
 </picture></a>
 <a href="https://blog.sourav.com.bd"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-6-m.svg">
