@@ -16,15 +16,15 @@
 
 <details>
 <summary><picture>
-<source media="(max-width: 600px)" srcset="cards/wrapped-2026-button-024cdca8-m.svg">
-<img src="cards/wrapped-2026-button-308fd971.svg" width="94%" align="middle" alt="2026 Wrapped: my year in code. 4,215 contributions. Click to open or close.">
+<source media="(max-width: 600px)" srcset="cards/wrapped-2026-button-03835470-m.svg">
+<img src="cards/wrapped-2026-button-98b1c540.svg" width="94%" align="middle" alt="2026 Wrapped: my year in code. 4,229 contributions. Click to open or close.">
 </picture></summary>
 <br>
 
 <p align="center">
 <picture>
-<source media="(max-width: 600px)" srcset="cards/wrapped-2026-5c9e8cb5-m.svg">
-<img src="cards/wrapped-2026-a253b998.svg" width="100%" alt="2026 Wrapped (Jan 1 - Dec 9, 2026): 4,215 contributions, 225 active days, longest streak 39 days, peak month July with 741, busiest day Aug 29, 2026 with 87. Developer type: The Streak Machine.">
+<source media="(max-width: 600px)" srcset="cards/wrapped-2026-2b9a741c-m.svg">
+<img src="cards/wrapped-2026-298c52ed.svg" width="100%" alt="2026 Wrapped (Jan 1 - Dec 10, 2026): 4,229 contributions, 226 active days, longest streak 39 days, peak month July with 741, busiest day Aug 29, 2026 with 87. Developer type: The Streak Machine.">
 </picture>
 </p>
 
@@ -62,7 +62,7 @@
 <p align="center">
 <picture>
 <source media="(max-width: 600px)" srcset="cards/activity-m.svg">
-<img src="cards/activity.svg" width="100%" alt="Section: Activity Contributions per month, Jan 2026 to Dec 2026: 4224 in total. Current streak 6 days, longest 39, 239 active days, busiest day Aug 29, 2026 with 87 contributions. Languages across my repositories: JavaScript 22.9%, HTML 22.4%, TypeScript 15.0%, Dart 13.5%, CSS 11.5%, Python 9.9%, C++ 2.8%, Other 1.8% (bytes of code). Contribution graph for the last year in red: 4455 contributions in the last year, 5100 all time.">
+<img src="cards/activity.svg" width="100%" alt="Section: Activity Contributions per month, Jan 2026 to Dec 2026: 4229 in total. Current streak 6 days, longest 39, 239 active days, busiest day Aug 29, 2026 with 87 contributions. Languages across my repositories: JavaScript 22.9%, HTML 22.4%, TypeScript 15.0%, Dart 13.5%, CSS 11.5%, Python 9.9%, C++ 2.8%, Other 1.8% (bytes of code). Contribution graph for the last year in red: 4460 contributions in the last year, 5114 all time.">
 </picture>
 </p>
 
@@ -74,31 +74,31 @@
 </p>
 
 <p align="center">
-<a href="https://blog.sourav.com.bd/article/gemini-agent-minis-google-workspace"><picture>
+<a href="https://blog.sourav.com.bd/article/bitcoin-wallets-hot-vs-cold-explained"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-1-m.svg">
-<img src="cards/art-1.svg" width="49.5%" alt="Article: Gemini Agent Goes Global: What Google&#x27;s New Minis Do, Dec 9, 2026">
+<img src="cards/art-1.svg" width="49.5%" alt="Article: Hot vs Cold Bitcoin Wallets: Which One Do You Need?, Dec 10, 2026">
+</picture></a>
+<a href="https://blog.sourav.com.bd/article/windows-11-search-update-kb5135566"><picture>
+<source media="(max-width: 600px)" srcset="cards/art-2-m.svg">
+<img src="cards/art-2.svg" width="49.5%" alt="Article: Windows 11 Search Update: What KB5135566 Changes, Dec 10, 2026">
+</picture></a>
+</p>
+
+<p align="center">
+<a href="https://blog.sourav.com.bd/article/gemini-agent-minis-google-workspace"><picture>
+<source media="(max-width: 600px)" srcset="cards/art-3-m.svg">
+<img src="cards/art-3.svg" width="49.5%" alt="Article: Gemini Agent Goes Global: What Google&#x27;s New Minis Do, Dec 9, 2026">
 </picture></a>
 <a href="https://blog.sourav.com.bd/article/google-search-console-setup-small-blog"><picture>
-<source media="(max-width: 600px)" srcset="cards/art-2-m.svg">
-<img src="cards/art-2.svg" width="49.5%" alt="Article: Google Search Console Setup for a Small Blog, Step by Step, Dec 9, 2026">
+<source media="(max-width: 600px)" srcset="cards/art-4-m.svg">
+<img src="cards/art-4.svg" width="49.5%" alt="Article: Google Search Console Setup for a Small Blog, Step by Step, Dec 9, 2026">
 </picture></a>
 </p>
 
 <p align="center">
 <a href="https://blog.sourav.com.bd/article/passkeys-explained"><picture>
-<source media="(max-width: 600px)" srcset="cards/art-3-m.svg">
-<img src="cards/art-3.svg" width="49.5%" alt="Article: Passkeys Explained: How to Log In Without a Password, Dec 9, 2026">
-</picture></a>
-<a href="https://blog.sourav.com.bd/article/prompt-injection-explained"><picture>
-<source media="(max-width: 600px)" srcset="cards/art-4-m.svg">
-<img src="cards/art-4.svg" width="49.5%" alt="Article: Prompt Injection: How Hidden Text Can Hijack Your AI, Dec 9, 2026">
-</picture></a>
-</p>
-
-<p align="center">
-<a href="https://blog.sourav.com.bd/article/instagram-recent-follow-requests-file"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-5-m.svg">
-<img src="cards/art-5.svg" width="49.5%" alt="Article: Instagram recent_follow_requests: What the File Means, Dec 9, 2026">
+<img src="cards/art-5.svg" width="49.5%" alt="Article: Passkeys Explained: How to Log In Without a Password, Dec 9, 2026">
 </picture></a>
 <a href="https://blog.sourav.com.bd"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-6-m.svg">
