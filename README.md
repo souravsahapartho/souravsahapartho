@@ -74,31 +74,31 @@
 </p>
 
 <p align="center">
-<a href="https://blog.sourav.com.bd/article/bitcoin-wallets-hot-vs-cold-explained"><picture>
+<a href="https://blog.sourav.com.bd/article/how-to-write-meta-description-blog-post"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-1-m.svg">
-<img src="cards/art-1.svg" width="49.5%" alt="Article: Hot vs Cold Bitcoin Wallets: Which One Do You Need?, Dec 10, 2026">
+<img src="cards/art-1.svg" width="49.5%" alt="Article: How to Write a Meta Description for Your Blog Post, Dec 11, 2026">
+</picture></a>
+<a href="https://blog.sourav.com.bd/article/changi-airport-data-breach-passport-details"><picture>
+<source media="(max-width: 600px)" srcset="cards/art-2-m.svg">
+<img src="cards/art-2.svg" width="49.5%" alt="Article: Changi Airport Data Breach: What to Do If Your Passport Leaked, Dec 10, 2026">
+</picture></a>
+</p>
+
+<p align="center">
+<a href="https://blog.sourav.com.bd/article/bitcoin-wallets-hot-vs-cold-explained"><picture>
+<source media="(max-width: 600px)" srcset="cards/art-3-m.svg">
+<img src="cards/art-3.svg" width="49.5%" alt="Article: Hot vs Cold Bitcoin Wallets: Which One Do You Need?, Dec 10, 2026">
 </picture></a>
 <a href="https://blog.sourav.com.bd/article/windows-11-search-update-kb5135566"><picture>
-<source media="(max-width: 600px)" srcset="cards/art-2-m.svg">
-<img src="cards/art-2.svg" width="49.5%" alt="Article: Windows 11 Search Update: What KB5135566 Changes, Dec 10, 2026">
+<source media="(max-width: 600px)" srcset="cards/art-4-m.svg">
+<img src="cards/art-4.svg" width="49.5%" alt="Article: Windows 11 Search Update: What KB5135566 Changes, Dec 10, 2026">
 </picture></a>
 </p>
 
 <p align="center">
 <a href="https://blog.sourav.com.bd/article/gemini-agent-minis-google-workspace"><picture>
-<source media="(max-width: 600px)" srcset="cards/art-3-m.svg">
-<img src="cards/art-3.svg" width="49.5%" alt="Article: Gemini Agent Goes Global: What Google&#x27;s New Minis Do, Dec 9, 2026">
-</picture></a>
-<a href="https://blog.sourav.com.bd/article/google-search-console-setup-small-blog"><picture>
-<source media="(max-width: 600px)" srcset="cards/art-4-m.svg">
-<img src="cards/art-4.svg" width="49.5%" alt="Article: Google Search Console Setup for a Small Blog, Step by Step, Dec 9, 2026">
-</picture></a>
-</p>
-
-<p align="center">
-<a href="https://blog.sourav.com.bd/article/passkeys-explained"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-5-m.svg">
-<img src="cards/art-5.svg" width="49.5%" alt="Article: Passkeys Explained: How to Log In Without a Password, Dec 9, 2026">
+<img src="cards/art-5.svg" width="49.5%" alt="Article: Gemini Agent Goes Global: What Google&#x27;s New Minis Do, Dec 9, 2026">
 </picture></a>
 <a href="https://blog.sourav.com.bd"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-6-m.svg">
