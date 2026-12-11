@@ -74,31 +74,31 @@
 </p>
 
 <p align="center">
-<a href="https://blog.sourav.com.bd/article/can-quantum-computers-break-bitcoin"><picture>
+<a href="https://blog.sourav.com.bd/article/microsoft-iis-emergency-patch-cve-2026-105519"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-1-m.svg">
-<img src="cards/art-1.svg" width="49.5%" alt="Article: Can Quantum Computers Break Bitcoin? What Google Found, Dec 11, 2026">
+<img src="cards/art-1.svg" width="49.5%" alt="Article: Microsoft IIS Emergency Patch: What CVE-2026-105519 Means, Dec 11, 2026">
 </picture></a>
-<a href="https://blog.sourav.com.bd/article/youtube-dynamic-thumbnails-how-they-work"><picture>
+<a href="https://blog.sourav.com.bd/article/can-quantum-computers-break-bitcoin"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-2-m.svg">
-<img src="cards/art-2.svg" width="49.5%" alt="Article: YouTube Dynamic Thumbnails: How They Work and How to Use, Dec 11, 2026">
+<img src="cards/art-2.svg" width="49.5%" alt="Article: Can Quantum Computers Break Bitcoin? What Google Found, Dec 11, 2026">
 </picture></a>
 </p>
 
 <p align="center">
-<a href="https://blog.sourav.com.bd/article/how-to-write-meta-description-blog-post"><picture>
+<a href="https://blog.sourav.com.bd/article/youtube-dynamic-thumbnails-how-they-work"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-3-m.svg">
-<img src="cards/art-3.svg" width="49.5%" alt="Article: How to Write a Meta Description for Your Blog Post, Dec 11, 2026">
+<img src="cards/art-3.svg" width="49.5%" alt="Article: YouTube Dynamic Thumbnails: How They Work and How to Use, Dec 11, 2026">
 </picture></a>
-<a href="https://blog.sourav.com.bd/article/changi-airport-data-breach-passport-details"><picture>
+<a href="https://blog.sourav.com.bd/article/how-to-write-meta-description-blog-post"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-4-m.svg">
-<img src="cards/art-4.svg" width="49.5%" alt="Article: Changi Airport Data Breach: What to Do If Your Passport Leaked, Dec 10, 2026">
+<img src="cards/art-4.svg" width="49.5%" alt="Article: How to Write a Meta Description for Your Blog Post, Dec 11, 2026">
 </picture></a>
 </p>
 
 <p align="center">
-<a href="https://blog.sourav.com.bd/article/bitcoin-wallets-hot-vs-cold-explained"><picture>
+<a href="https://blog.sourav.com.bd/article/changi-airport-data-breach-passport-details"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-5-m.svg">
-<img src="cards/art-5.svg" width="49.5%" alt="Article: Hot vs Cold Bitcoin Wallets: Which One Do You Need?, Dec 10, 2026">
+<img src="cards/art-5.svg" width="49.5%" alt="Article: Changi Airport Data Breach: What to Do If Your Passport Leaked, Dec 10, 2026">
 </picture></a>
 <a href="https://blog.sourav.com.bd"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-6-m.svg">
