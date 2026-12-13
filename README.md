@@ -74,31 +74,31 @@
 </p>
 
 <p align="center">
-<a href="https://blog.sourav.com.bd/article/gpt-6-3-astra-what-openai-new-model-can-do"><picture>
+<a href="https://blog.sourav.com.bd/article/india-sim-binding-whatsapp-telegram-explained"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-1-m.svg">
-<img src="cards/art-1.svg" width="49.5%" alt="Article: GPT-6.3 Astra: What OpenAI&#x27;s New Model Can Do, Dec 12, 2026">
+<img src="cards/art-1.svg" width="49.5%" alt="Article: India SIM Binding Rule for WhatsApp and Telegram Explained, Dec 12, 2026">
 </picture></a>
-<a href="https://blog.sourav.com.bd/article/microsoft-iis-emergency-patch-cve-2026-105519"><picture>
+<a href="https://blog.sourav.com.bd/article/passport-data-exposed-six-countries-border-systems"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-2-m.svg">
-<img src="cards/art-2.svg" width="49.5%" alt="Article: Microsoft IIS Emergency Patch: What CVE-2026-105519 Means, Dec 11, 2026">
+<img src="cards/art-2.svg" width="49.5%" alt="Article: Passport Data Exposed in Six Countries: What to Know, Dec 12, 2026">
 </picture></a>
 </p>
 
 <p align="center">
-<a href="https://blog.sourav.com.bd/article/can-quantum-computers-break-bitcoin"><picture>
+<a href="https://blog.sourav.com.bd/article/anthropic-joins-nasdaq-100-what-it-means"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-3-m.svg">
-<img src="cards/art-3.svg" width="49.5%" alt="Article: Can Quantum Computers Break Bitcoin? What Google Found, Dec 11, 2026">
+<img src="cards/art-3.svg" width="49.5%" alt="Article: Anthropic Joins Nasdaq 100 on 21 December: What It Means, Dec 12, 2026">
 </picture></a>
-<a href="https://blog.sourav.com.bd/article/youtube-dynamic-thumbnails-how-they-work"><picture>
+<a href="https://blog.sourav.com.bd/article/nest-app-shutdown-what-to-do"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-4-m.svg">
-<img src="cards/art-4.svg" width="49.5%" alt="Article: YouTube Dynamic Thumbnails: How They Work and How to Use, Dec 11, 2026">
+<img src="cards/art-4.svg" width="49.5%" alt="Article: Nest App Shutdown on 25 January 2027: What to Do Now, Dec 12, 2026">
 </picture></a>
 </p>
 
 <p align="center">
-<a href="https://blog.sourav.com.bd/article/how-to-write-meta-description-blog-post"><picture>
+<a href="https://blog.sourav.com.bd/article/ryanair-data-breach-apexx-jet2"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-5-m.svg">
-<img src="cards/art-5.svg" width="49.5%" alt="Article: How to Write a Meta Description for Your Blog Post, Dec 11, 2026">
+<img src="cards/art-5.svg" width="49.5%" alt="Article: Ryanair Data Breach: What the Apexx Hack Means for You, Dec 12, 2026">
 </picture></a>
 <a href="https://blog.sourav.com.bd"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-6-m.svg">
