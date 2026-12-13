@@ -74,31 +74,31 @@
 </p>
 
 <p align="center">
-<a href="https://blog.sourav.com.bd/article/bitcoin-mining-hashprice-record-low"><picture>
+<a href="https://blog.sourav.com.bd/article/threads-friends-share-posts-with-50-people"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-1-m.svg">
-<img src="cards/art-1.svg" width="49.5%" alt="Article: Bitcoin Mining Hashprice Hits Record Low: What It Means, Dec 13, 2026">
+<img src="cards/art-1.svg" width="49.5%" alt="Article: Threads Friends: How to Share Posts With Up to 50 People, Dec 13, 2026">
 </picture></a>
-<a href="https://blog.sourav.com.bd/article/india-sim-binding-whatsapp-telegram-explained"><picture>
+<a href="https://blog.sourav.com.bd/article/clear-cache-cookies-one-website"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-2-m.svg">
-<img src="cards/art-2.svg" width="49.5%" alt="Article: India SIM Binding Rule for WhatsApp and Telegram Explained, Dec 12, 2026">
+<img src="cards/art-2.svg" width="49.5%" alt="Article: Clear Cache and Cookies for One Website: Browser Steps, Dec 13, 2026">
 </picture></a>
 </p>
 
 <p align="center">
-<a href="https://blog.sourav.com.bd/article/passport-data-exposed-six-countries-border-systems"><picture>
+<a href="https://blog.sourav.com.bd/article/nspm-19-cybersecurity-memo-what-agencies-must-do"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-3-m.svg">
-<img src="cards/art-3.svg" width="49.5%" alt="Article: Passport Data Exposed in Six Countries: What to Know, Dec 12, 2026">
+<img src="cards/art-3.svg" width="49.5%" alt="Article: NSPM-19 Cybersecurity Memo: What Agencies Must Do, Dec 13, 2026">
 </picture></a>
-<a href="https://blog.sourav.com.bd/article/anthropic-joins-nasdaq-100-what-it-means"><picture>
+<a href="https://blog.sourav.com.bd/article/hacked-google-account-check-and-recover"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-4-m.svg">
-<img src="cards/art-4.svg" width="49.5%" alt="Article: Anthropic Joins Nasdaq 100 on 21 December: What It Means, Dec 12, 2026">
+<img src="cards/art-4.svg" width="49.5%" alt="Article: Hacked Google Account: How to Check and Recover It, Dec 13, 2026">
 </picture></a>
 </p>
 
 <p align="center">
-<a href="https://blog.sourav.com.bd/article/nest-app-shutdown-what-to-do"><picture>
+<a href="https://blog.sourav.com.bd/article/bitcoin-mining-hashprice-record-low"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-5-m.svg">
-<img src="cards/art-5.svg" width="49.5%" alt="Article: Nest App Shutdown on 25 January 2027: What to Do Now, Dec 12, 2026">
+<img src="cards/art-5.svg" width="49.5%" alt="Article: Bitcoin Mining Hashprice Hits Record Low: What It Means, Dec 13, 2026">
 </picture></a>
 <a href="https://blog.sourav.com.bd"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-6-m.svg">
