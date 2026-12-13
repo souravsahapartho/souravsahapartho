@@ -16,15 +16,15 @@
 
 <details>
 <summary><picture>
-<source media="(max-width: 600px)" srcset="cards/wrapped-2026-button-2e6372d5-m.svg">
-<img src="cards/wrapped-2026-button-14eb63e1.svg" width="94%" align="middle" alt="2026 Wrapped: my year in code. 4,250 contributions. Click to open or close.">
+<source media="(max-width: 600px)" srcset="cards/wrapped-2026-button-eb45d3b8-m.svg">
+<img src="cards/wrapped-2026-button-40ca4ec3.svg" width="94%" align="middle" alt="2026 Wrapped: my year in code. 4,305 contributions. Click to open or close.">
 </picture></summary>
 <br>
 
 <p align="center">
 <picture>
-<source media="(max-width: 600px)" srcset="cards/wrapped-2026-bee80f0f-m.svg">
-<img src="cards/wrapped-2026-a0eda62b.svg" width="100%" alt="2026 Wrapped (Jan 1 - Dec 12, 2026): 4,250 contributions, 227 active days, longest streak 39 days, peak month July with 741, busiest day Aug 29, 2026 with 87. Developer type: The Streak Machine.">
+<source media="(max-width: 600px)" srcset="cards/wrapped-2026-8ab4fe38-m.svg">
+<img src="cards/wrapped-2026-e5d6bf33.svg" width="100%" alt="2026 Wrapped (Jan 1 - Dec 13, 2026): 4,305 contributions, 229 active days, longest streak 39 days, peak month July with 741, busiest day Aug 29, 2026 with 87. Developer type: The Streak Machine.">
 </picture>
 </p>
 
@@ -62,7 +62,7 @@
 <p align="center">
 <picture>
 <source media="(max-width: 600px)" srcset="cards/activity-m.svg">
-<img src="cards/activity.svg" width="100%" alt="Section: Activity Contributions per month, Jan 2026 to Dec 2026: 4250 in total. Current streak 7 days, longest 39, 240 active days, busiest day Aug 29, 2026 with 87 contributions. Languages across my repositories: JavaScript 22.9%, HTML 22.4%, TypeScript 15.0%, Dart 13.5%, CSS 11.5%, Python 9.9%, C++ 2.8%, Other 1.8% (bytes of code). Contribution graph for the last year in red: 4481 contributions in the last year, 5135 all time.">
+<img src="cards/activity.svg" width="100%" alt="Section: Activity Contributions per month, Jan 2026 to Dec 2026: 4305 in total. Current streak 9 days, longest 39, 239 active days, busiest day Aug 29, 2026 with 87 contributions. Languages across my repositories: JavaScript 23.0%, HTML 22.1%, TypeScript 14.8%, Dart 13.4%, CSS 11.4%, Python 10.8%, C++ 2.8%, Other 1.8% (bytes of code). Contribution graph for the last year in red: 4536 contributions in the last year, 5190 all time.">
 </picture>
 </p>
 
@@ -74,31 +74,31 @@
 </p>
 
 <p align="center">
-<a href="https://blog.sourav.com.bd/article/india-sim-binding-whatsapp-telegram-explained"><picture>
+<a href="https://blog.sourav.com.bd/article/bitcoin-mining-hashprice-record-low"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-1-m.svg">
-<img src="cards/art-1.svg" width="49.5%" alt="Article: India SIM Binding Rule for WhatsApp and Telegram Explained, Dec 12, 2026">
+<img src="cards/art-1.svg" width="49.5%" alt="Article: Bitcoin Mining Hashprice Hits Record Low: What It Means, Dec 13, 2026">
 </picture></a>
-<a href="https://blog.sourav.com.bd/article/passport-data-exposed-six-countries-border-systems"><picture>
+<a href="https://blog.sourav.com.bd/article/india-sim-binding-whatsapp-telegram-explained"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-2-m.svg">
-<img src="cards/art-2.svg" width="49.5%" alt="Article: Passport Data Exposed in Six Countries: What to Know, Dec 12, 2026">
+<img src="cards/art-2.svg" width="49.5%" alt="Article: India SIM Binding Rule for WhatsApp and Telegram Explained, Dec 12, 2026">
 </picture></a>
 </p>
 
 <p align="center">
-<a href="https://blog.sourav.com.bd/article/anthropic-joins-nasdaq-100-what-it-means"><picture>
+<a href="https://blog.sourav.com.bd/article/passport-data-exposed-six-countries-border-systems"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-3-m.svg">
-<img src="cards/art-3.svg" width="49.5%" alt="Article: Anthropic Joins Nasdaq 100 on 21 December: What It Means, Dec 12, 2026">
+<img src="cards/art-3.svg" width="49.5%" alt="Article: Passport Data Exposed in Six Countries: What to Know, Dec 12, 2026">
 </picture></a>
-<a href="https://blog.sourav.com.bd/article/nest-app-shutdown-what-to-do"><picture>
+<a href="https://blog.sourav.com.bd/article/anthropic-joins-nasdaq-100-what-it-means"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-4-m.svg">
-<img src="cards/art-4.svg" width="49.5%" alt="Article: Nest App Shutdown on 25 January 2027: What to Do Now, Dec 12, 2026">
+<img src="cards/art-4.svg" width="49.5%" alt="Article: Anthropic Joins Nasdaq 100 on 21 December: What It Means, Dec 12, 2026">
 </picture></a>
 </p>
 
 <p align="center">
-<a href="https://blog.sourav.com.bd/article/ryanair-data-breach-apexx-jet2"><picture>
+<a href="https://blog.sourav.com.bd/article/nest-app-shutdown-what-to-do"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-5-m.svg">
-<img src="cards/art-5.svg" width="49.5%" alt="Article: Ryanair Data Breach: What the Apexx Hack Means for You, Dec 12, 2026">
+<img src="cards/art-5.svg" width="49.5%" alt="Article: Nest App Shutdown on 25 January 2027: What to Do Now, Dec 12, 2026">
 </picture></a>
 <a href="https://blog.sourav.com.bd"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-6-m.svg">
