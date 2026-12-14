@@ -16,15 +16,15 @@
 
 <details>
 <summary><picture>
-<source media="(max-width: 600px)" srcset="cards/wrapped-2026-button-eb45d3b8-m.svg">
-<img src="cards/wrapped-2026-button-40ca4ec3.svg" width="94%" align="middle" alt="2026 Wrapped: my year in code. 4,305 contributions. Click to open or close.">
+<source media="(max-width: 600px)" srcset="cards/wrapped-2026-button-be466bf6-m.svg">
+<img src="cards/wrapped-2026-button-679e7532.svg" width="94%" align="middle" alt="2026 Wrapped: my year in code. 4,380 contributions. Click to open or close.">
 </picture></summary>
 <br>
 
 <p align="center">
 <picture>
-<source media="(max-width: 600px)" srcset="cards/wrapped-2026-8ab4fe38-m.svg">
-<img src="cards/wrapped-2026-e5d6bf33.svg" width="100%" alt="2026 Wrapped (Jan 1 - Dec 13, 2026): 4,305 contributions, 229 active days, longest streak 39 days, peak month July with 741, busiest day Aug 29, 2026 with 87. Developer type: The Streak Machine.">
+<source media="(max-width: 600px)" srcset="cards/wrapped-2026-b17d0516-m.svg">
+<img src="cards/wrapped-2026-5641ac4a.svg" width="100%" alt="2026 Wrapped (Jan 1 - Dec 14, 2026): 4,380 contributions, 229 active days, longest streak 39 days, peak month July with 741, busiest day Dec 13, 2026 with 124. Developer type: The Streak Machine.">
 </picture>
 </p>
 
@@ -62,7 +62,7 @@
 <p align="center">
 <picture>
 <source media="(max-width: 600px)" srcset="cards/activity-m.svg">
-<img src="cards/activity.svg" width="100%" alt="Section: Activity Contributions per month, Jan 2026 to Dec 2026: 4305 in total. Current streak 9 days, longest 39, 239 active days, busiest day Aug 29, 2026 with 87 contributions. Languages across my repositories: JavaScript 23.0%, HTML 22.1%, TypeScript 14.8%, Dart 13.4%, CSS 11.4%, Python 10.8%, C++ 2.8%, Other 1.8% (bytes of code). Contribution graph for the last year in red: 4536 contributions in the last year, 5190 all time.">
+<img src="cards/activity.svg" width="100%" alt="Section: Activity Contributions per month, Jan 2026 to Dec 2026: 4380 in total. Current streak 9 days, longest 39, 239 active days, busiest day Dec 13, 2026 with 124 contributions. Languages across my repositories: JavaScript 23.5%, HTML 22.3%, TypeScript 14.3%, Dart 12.8%, Python 11.6%, CSS 11.1%, C++ 2.7%, Other 1.7% (bytes of code). Contribution graph for the last year in red: 4526 contributions in the last year, 5265 all time.">
 </picture>
 </p>
 
