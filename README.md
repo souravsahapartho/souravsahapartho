@@ -74,31 +74,31 @@
 </p>
 
 <p align="center">
-<a href="https://blog.sourav.com.bd/article/openai-skydive-chatgpt-controls-mac-voice"><picture>
+<a href="https://blog.sourav.com.bd/article/barnes-noble-data-breach-yotpo-what-exposed"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-1-m.svg">
-<img src="cards/art-1.svg" width="49.5%" alt="Article: OpenAI Skydive: ChatGPT Can Now Control Your Mac by Voice, Dec 15, 2026">
+<img src="cards/art-1.svg" width="49.5%" alt="Article: Barnes &amp; Noble Data Breach: What the Yotpo Hack Exposed, Dec 15, 2026">
 </picture></a>
-<a href="https://blog.sourav.com.bd/article/akira-ransomware-takedown-europol-300-servers"><picture>
+<a href="https://blog.sourav.com.bd/article/ios-27-3-update-siri-ai-health-app-usage-limits"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-2-m.svg">
-<img src="cards/art-2.svg" width="49.5%" alt="Article: Akira Ransomware Takedown: What Police Seized on 9 December, Dec 14, 2026">
+<img src="cards/art-2.svg" width="49.5%" alt="Article: iOS 27.3 Update: Siri AI, New Health App and Usage Limits, Dec 15, 2026">
 </picture></a>
 </p>
 
 <p align="center">
-<a href="https://blog.sourav.com.bd/article/vite-vulnerability-exploited-steal-claude-code-codex-credentials"><picture>
+<a href="https://blog.sourav.com.bd/article/metlife-data-breach-us-group-benefits-portals"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-3-m.svg">
-<img src="cards/art-3.svg" width="49.5%" alt="Article: Vite Flaw Exploited to Steal Claude Code and Codex Logins, Dec 14, 2026">
+<img src="cards/art-3.svg" width="49.5%" alt="Article: MetLife Data Breach: What Is Known About the US Portal Hack, Dec 15, 2026">
 </picture></a>
-<a href="https://blog.sourav.com.bd/article/meta-outage-14-december-instagram-whatsapp-facebook"><picture>
+<a href="https://blog.sourav.com.bd/article/rival-ai-agents-on-whatsapp-uk-cma-order"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-4-m.svg">
-<img src="cards/art-4.svg" width="49.5%" alt="Article: Meta Outage 14 December: Instagram, WhatsApp, Facebook Down, Dec 14, 2026">
+<img src="cards/art-4.svg" width="49.5%" alt="Article: UK Orders Meta to Keep Rival AI Agents on WhatsApp, Dec 15, 2026">
 </picture></a>
 </p>
 
 <p align="center">
-<a href="https://blog.sourav.com.bd/article/etherscan-breach-microsoft-iis-flaws-exploited"><picture>
+<a href="https://blog.sourav.com.bd/article/tesla-assisted-driving-eu-approval-what-changes"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-5-m.svg">
-<img src="cards/art-5.svg" width="49.5%" alt="Article: Etherscan Breach: Two Microsoft IIS Flaws Exploited, Dec 14, 2026">
+<img src="cards/art-5.svg" width="49.5%" alt="Article: Tesla Assisted Driving Approved Across the EU: What Changes, Dec 15, 2026">
 </picture></a>
 <a href="https://blog.sourav.com.bd"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-6-m.svg">
