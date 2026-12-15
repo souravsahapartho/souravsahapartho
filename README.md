@@ -74,31 +74,31 @@
 </p>
 
 <p align="center">
-<a href="https://blog.sourav.com.bd/article/azure-outage-14-december-what-happened"><picture>
+<a href="https://blog.sourav.com.bd/article/akira-ransomware-takedown-europol-300-servers"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-1-m.svg">
-<img src="cards/art-1.svg" width="49.5%" alt="Article: Azure Outage 14 December: What Happened and What to Do, Dec 14, 2026">
+<img src="cards/art-1.svg" width="49.5%" alt="Article: Akira Ransomware Takedown: What Police Seized on 9 December, Dec 14, 2026">
 </picture></a>
-<a href="https://blog.sourav.com.bd/article/ukaea-cyber-incident-what-we-know"><picture>
+<a href="https://blog.sourav.com.bd/article/vite-vulnerability-exploited-steal-claude-code-codex-credentials"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-2-m.svg">
-<img src="cards/art-2.svg" width="49.5%" alt="Article: UKAEA Cyber Incident: What We Know About the Attack, Dec 13, 2026">
+<img src="cards/art-2.svg" width="49.5%" alt="Article: Vite Flaw Exploited to Steal Claude Code and Codex Logins, Dec 14, 2026">
 </picture></a>
 </p>
 
 <p align="center">
-<a href="https://blog.sourav.com.bd/article/threads-friends-share-posts-with-50-people"><picture>
+<a href="https://blog.sourav.com.bd/article/meta-outage-14-december-instagram-whatsapp-facebook"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-3-m.svg">
-<img src="cards/art-3.svg" width="49.5%" alt="Article: Threads Friends: How to Share Posts With Up to 50 People, Dec 13, 2026">
+<img src="cards/art-3.svg" width="49.5%" alt="Article: Meta Outage 14 December: Instagram, WhatsApp, Facebook Down, Dec 14, 2026">
 </picture></a>
-<a href="https://blog.sourav.com.bd/article/clear-cache-cookies-one-website"><picture>
+<a href="https://blog.sourav.com.bd/article/etherscan-breach-microsoft-iis-flaws-exploited"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-4-m.svg">
-<img src="cards/art-4.svg" width="49.5%" alt="Article: Clear Cache and Cookies for One Website: Browser Steps, Dec 13, 2026">
+<img src="cards/art-4.svg" width="49.5%" alt="Article: Etherscan Breach: Two Microsoft IIS Flaws Exploited, Dec 14, 2026">
 </picture></a>
 </p>
 
 <p align="center">
-<a href="https://blog.sourav.com.bd/article/nspm-19-cybersecurity-memo-what-agencies-must-do"><picture>
+<a href="https://blog.sourav.com.bd/article/whatsapp-two-step-verification-setup"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-5-m.svg">
-<img src="cards/art-5.svg" width="49.5%" alt="Article: NSPM-19 Cybersecurity Memo: What Agencies Must Do, Dec 13, 2026">
+<img src="cards/art-5.svg" width="49.5%" alt="Article: WhatsApp Two-Step Verification: Set Up a PIN in 2 Minutes, Dec 14, 2026">
 </picture></a>
 <a href="https://blog.sourav.com.bd"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-6-m.svg">
