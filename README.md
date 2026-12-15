@@ -16,15 +16,15 @@
 
 <details>
 <summary><picture>
-<source media="(max-width: 600px)" srcset="cards/wrapped-2026-button-be466bf6-m.svg">
-<img src="cards/wrapped-2026-button-679e7532.svg" width="94%" align="middle" alt="2026 Wrapped: my year in code. 4,380 contributions. Click to open or close.">
+<source media="(max-width: 600px)" srcset="cards/wrapped-2026-button-09da80f9-m.svg">
+<img src="cards/wrapped-2026-button-4c47ead1.svg" width="94%" align="middle" alt="2026 Wrapped: my year in code. 4,511 contributions. Click to open or close.">
 </picture></summary>
 <br>
 
 <p align="center">
 <picture>
-<source media="(max-width: 600px)" srcset="cards/wrapped-2026-b17d0516-m.svg">
-<img src="cards/wrapped-2026-5641ac4a.svg" width="100%" alt="2026 Wrapped (Jan 1 - Dec 14, 2026): 4,380 contributions, 229 active days, longest streak 39 days, peak month July with 741, busiest day Dec 13, 2026 with 124. Developer type: The Streak Machine.">
+<source media="(max-width: 600px)" srcset="cards/wrapped-2026-7190cd5f-m.svg">
+<img src="cards/wrapped-2026-8506d400.svg" width="100%" alt="2026 Wrapped (Jan 1 - Dec 15, 2026): 4,511 contributions, 231 active days, longest streak 39 days, peak month July with 741, busiest day Dec 13, 2026 with 124. Developer type: The Streak Machine.">
 </picture>
 </p>
 
@@ -62,7 +62,7 @@
 <p align="center">
 <picture>
 <source media="(max-width: 600px)" srcset="cards/activity-m.svg">
-<img src="cards/activity.svg" width="100%" alt="Section: Activity Contributions per month, Jan 2026 to Dec 2026: 4380 in total. Current streak 9 days, longest 39, 239 active days, busiest day Dec 13, 2026 with 124 contributions. Languages across my repositories: JavaScript 23.5%, HTML 22.3%, TypeScript 14.3%, Dart 12.8%, Python 11.6%, CSS 11.1%, C++ 2.7%, Other 1.7% (bytes of code). Contribution graph for the last year in red: 4526 contributions in the last year, 5265 all time.">
+<img src="cards/activity.svg" width="100%" alt="Section: Activity Contributions per month, Jan 2026 to Dec 2026: 4511 in total. Current streak 11 days, longest 39, 241 active days, busiest day Dec 13, 2026 with 124 contributions. Languages across my repositories: JavaScript 23.6%, HTML 23.2%, TypeScript 13.8%, Dart 12.4%, Python 11.9%, CSS 10.9%, C++ 2.6%, Other 1.7% (bytes of code). Contribution graph for the last year in red: 4657 contributions in the last year, 5396 all time.">
 </picture>
 </p>
 
@@ -74,31 +74,31 @@
 </p>
 
 <p align="center">
-<a href="https://blog.sourav.com.bd/article/akira-ransomware-takedown-europol-300-servers"><picture>
+<a href="https://blog.sourav.com.bd/article/openai-skydive-chatgpt-controls-mac-voice"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-1-m.svg">
-<img src="cards/art-1.svg" width="49.5%" alt="Article: Akira Ransomware Takedown: What Police Seized on 9 December, Dec 14, 2026">
+<img src="cards/art-1.svg" width="49.5%" alt="Article: OpenAI Skydive: ChatGPT Can Now Control Your Mac by Voice, Dec 15, 2026">
 </picture></a>
-<a href="https://blog.sourav.com.bd/article/vite-vulnerability-exploited-steal-claude-code-codex-credentials"><picture>
+<a href="https://blog.sourav.com.bd/article/akira-ransomware-takedown-europol-300-servers"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-2-m.svg">
-<img src="cards/art-2.svg" width="49.5%" alt="Article: Vite Flaw Exploited to Steal Claude Code and Codex Logins, Dec 14, 2026">
+<img src="cards/art-2.svg" width="49.5%" alt="Article: Akira Ransomware Takedown: What Police Seized on 9 December, Dec 14, 2026">
 </picture></a>
 </p>
 
 <p align="center">
-<a href="https://blog.sourav.com.bd/article/meta-outage-14-december-instagram-whatsapp-facebook"><picture>
+<a href="https://blog.sourav.com.bd/article/vite-vulnerability-exploited-steal-claude-code-codex-credentials"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-3-m.svg">
-<img src="cards/art-3.svg" width="49.5%" alt="Article: Meta Outage 14 December: Instagram, WhatsApp, Facebook Down, Dec 14, 2026">
+<img src="cards/art-3.svg" width="49.5%" alt="Article: Vite Flaw Exploited to Steal Claude Code and Codex Logins, Dec 14, 2026">
 </picture></a>
-<a href="https://blog.sourav.com.bd/article/etherscan-breach-microsoft-iis-flaws-exploited"><picture>
+<a href="https://blog.sourav.com.bd/article/meta-outage-14-december-instagram-whatsapp-facebook"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-4-m.svg">
-<img src="cards/art-4.svg" width="49.5%" alt="Article: Etherscan Breach: Two Microsoft IIS Flaws Exploited, Dec 14, 2026">
+<img src="cards/art-4.svg" width="49.5%" alt="Article: Meta Outage 14 December: Instagram, WhatsApp, Facebook Down, Dec 14, 2026">
 </picture></a>
 </p>
 
 <p align="center">
-<a href="https://blog.sourav.com.bd/article/whatsapp-two-step-verification-setup"><picture>
+<a href="https://blog.sourav.com.bd/article/etherscan-breach-microsoft-iis-flaws-exploited"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-5-m.svg">
-<img src="cards/art-5.svg" width="49.5%" alt="Article: WhatsApp Two-Step Verification: Set Up a PIN in 2 Minutes, Dec 14, 2026">
+<img src="cards/art-5.svg" width="49.5%" alt="Article: Etherscan Breach: Two Microsoft IIS Flaws Exploited, Dec 14, 2026">
 </picture></a>
 <a href="https://blog.sourav.com.bd"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-6-m.svg">
