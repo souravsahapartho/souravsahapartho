@@ -74,31 +74,31 @@
 </p>
 
 <p align="center">
-<a href="https://blog.sourav.com.bd/article/gemini-computer-use-mac-free"><picture>
+<a href="https://blog.sourav.com.bd/article/apple-micron-deal-us-made-modem-memory"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-1-m.svg">
-<img src="cards/art-1.svg" width="49.5%" alt="Article: Gemini Computer Use on Mac Is Now Free: Who Gets It, Dec 16, 2026">
+<img src="cards/art-1.svg" width="49.5%" alt="Article: Apple Micron Deal: $8.5B for US-Made iPhone Modem Memory, Dec 16, 2026">
 </picture></a>
-<a href="https://blog.sourav.com.bd/article/barnes-noble-data-breach-yotpo-what-exposed"><picture>
+<a href="https://blog.sourav.com.bd/article/meta-teen-safety-features-break-reminders-instagram-facebook"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-2-m.svg">
-<img src="cards/art-2.svg" width="49.5%" alt="Article: Barnes &amp; Noble Data Breach: What the Yotpo Hack Exposed, Dec 15, 2026">
+<img src="cards/art-2.svg" width="49.5%" alt="Article: Meta Teen Safety Features: 15-Minute Break Reminders Begin, Dec 16, 2026">
 </picture></a>
 </p>
 
 <p align="center">
-<a href="https://blog.sourav.com.bd/article/ios-27-3-update-siri-ai-health-app-usage-limits"><picture>
+<a href="https://blog.sourav.com.bd/article/states-sue-ai-companies-ultrahazardous-ai"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-3-m.svg">
-<img src="cards/art-3.svg" width="49.5%" alt="Article: iOS 27.3 Update: Siri AI, New Health App and Usage Limits, Dec 15, 2026">
+<img src="cards/art-3.svg" width="49.5%" alt="Article: States Sue AI Companies Over &#x27;Ultrahazardous&#x27; AI: Explained, Dec 16, 2026">
 </picture></a>
-<a href="https://blog.sourav.com.bd/article/metlife-data-breach-us-group-benefits-portals"><picture>
+<a href="https://blog.sourav.com.bd/article/gemini-titanium-google-cybersecurity-model"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-4-m.svg">
-<img src="cards/art-4.svg" width="49.5%" alt="Article: MetLife Data Breach: What Is Known About the US Portal Hack, Dec 15, 2026">
+<img src="cards/art-4.svg" width="49.5%" alt="Article: Gemini Titanium: Google&#x27;s Cyber Model for Vetted Teams, Dec 16, 2026">
 </picture></a>
 </p>
 
 <p align="center">
-<a href="https://blog.sourav.com.bd/article/rival-ai-agents-on-whatsapp-uk-cma-order"><picture>
+<a href="https://blog.sourav.com.bd/article/trend-micro-breach-nemesiis-partner-portal"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-5-m.svg">
-<img src="cards/art-5.svg" width="49.5%" alt="Article: UK Orders Meta to Keep Rival AI Agents on WhatsApp, Dec 15, 2026">
+<img src="cards/art-5.svg" width="49.5%" alt="Article: Trend Micro Breach: NemesIIS Flaw Hit Partner Portal, Dec 16, 2026">
 </picture></a>
 <a href="https://blog.sourav.com.bd"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-6-m.svg">
