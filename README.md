@@ -23,8 +23,8 @@
 
 <p align="center">
 <picture>
-<source media="(max-width: 600px)" srcset="cards/wrapped-2026-7190cd5f-m.svg">
-<img src="cards/wrapped-2026-8506d400.svg" width="100%" alt="2026 Wrapped (Jan 1 - Dec 15, 2026): 4,511 contributions, 231 active days, longest streak 39 days, peak month July with 741, busiest day Dec 13, 2026 with 124. Developer type: The Streak Machine.">
+<source media="(max-width: 600px)" srcset="cards/wrapped-2026-1cca53ea-m.svg">
+<img src="cards/wrapped-2026-bfe24791.svg" width="100%" alt="2026 Wrapped (Jan 1 - Dec 16, 2026): 4,511 contributions, 231 active days, longest streak 39 days, peak month July with 741, busiest day Dec 13, 2026 with 124. Developer type: The Streak Machine.">
 </picture>
 </p>
 
@@ -74,31 +74,31 @@
 </p>
 
 <p align="center">
-<a href="https://blog.sourav.com.bd/article/barnes-noble-data-breach-yotpo-what-exposed"><picture>
+<a href="https://blog.sourav.com.bd/article/gemini-computer-use-mac-free"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-1-m.svg">
-<img src="cards/art-1.svg" width="49.5%" alt="Article: Barnes &amp; Noble Data Breach: What the Yotpo Hack Exposed, Dec 15, 2026">
+<img src="cards/art-1.svg" width="49.5%" alt="Article: Gemini Computer Use on Mac Is Now Free: Who Gets It, Dec 16, 2026">
 </picture></a>
-<a href="https://blog.sourav.com.bd/article/ios-27-3-update-siri-ai-health-app-usage-limits"><picture>
+<a href="https://blog.sourav.com.bd/article/barnes-noble-data-breach-yotpo-what-exposed"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-2-m.svg">
-<img src="cards/art-2.svg" width="49.5%" alt="Article: iOS 27.3 Update: Siri AI, New Health App and Usage Limits, Dec 15, 2026">
+<img src="cards/art-2.svg" width="49.5%" alt="Article: Barnes &amp; Noble Data Breach: What the Yotpo Hack Exposed, Dec 15, 2026">
 </picture></a>
 </p>
 
 <p align="center">
-<a href="https://blog.sourav.com.bd/article/metlife-data-breach-us-group-benefits-portals"><picture>
+<a href="https://blog.sourav.com.bd/article/ios-27-3-update-siri-ai-health-app-usage-limits"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-3-m.svg">
-<img src="cards/art-3.svg" width="49.5%" alt="Article: MetLife Data Breach: What Is Known About the US Portal Hack, Dec 15, 2026">
+<img src="cards/art-3.svg" width="49.5%" alt="Article: iOS 27.3 Update: Siri AI, New Health App and Usage Limits, Dec 15, 2026">
 </picture></a>
-<a href="https://blog.sourav.com.bd/article/rival-ai-agents-on-whatsapp-uk-cma-order"><picture>
+<a href="https://blog.sourav.com.bd/article/metlife-data-breach-us-group-benefits-portals"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-4-m.svg">
-<img src="cards/art-4.svg" width="49.5%" alt="Article: UK Orders Meta to Keep Rival AI Agents on WhatsApp, Dec 15, 2026">
+<img src="cards/art-4.svg" width="49.5%" alt="Article: MetLife Data Breach: What Is Known About the US Portal Hack, Dec 15, 2026">
 </picture></a>
 </p>
 
 <p align="center">
-<a href="https://blog.sourav.com.bd/article/tesla-assisted-driving-eu-approval-what-changes"><picture>
+<a href="https://blog.sourav.com.bd/article/rival-ai-agents-on-whatsapp-uk-cma-order"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-5-m.svg">
-<img src="cards/art-5.svg" width="49.5%" alt="Article: Tesla Assisted Driving Approved Across the EU: What Changes, Dec 15, 2026">
+<img src="cards/art-5.svg" width="49.5%" alt="Article: UK Orders Meta to Keep Rival AI Agents on WhatsApp, Dec 15, 2026">
 </picture></a>
 <a href="https://blog.sourav.com.bd"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-6-m.svg">
