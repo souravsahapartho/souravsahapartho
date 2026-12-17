@@ -74,31 +74,31 @@
 </p>
 
 <p align="center">
-<a href="https://blog.sourav.com.bd/article/google-ai-free-search-schools-ftc-settlement"><picture>
+<a href="https://blog.sourav.com.bd/article/cisco-firewall-flaw-cve-2026-131524-asa-ftd"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-1-m.svg">
-<img src="cards/art-1.svg" width="49.5%" alt="Article: Google AI-Free Search for Schools After $1B FTC Deal, Dec 17, 2026">
+<img src="cards/art-1.svg" width="49.5%" alt="Article: Cisco Firewall Flaw CVE-2026-131524: Patch ASA and FTD Now, Dec 17, 2026">
 </picture></a>
-<a href="https://blog.sourav.com.bd/article/apple-micron-deal-us-made-modem-memory"><picture>
+<a href="https://blog.sourav.com.bd/article/tiktok-eu-fine-addictive-design-explained"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-2-m.svg">
-<img src="cards/art-2.svg" width="49.5%" alt="Article: Apple Micron Deal: $8.5B for US-Made iPhone Modem Memory, Dec 16, 2026">
+<img src="cards/art-2.svg" width="49.5%" alt="Article: TikTok EU Fine: €1.91bn Over Addictive Design Explained, Dec 17, 2026">
 </picture></a>
 </p>
 
 <p align="center">
-<a href="https://blog.sourav.com.bd/article/meta-teen-safety-features-break-reminders-instagram-facebook"><picture>
+<a href="https://blog.sourav.com.bd/article/lutnick-nvidia-hearing-china-chips"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-3-m.svg">
-<img src="cards/art-3.svg" width="49.5%" alt="Article: Meta Teen Safety Features: 15-Minute Break Reminders Begin, Dec 16, 2026">
+<img src="cards/art-3.svg" width="49.5%" alt="Article: Lutnick Nvidia Hearing: What the Senate Learned on China Chips, Dec 17, 2026">
 </picture></a>
-<a href="https://blog.sourav.com.bd/article/states-sue-ai-companies-ultrahazardous-ai"><picture>
+<a href="https://blog.sourav.com.bd/article/php-security-update-five-critical-flaws"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-4-m.svg">
-<img src="cards/art-4.svg" width="49.5%" alt="Article: States Sue AI Companies Over &#x27;Ultrahazardous&#x27; AI: Explained, Dec 16, 2026">
+<img src="cards/art-4.svg" width="49.5%" alt="Article: PHP Security Update: 5 Critical Flaws Fixed in 8.6.1, Dec 17, 2026">
 </picture></a>
 </p>
 
 <p align="center">
-<a href="https://blog.sourav.com.bd/article/gemini-titanium-google-cybersecurity-model"><picture>
+<a href="https://blog.sourav.com.bd/article/google-ai-free-search-schools-ftc-settlement"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-5-m.svg">
-<img src="cards/art-5.svg" width="49.5%" alt="Article: Gemini Titanium: Google&#x27;s Cyber Model for Vetted Teams, Dec 16, 2026">
+<img src="cards/art-5.svg" width="49.5%" alt="Article: Google AI-Free Search for Schools After $1B FTC Deal, Dec 17, 2026">
 </picture></a>
 <a href="https://blog.sourav.com.bd"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-6-m.svg">
