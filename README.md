@@ -74,31 +74,31 @@
 </p>
 
 <p align="center">
-<a href="https://blog.sourav.com.bd/article/apple-micron-deal-us-made-modem-memory"><picture>
+<a href="https://blog.sourav.com.bd/article/google-ai-free-search-schools-ftc-settlement"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-1-m.svg">
-<img src="cards/art-1.svg" width="49.5%" alt="Article: Apple Micron Deal: $8.5B for US-Made iPhone Modem Memory, Dec 16, 2026">
+<img src="cards/art-1.svg" width="49.5%" alt="Article: Google AI-Free Search for Schools After $1B FTC Deal, Dec 17, 2026">
 </picture></a>
-<a href="https://blog.sourav.com.bd/article/meta-teen-safety-features-break-reminders-instagram-facebook"><picture>
+<a href="https://blog.sourav.com.bd/article/apple-micron-deal-us-made-modem-memory"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-2-m.svg">
-<img src="cards/art-2.svg" width="49.5%" alt="Article: Meta Teen Safety Features: 15-Minute Break Reminders Begin, Dec 16, 2026">
+<img src="cards/art-2.svg" width="49.5%" alt="Article: Apple Micron Deal: $8.5B for US-Made iPhone Modem Memory, Dec 16, 2026">
 </picture></a>
 </p>
 
 <p align="center">
-<a href="https://blog.sourav.com.bd/article/states-sue-ai-companies-ultrahazardous-ai"><picture>
+<a href="https://blog.sourav.com.bd/article/meta-teen-safety-features-break-reminders-instagram-facebook"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-3-m.svg">
-<img src="cards/art-3.svg" width="49.5%" alt="Article: States Sue AI Companies Over &#x27;Ultrahazardous&#x27; AI: Explained, Dec 16, 2026">
+<img src="cards/art-3.svg" width="49.5%" alt="Article: Meta Teen Safety Features: 15-Minute Break Reminders Begin, Dec 16, 2026">
 </picture></a>
-<a href="https://blog.sourav.com.bd/article/gemini-titanium-google-cybersecurity-model"><picture>
+<a href="https://blog.sourav.com.bd/article/states-sue-ai-companies-ultrahazardous-ai"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-4-m.svg">
-<img src="cards/art-4.svg" width="49.5%" alt="Article: Gemini Titanium: Google&#x27;s Cyber Model for Vetted Teams, Dec 16, 2026">
+<img src="cards/art-4.svg" width="49.5%" alt="Article: States Sue AI Companies Over &#x27;Ultrahazardous&#x27; AI: Explained, Dec 16, 2026">
 </picture></a>
 </p>
 
 <p align="center">
-<a href="https://blog.sourav.com.bd/article/trend-micro-breach-nemesiis-partner-portal"><picture>
+<a href="https://blog.sourav.com.bd/article/gemini-titanium-google-cybersecurity-model"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-5-m.svg">
-<img src="cards/art-5.svg" width="49.5%" alt="Article: Trend Micro Breach: NemesIIS Flaw Hit Partner Portal, Dec 16, 2026">
+<img src="cards/art-5.svg" width="49.5%" alt="Article: Gemini Titanium: Google&#x27;s Cyber Model for Vetted Teams, Dec 16, 2026">
 </picture></a>
 <a href="https://blog.sourav.com.bd"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-6-m.svg">
