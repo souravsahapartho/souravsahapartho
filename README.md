@@ -23,8 +23,8 @@
 
 <p align="center">
 <picture>
-<source media="(max-width: 600px)" srcset="cards/wrapped-2026-17de7fde-m.svg">
-<img src="cards/wrapped-2026-5dbef037.svg" width="100%" alt="2026 Wrapped (Jan 1 - Dec 17, 2026): 4,511 contributions, 231 active days, longest streak 39 days, peak month July with 741, busiest day Dec 13, 2026 with 124. Developer type: The Streak Machine.">
+<source media="(max-width: 600px)" srcset="cards/wrapped-2026-42994b5f-m.svg">
+<img src="cards/wrapped-2026-7a0d5827.svg" width="100%" alt="2026 Wrapped (Jan 1 - Dec 18, 2026): 4,511 contributions, 231 active days, longest streak 39 days, peak month July with 741, busiest day Dec 13, 2026 with 124. Developer type: The Streak Machine.">
 </picture>
 </p>
 
@@ -74,31 +74,31 @@
 </p>
 
 <p align="center">
-<a href="https://blog.sourav.com.bd/article/deloitte-data-breach-payroll-389450-people"><picture>
+<a href="https://blog.sourav.com.bd/article/microsoft-post-quantum-cryptography-2027-deadline"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-1-m.svg">
-<img src="cards/art-1.svg" width="49.5%" alt="Article: Deloitte Data Breach: Payroll Data of 389,450 People, Dec 18, 2026">
+<img src="cards/art-1.svg" width="49.5%" alt="Article: Microsoft Post-Quantum Cryptography Deadline Moves to 2027, Dec 18, 2026">
+</picture></a>
+<a href="https://blog.sourav.com.bd/article/gemini-helium-google-new-model-explained"><picture>
+<source media="(max-width: 600px)" srcset="cards/art-2-m.svg">
+<img src="cards/art-2.svg" width="49.5%" alt="Article: Gemini Helium: Google&#x27;s Cheaper, Faster Model Explained, Dec 18, 2026">
+</picture></a>
+</p>
+
+<p align="center">
+<a href="https://blog.sourav.com.bd/article/deloitte-data-breach-payroll-389450-people"><picture>
+<source media="(max-width: 600px)" srcset="cards/art-3-m.svg">
+<img src="cards/art-3.svg" width="49.5%" alt="Article: Deloitte Data Breach: Payroll Data of 389,450 People, Dec 18, 2026">
 </picture></a>
 <a href="https://blog.sourav.com.bd/article/meta-loses-ofcom-online-safety-act-fines-case"><picture>
-<source media="(max-width: 600px)" srcset="cards/art-2-m.svg">
-<img src="cards/art-2.svg" width="49.5%" alt="Article: Meta Loses Ofcom Fines Case: What the Ruling Means, Dec 18, 2026">
+<source media="(max-width: 600px)" srcset="cards/art-4-m.svg">
+<img src="cards/art-4.svg" width="49.5%" alt="Article: Meta Loses Ofcom Fines Case: What the Ruling Means, Dec 18, 2026">
 </picture></a>
 </p>
 
 <p align="center">
 <a href="https://blog.sourav.com.bd/article/chatgpt-on-apple-watch-dots-what-it-does"><picture>
-<source media="(max-width: 600px)" srcset="cards/art-3-m.svg">
-<img src="cards/art-3.svg" width="49.5%" alt="Article: ChatGPT on Apple Watch: What Dots Can Do on Your Wrist, Dec 18, 2026">
-</picture></a>
-<a href="https://blog.sourav.com.bd/article/google-search-sign-in-limit-three-pages"><picture>
-<source media="(max-width: 600px)" srcset="cards/art-4-m.svg">
-<img src="cards/art-4.svg" width="49.5%" alt="Article: Google Search Sign-In Limit: Only 3 Pages Without Login, Dec 17, 2026">
-</picture></a>
-</p>
-
-<p align="center">
-<a href="https://blog.sourav.com.bd/article/cisco-firewall-flaw-cve-2026-131524-asa-ftd"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-5-m.svg">
-<img src="cards/art-5.svg" width="49.5%" alt="Article: Cisco Firewall Flaw CVE-2026-131524: Patch ASA and FTD Now, Dec 17, 2026">
+<img src="cards/art-5.svg" width="49.5%" alt="Article: ChatGPT on Apple Watch: What Dots Can Do on Your Wrist, Dec 18, 2026">
 </picture></a>
 <a href="https://blog.sourav.com.bd"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-6-m.svg">
