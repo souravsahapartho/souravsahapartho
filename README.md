@@ -74,31 +74,31 @@
 </p>
 
 <p align="center">
-<a href="https://blog.sourav.com.bd/article/chatgpt-on-apple-watch-dots-what-it-does"><picture>
+<a href="https://blog.sourav.com.bd/article/deloitte-data-breach-payroll-389450-people"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-1-m.svg">
-<img src="cards/art-1.svg" width="49.5%" alt="Article: ChatGPT on Apple Watch: What Dots Can Do on Your Wrist, Dec 18, 2026">
+<img src="cards/art-1.svg" width="49.5%" alt="Article: Deloitte Data Breach: Payroll Data of 389,450 People, Dec 18, 2026">
+</picture></a>
+<a href="https://blog.sourav.com.bd/article/meta-loses-ofcom-online-safety-act-fines-case"><picture>
+<source media="(max-width: 600px)" srcset="cards/art-2-m.svg">
+<img src="cards/art-2.svg" width="49.5%" alt="Article: Meta Loses Ofcom Fines Case: What the Ruling Means, Dec 18, 2026">
+</picture></a>
+</p>
+
+<p align="center">
+<a href="https://blog.sourav.com.bd/article/chatgpt-on-apple-watch-dots-what-it-does"><picture>
+<source media="(max-width: 600px)" srcset="cards/art-3-m.svg">
+<img src="cards/art-3.svg" width="49.5%" alt="Article: ChatGPT on Apple Watch: What Dots Can Do on Your Wrist, Dec 18, 2026">
 </picture></a>
 <a href="https://blog.sourav.com.bd/article/google-search-sign-in-limit-three-pages"><picture>
-<source media="(max-width: 600px)" srcset="cards/art-2-m.svg">
-<img src="cards/art-2.svg" width="49.5%" alt="Article: Google Search Sign-In Limit: Only 3 Pages Without Login, Dec 17, 2026">
+<source media="(max-width: 600px)" srcset="cards/art-4-m.svg">
+<img src="cards/art-4.svg" width="49.5%" alt="Article: Google Search Sign-In Limit: Only 3 Pages Without Login, Dec 17, 2026">
 </picture></a>
 </p>
 
 <p align="center">
 <a href="https://blog.sourav.com.bd/article/cisco-firewall-flaw-cve-2026-131524-asa-ftd"><picture>
-<source media="(max-width: 600px)" srcset="cards/art-3-m.svg">
-<img src="cards/art-3.svg" width="49.5%" alt="Article: Cisco Firewall Flaw CVE-2026-131524: Patch ASA and FTD Now, Dec 17, 2026">
-</picture></a>
-<a href="https://blog.sourav.com.bd/article/tiktok-eu-fine-addictive-design-explained"><picture>
-<source media="(max-width: 600px)" srcset="cards/art-4-m.svg">
-<img src="cards/art-4.svg" width="49.5%" alt="Article: TikTok EU Fine: €1.91bn Over Addictive Design Explained, Dec 17, 2026">
-</picture></a>
-</p>
-
-<p align="center">
-<a href="https://blog.sourav.com.bd/article/lutnick-nvidia-hearing-china-chips"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-5-m.svg">
-<img src="cards/art-5.svg" width="49.5%" alt="Article: Lutnick Nvidia Hearing: What the Senate Learned on China Chips, Dec 17, 2026">
+<img src="cards/art-5.svg" width="49.5%" alt="Article: Cisco Firewall Flaw CVE-2026-131524: Patch ASA and FTD Now, Dec 17, 2026">
 </picture></a>
 <a href="https://blog.sourav.com.bd"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-6-m.svg">
