@@ -74,31 +74,31 @@
 </p>
 
 <p align="center">
-<a href="https://blog.sourav.com.bd/article/bank-of-maharashtra-cyber-incident-what-we-know"><picture>
+<a href="https://blog.sourav.com.bd/article/alberta-data-breach-350000-people-affected"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-1-m.svg">
-<img src="cards/art-1.svg" width="49.5%" alt="Article: Bank of Maharashtra Cyber Incident: What We Know So Far, Dec 19, 2026">
+<img src="cards/art-1.svg" width="49.5%" alt="Article: Alberta Data Breach: 350,000 People May Be Affected, Dec 20, 2026">
 </picture></a>
-<a href="https://blog.sourav.com.bd/article/ai-air-traffic-control-faa-plan"><picture>
+<a href="https://blog.sourav.com.bd/article/bank-of-maharashtra-cyber-incident-what-we-know"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-2-m.svg">
-<img src="cards/art-2.svg" width="49.5%" alt="Article: AI Air Traffic Control: What the FAA Is Reportedly Planning, Dec 19, 2026">
+<img src="cards/art-2.svg" width="49.5%" alt="Article: Bank of Maharashtra Cyber Incident: What We Know So Far, Dec 19, 2026">
 </picture></a>
 </p>
 
 <p align="center">
-<a href="https://blog.sourav.com.bd/article/neel-nanda-resigns-google-deepmind-ai-chernobyl"><picture>
+<a href="https://blog.sourav.com.bd/article/ai-air-traffic-control-faa-plan"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-3-m.svg">
-<img src="cards/art-3.svg" width="49.5%" alt="Article: Neel Nanda Resigns From Google DeepMind: What He Warned, Dec 19, 2026">
+<img src="cards/art-3.svg" width="49.5%" alt="Article: AI Air Traffic Control: What the FAA Is Reportedly Planning, Dec 19, 2026">
 </picture></a>
-<a href="https://blog.sourav.com.bd/article/meta-muse-interests-ads-facebook-instagram"><picture>
+<a href="https://blog.sourav.com.bd/article/neel-nanda-resigns-google-deepmind-ai-chernobyl"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-4-m.svg">
-<img src="cards/art-4.svg" width="49.5%" alt="Article: Meta Muse Ads: How Your Chats Can Shape Instagram Ads, Dec 19, 2026">
+<img src="cards/art-4.svg" width="49.5%" alt="Article: Neel Nanda Resigns From Google DeepMind: What He Warned, Dec 19, 2026">
 </picture></a>
 </p>
 
 <p align="center">
-<a href="https://blog.sourav.com.bd/article/orlen-cyberattack-tauron-poland-what-we-know"><picture>
+<a href="https://blog.sourav.com.bd/article/meta-muse-interests-ads-facebook-instagram"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-5-m.svg">
-<img src="cards/art-5.svg" width="49.5%" alt="Article: Orlen Cyberattack: What We Know About Poland&#x27;s Fuel Hit, Dec 18, 2026">
+<img src="cards/art-5.svg" width="49.5%" alt="Article: Meta Muse Ads: How Your Chats Can Shape Instagram Ads, Dec 19, 2026">
 </picture></a>
 <a href="https://blog.sourav.com.bd"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-6-m.svg">
