@@ -74,31 +74,31 @@
 </p>
 
 <p align="center">
-<a href="https://blog.sourav.com.bd/article/anthropic-rattle-language-proves-code-correct"><picture>
+<a href="https://blog.sourav.com.bd/article/senate-passes-chip-export-controls-what-happens-next"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-1-m.svg">
-<img src="cards/art-1.svg" width="49.5%" alt="Article: Anthropic Rattle: A Language That Proves Code Correct, Dec 20, 2026">
+<img src="cards/art-1.svg" width="49.5%" alt="Article: Senate Passes Chip Export Controls: What Happens Next, Dec 20, 2026">
 </picture></a>
-<a href="https://blog.sourav.com.bd/article/openai-birch-swinnerton-dyer-claim-what-is-known"><picture>
+<a href="https://blog.sourav.com.bd/article/anthropic-rattle-language-proves-code-correct"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-2-m.svg">
-<img src="cards/art-2.svg" width="49.5%" alt="Article: OpenAI Birch and Swinnerton-Dyer Claim: What Is Known, Dec 20, 2026">
+<img src="cards/art-2.svg" width="49.5%" alt="Article: Anthropic Rattle: A Language That Proves Code Correct, Dec 20, 2026">
 </picture></a>
 </p>
 
 <p align="center">
-<a href="https://blog.sourav.com.bd/article/surveillance-pricing-ban-hochul-veto-explained"><picture>
+<a href="https://blog.sourav.com.bd/article/openai-birch-swinnerton-dyer-claim-what-is-known"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-3-m.svg">
-<img src="cards/art-3.svg" width="49.5%" alt="Article: Surveillance Pricing Ban: Hochul Veto Explained, Dec 20, 2026">
+<img src="cards/art-3.svg" width="49.5%" alt="Article: OpenAI Birch and Swinnerton-Dyer Claim: What Is Known, Dec 20, 2026">
 </picture></a>
-<a href="https://blog.sourav.com.bd/article/alberta-data-breach-350000-people-affected"><picture>
+<a href="https://blog.sourav.com.bd/article/surveillance-pricing-ban-hochul-veto-explained"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-4-m.svg">
-<img src="cards/art-4.svg" width="49.5%" alt="Article: Alberta Data Breach: 350,000 People May Be Affected, Dec 20, 2026">
+<img src="cards/art-4.svg" width="49.5%" alt="Article: Surveillance Pricing Ban: Hochul Veto Explained, Dec 20, 2026">
 </picture></a>
 </p>
 
 <p align="center">
-<a href="https://blog.sourav.com.bd/article/bank-of-maharashtra-cyber-incident-what-we-know"><picture>
+<a href="https://blog.sourav.com.bd/article/alberta-data-breach-350000-people-affected"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-5-m.svg">
-<img src="cards/art-5.svg" width="49.5%" alt="Article: Bank of Maharashtra Cyber Incident: What We Know So Far, Dec 19, 2026">
+<img src="cards/art-5.svg" width="49.5%" alt="Article: Alberta Data Breach: 350,000 People May Be Affected, Dec 20, 2026">
 </picture></a>
 <a href="https://blog.sourav.com.bd"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-6-m.svg">
