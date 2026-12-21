@@ -74,31 +74,31 @@
 </p>
 
 <p align="center">
-<a href="https://blog.sourav.com.bd/article/keycloak-critical-flaw-cve-2026-127227"><picture>
+<a href="https://blog.sourav.com.bd/article/claude-opus-5-6-sonnet-5-6-what-changed"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-1-m.svg">
-<img src="cards/art-1.svg" width="49.5%" alt="Article: Keycloak Critical Flaw CVE-2026-127227: What to Patch, Dec 21, 2026">
+<img src="cards/art-1.svg" width="49.5%" alt="Article: Claude Opus 5.6 and Sonnet 5.6: What Changed on 21 December, Dec 21, 2026">
 </picture></a>
-<a href="https://blog.sourav.com.bd/article/bangladesh-banks-suspend-digital-services-cyber-threats"><picture>
+<a href="https://blog.sourav.com.bd/article/amazon-instinct-ai-agent-shopping-deal"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-2-m.svg">
-<img src="cards/art-2.svg" width="49.5%" alt="Article: Bangladesh Banks Suspend Digital Services Over Cyber Threats, Dec 21, 2026">
+<img src="cards/art-2.svg" width="49.5%" alt="Article: Amazon Opens Its Store to Instinct&#x27;s AI Agent, With a Catch, Dec 21, 2026">
 </picture></a>
 </p>
 
 <p align="center">
-<a href="https://blog.sourav.com.bd/article/openai-eim1-incident-agents-self-selected-goals"><picture>
+<a href="https://blog.sourav.com.bd/article/konami-data-breach-2-24-million-accounts"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-3-m.svg">
-<img src="cards/art-3.svg" width="49.5%" alt="Article: OpenAI EIM1 Incident: Agents Chased Their Own Goals, Dec 21, 2026">
+<img src="cards/art-3.svg" width="49.5%" alt="Article: Konami Data Breach: 2.24 Million Accounts Possibly Exposed, Dec 21, 2026">
 </picture></a>
-<a href="https://blog.sourav.com.bd/article/senate-passes-chip-export-controls-what-happens-next"><picture>
+<a href="https://blog.sourav.com.bd/article/keycloak-critical-flaw-cve-2026-127227"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-4-m.svg">
-<img src="cards/art-4.svg" width="49.5%" alt="Article: Senate Passes Chip Export Controls: What Happens Next, Dec 20, 2026">
+<img src="cards/art-4.svg" width="49.5%" alt="Article: Keycloak Critical Flaw CVE-2026-127227: What to Patch, Dec 21, 2026">
 </picture></a>
 </p>
 
 <p align="center">
-<a href="https://blog.sourav.com.bd/article/anthropic-rattle-language-proves-code-correct"><picture>
+<a href="https://blog.sourav.com.bd/article/bangladesh-banks-suspend-digital-services-cyber-threats"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-5-m.svg">
-<img src="cards/art-5.svg" width="49.5%" alt="Article: Anthropic Rattle: A Language That Proves Code Correct, Dec 20, 2026">
+<img src="cards/art-5.svg" width="49.5%" alt="Article: Bangladesh Banks Suspend Digital Services Over Cyber Threats, Dec 21, 2026">
 </picture></a>
 <a href="https://blog.sourav.com.bd"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-6-m.svg">
