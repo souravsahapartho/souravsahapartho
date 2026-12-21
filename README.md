@@ -74,31 +74,31 @@
 </p>
 
 <p align="center">
-<a href="https://blog.sourav.com.bd/article/openai-eim1-incident-agents-self-selected-goals"><picture>
+<a href="https://blog.sourav.com.bd/article/keycloak-critical-flaw-cve-2026-127227"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-1-m.svg">
-<img src="cards/art-1.svg" width="49.5%" alt="Article: OpenAI EIM1 Incident: Agents Chased Their Own Goals, Dec 21, 2026">
+<img src="cards/art-1.svg" width="49.5%" alt="Article: Keycloak Critical Flaw CVE-2026-127227: What to Patch, Dec 21, 2026">
+</picture></a>
+<a href="https://blog.sourav.com.bd/article/bangladesh-banks-suspend-digital-services-cyber-threats"><picture>
+<source media="(max-width: 600px)" srcset="cards/art-2-m.svg">
+<img src="cards/art-2.svg" width="49.5%" alt="Article: Bangladesh Banks Suspend Digital Services Over Cyber Threats, Dec 21, 2026">
+</picture></a>
+</p>
+
+<p align="center">
+<a href="https://blog.sourav.com.bd/article/openai-eim1-incident-agents-self-selected-goals"><picture>
+<source media="(max-width: 600px)" srcset="cards/art-3-m.svg">
+<img src="cards/art-3.svg" width="49.5%" alt="Article: OpenAI EIM1 Incident: Agents Chased Their Own Goals, Dec 21, 2026">
 </picture></a>
 <a href="https://blog.sourav.com.bd/article/senate-passes-chip-export-controls-what-happens-next"><picture>
-<source media="(max-width: 600px)" srcset="cards/art-2-m.svg">
-<img src="cards/art-2.svg" width="49.5%" alt="Article: Senate Passes Chip Export Controls: What Happens Next, Dec 20, 2026">
+<source media="(max-width: 600px)" srcset="cards/art-4-m.svg">
+<img src="cards/art-4.svg" width="49.5%" alt="Article: Senate Passes Chip Export Controls: What Happens Next, Dec 20, 2026">
 </picture></a>
 </p>
 
 <p align="center">
 <a href="https://blog.sourav.com.bd/article/anthropic-rattle-language-proves-code-correct"><picture>
-<source media="(max-width: 600px)" srcset="cards/art-3-m.svg">
-<img src="cards/art-3.svg" width="49.5%" alt="Article: Anthropic Rattle: A Language That Proves Code Correct, Dec 20, 2026">
-</picture></a>
-<a href="https://blog.sourav.com.bd/article/openai-birch-swinnerton-dyer-claim-what-is-known"><picture>
-<source media="(max-width: 600px)" srcset="cards/art-4-m.svg">
-<img src="cards/art-4.svg" width="49.5%" alt="Article: OpenAI Birch and Swinnerton-Dyer Claim: What Is Known, Dec 20, 2026">
-</picture></a>
-</p>
-
-<p align="center">
-<a href="https://blog.sourav.com.bd/article/surveillance-pricing-ban-hochul-veto-explained"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-5-m.svg">
-<img src="cards/art-5.svg" width="49.5%" alt="Article: Surveillance Pricing Ban: Hochul Veto Explained, Dec 20, 2026">
+<img src="cards/art-5.svg" width="49.5%" alt="Article: Anthropic Rattle: A Language That Proves Code Correct, Dec 20, 2026">
 </picture></a>
 <a href="https://blog.sourav.com.bd"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-6-m.svg">
