@@ -16,15 +16,15 @@
 
 <details>
 <summary><picture>
-<source media="(max-width: 600px)" srcset="cards/wrapped-2026-button-09da80f9-m.svg">
-<img src="cards/wrapped-2026-button-4c47ead1.svg" width="94%" align="middle" alt="2026 Wrapped: my year in code. 4,511 contributions. Click to open or close.">
+<source media="(max-width: 600px)" srcset="cards/wrapped-2026-button-0cdf8129-m.svg">
+<img src="cards/wrapped-2026-button-91ae16d2.svg" width="94%" align="middle" alt="2026 Wrapped: my year in code. 4,518 contributions. Click to open or close.">
 </picture></summary>
 <br>
 
 <p align="center">
 <picture>
-<source media="(max-width: 600px)" srcset="cards/wrapped-2026-2caefd99-m.svg">
-<img src="cards/wrapped-2026-29527847.svg" width="100%" alt="2026 Wrapped (Jan 1 - Dec 20, 2026): 4,511 contributions, 231 active days, longest streak 39 days, peak month July with 741, busiest day Dec 13, 2026 with 124. Developer type: The Streak Machine.">
+<source media="(max-width: 600px)" srcset="cards/wrapped-2026-8dd32b26-m.svg">
+<img src="cards/wrapped-2026-f4526792.svg" width="100%" alt="2026 Wrapped (Jan 1 - Dec 22, 2026): 4,518 contributions, 232 active days, longest streak 39 days, peak month July with 741, busiest day Dec 13, 2026 with 124. Developer type: The Streak Machine.">
 </picture>
 </p>
 
@@ -62,7 +62,7 @@
 <p align="center">
 <picture>
 <source media="(max-width: 600px)" srcset="cards/activity-m.svg">
-<img src="cards/activity.svg" width="100%" alt="Section: Activity Contributions per month, Jan 2026 to Dec 2026: 4511 in total. Current streak 0 days, longest 39, 238 active days, busiest day Dec 13, 2026 with 124 contributions. Languages across my repositories: JavaScript 23.6%, HTML 23.2%, TypeScript 13.8%, Dart 12.4%, Python 11.9%, CSS 10.9%, C++ 2.6%, Other 1.7% (bytes of code). Contribution graph for the last year in red: 4643 contributions in the last year, 5396 all time.">
+<img src="cards/activity.svg" width="100%" alt="Section: Activity Contributions per month, Jan 2026 to Dec 2026: 4518 in total. Current streak 1 days, longest 39, 239 active days, busiest day Dec 13, 2026 with 124 contributions. Languages across my repositories: JavaScript 23.6%, HTML 23.2%, TypeScript 13.8%, Dart 12.4%, Python 11.9%, CSS 10.9%, C++ 2.6%, Other 1.7% (bytes of code). Contribution graph for the last year in red: 4650 contributions in the last year, 5403 all time.">
 </picture>
 </p>
 
