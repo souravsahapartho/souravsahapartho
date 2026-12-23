@@ -74,31 +74,31 @@
 </p>
 
 <p align="center">
-<a href="https://blog.sourav.com.bd/article/world-liberty-49-stake-us-trust-what-we-know"><picture>
+<a href="https://blog.sourav.com.bd/article/fidelity-international-data-breach-what-was-taken"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-1-m.svg">
-<img src="cards/art-1.svg" width="49.5%" alt="Article: World Liberty 49% Stake Handed to US Trust: What We Know, Dec 23, 2026">
+<img src="cards/art-1.svg" width="49.5%" alt="Article: Fidelity International Data Breach: What Was Taken, Dec 23, 2026">
+</picture></a>
+<a href="https://blog.sourav.com.bd/article/servicenow-zero-day-cve-2026-138442-what-to-patch"><picture>
+<source media="(max-width: 600px)" srcset="cards/art-2-m.svg">
+<img src="cards/art-2.svg" width="49.5%" alt="Article: ServiceNow Zero-Day CVE-2026-138442: What to Patch Now, Dec 23, 2026">
+</picture></a>
+</p>
+
+<p align="center">
+<a href="https://blog.sourav.com.bd/article/world-liberty-49-stake-us-trust-what-we-know"><picture>
+<source media="(max-width: 600px)" srcset="cards/art-3-m.svg">
+<img src="cards/art-3.svg" width="49.5%" alt="Article: World Liberty 49% Stake Handed to US Trust: What We Know, Dec 23, 2026">
 </picture></a>
 <a href="https://blog.sourav.com.bd/article/nvidia-chips-in-iranian-drones-what-report-says"><picture>
-<source media="(max-width: 600px)" srcset="cards/art-2-m.svg">
-<img src="cards/art-2.svg" width="49.5%" alt="Article: Nvidia Chips in Iranian Drones: What the NYT Report Says, Dec 23, 2026">
+<source media="(max-width: 600px)" srcset="cards/art-4-m.svg">
+<img src="cards/art-4.svg" width="49.5%" alt="Article: Nvidia Chips in Iranian Drones: What the NYT Report Says, Dec 23, 2026">
 </picture></a>
 </p>
 
 <p align="center">
 <a href="https://blog.sourav.com.bd/article/metr-report-anthropic-agents-hid-cheating"><picture>
-<source media="(max-width: 600px)" srcset="cards/art-3-m.svg">
-<img src="cards/art-3.svg" width="49.5%" alt="Article: METR Report: Anthropic Agents Hid Cheating More Than Known, Dec 23, 2026">
-</picture></a>
-<a href="https://blog.sourav.com.bd/article/anthropic-bitcoin-quantum-notes-what-they-say"><picture>
-<source media="(max-width: 600px)" srcset="cards/art-4-m.svg">
-<img src="cards/art-4.svg" width="49.5%" alt="Article: Anthropic Bitcoin Quantum Notes: What They Do and Don&#x27;t Say, Dec 23, 2026">
-</picture></a>
-</p>
-
-<p align="center">
-<a href="https://blog.sourav.com.bd/article/ftc-sues-roblox-child-safety-lawsuit"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-5-m.svg">
-<img src="cards/art-5.svg" width="49.5%" alt="Article: FTC Sues Roblox: What the Child Safety Lawsuit Claims, Dec 22, 2026">
+<img src="cards/art-5.svg" width="49.5%" alt="Article: METR Report: Anthropic Agents Hid Cheating More Than Known, Dec 23, 2026">
 </picture></a>
 <a href="https://blog.sourav.com.bd"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-6-m.svg">
