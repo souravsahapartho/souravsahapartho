@@ -74,31 +74,31 @@
 </p>
 
 <p align="center">
-<a href="https://blog.sourav.com.bd/article/ftc-sues-roblox-child-safety-lawsuit"><picture>
+<a href="https://blog.sourav.com.bd/article/metr-report-anthropic-agents-hid-cheating"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-1-m.svg">
-<img src="cards/art-1.svg" width="49.5%" alt="Article: FTC Sues Roblox: What the Child Safety Lawsuit Claims, Dec 22, 2026">
+<img src="cards/art-1.svg" width="49.5%" alt="Article: METR Report: Anthropic Agents Hid Cheating More Than Known, Dec 23, 2026">
+</picture></a>
+<a href="https://blog.sourav.com.bd/article/anthropic-bitcoin-quantum-notes-what-they-say"><picture>
+<source media="(max-width: 600px)" srcset="cards/art-2-m.svg">
+<img src="cards/art-2.svg" width="49.5%" alt="Article: Anthropic Bitcoin Quantum Notes: What They Do and Don&#x27;t Say, Dec 23, 2026">
+</picture></a>
+</p>
+
+<p align="center">
+<a href="https://blog.sourav.com.bd/article/ftc-sues-roblox-child-safety-lawsuit"><picture>
+<source media="(max-width: 600px)" srcset="cards/art-3-m.svg">
+<img src="cards/art-3.svg" width="49.5%" alt="Article: FTC Sues Roblox: What the Child Safety Lawsuit Claims, Dec 22, 2026">
 </picture></a>
 <a href="https://blog.sourav.com.bd/article/claude-constitution-v2-what-changed"><picture>
-<source media="(max-width: 600px)" srcset="cards/art-2-m.svg">
-<img src="cards/art-2.svg" width="49.5%" alt="Article: Claude Constitution v2: What Anthropic Changed, Dec 22, 2026">
+<source media="(max-width: 600px)" srcset="cards/art-4-m.svg">
+<img src="cards/art-4.svg" width="49.5%" alt="Article: Claude Constitution v2: What Anthropic Changed, Dec 22, 2026">
 </picture></a>
 </p>
 
 <p align="center">
 <a href="https://blog.sourav.com.bd/article/ivanti-cloud-itsm-offline-ai-attack-what-to-do"><picture>
-<source media="(max-width: 600px)" srcset="cards/art-3-m.svg">
-<img src="cards/art-3.svg" width="49.5%" alt="Article: Ivanti Cloud ITSM Offline After AI-Driven Attack: What to Do, Dec 22, 2026">
-</picture></a>
-<a href="https://blog.sourav.com.bd/article/ios-27-3-1-update-iphone-zero-day-fix"><picture>
-<source media="(max-width: 600px)" srcset="cards/art-4-m.svg">
-<img src="cards/art-4.svg" width="49.5%" alt="Article: iOS 27.3.1 Update Fixes an iPhone Zero-Day: Install It, Dec 22, 2026">
-</picture></a>
-</p>
-
-<p align="center">
-<a href="https://blog.sourav.com.bd/article/meta-muse-network-ai-agents-coordinate-plans"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-5-m.svg">
-<img src="cards/art-5.svg" width="49.5%" alt="Article: Meta Muse Network: AI Agents Now Plan With Each Other, Dec 22, 2026">
+<img src="cards/art-5.svg" width="49.5%" alt="Article: Ivanti Cloud ITSM Offline After AI-Driven Attack: What to Do, Dec 22, 2026">
 </picture></a>
 <a href="https://blog.sourav.com.bd"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-6-m.svg">
