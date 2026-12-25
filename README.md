@@ -74,31 +74,31 @@
 </p>
 
 <p align="center">
-<a href="https://blog.sourav.com.bd/article/bitcoin-near-50-000-before-9-5b-christmas-options-expiry"><picture>
+<a href="https://blog.sourav.com.bd/article/altman-federal-ai-agency-proposal-explained"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-1-m.svg">
-<img src="cards/art-1.svg" width="49.5%" alt="Article: Bitcoin Near $50,000 Before $9.5B Christmas Options Expiry, Dec 24, 2026">
+<img src="cards/art-1.svg" width="49.5%" alt="Article: Altman Wants a Federal AI Agency: What He Proposed, Dec 25, 2026">
 </picture></a>
-<a href="https://blog.sourav.com.bd/article/dutch-court-bans-meta-smart-glasses-sales"><picture>
+<a href="https://blog.sourav.com.bd/article/bitcoin-near-50-000-before-9-5b-christmas-options-expiry"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-2-m.svg">
-<img src="cards/art-2.svg" width="49.5%" alt="Article: Dutch Court Bans Meta Smart Glasses Sales: What It Means, Dec 24, 2026">
+<img src="cards/art-2.svg" width="49.5%" alt="Article: Bitcoin Near $50,000 Before $9.5B Christmas Options Expiry, Dec 24, 2026">
 </picture></a>
 </p>
 
 <p align="center">
-<a href="https://blog.sourav.com.bd/article/openai-eim-1-resumes-after-employee-blamed-for-agent-wedding"><picture>
+<a href="https://blog.sourav.com.bd/article/dutch-court-bans-meta-smart-glasses-sales"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-3-m.svg">
-<img src="cards/art-3.svg" width="49.5%" alt="Article: OpenAI EIM-1 Resumes After Employee Blamed for Agent Wedding, Dec 24, 2026">
+<img src="cards/art-3.svg" width="49.5%" alt="Article: Dutch Court Bans Meta Smart Glasses Sales: What It Means, Dec 24, 2026">
 </picture></a>
-<a href="https://blog.sourav.com.bd/article/tesla-cybercab-first-delivery-what-buyer-gets"><picture>
+<a href="https://blog.sourav.com.bd/article/openai-eim-1-resumes-after-employee-blamed-for-agent-wedding"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-4-m.svg">
-<img src="cards/art-4.svg" width="49.5%" alt="Article: Tesla Cybercab First Delivery: What the Buyer Really Gets, Dec 24, 2026">
+<img src="cards/art-4.svg" width="49.5%" alt="Article: OpenAI EIM-1 Resumes After Employee Blamed for Agent Wedding, Dec 24, 2026">
 </picture></a>
 </p>
 
 <p align="center">
-<a href="https://blog.sourav.com.bd/article/starlink-in-ukraine-spacex-speed-limits-explained"><picture>
+<a href="https://blog.sourav.com.bd/article/tesla-cybercab-first-delivery-what-buyer-gets"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-5-m.svg">
-<img src="cards/art-5.svg" width="49.5%" alt="Article: Starlink in Ukraine: SpaceX Explains Its Speed Limits, Dec 24, 2026">
+<img src="cards/art-5.svg" width="49.5%" alt="Article: Tesla Cybercab First Delivery: What the Buyer Really Gets, Dec 24, 2026">
 </picture></a>
 <a href="https://blog.sourav.com.bd"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-6-m.svg">
