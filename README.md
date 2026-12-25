@@ -23,8 +23,8 @@
 
 <p align="center">
 <picture>
-<source media="(max-width: 600px)" srcset="cards/wrapped-2026-e9e4eec2-m.svg">
-<img src="cards/wrapped-2026-bb76fc48.svg" width="100%" alt="2026 Wrapped (Jan 1 - Dec 24, 2026): 4,559 contributions, 234 active days, longest streak 39 days, peak month July with 741, busiest day Dec 13, 2026 with 124. Developer type: The Streak Machine.">
+<source media="(max-width: 600px)" srcset="cards/wrapped-2026-c83235ab-m.svg">
+<img src="cards/wrapped-2026-bf471136.svg" width="100%" alt="2026 Wrapped (Jan 1 - Dec 25, 2026): 4,559 contributions, 234 active days, longest streak 39 days, peak month July with 741, busiest day Dec 13, 2026 with 124. Developer type: The Streak Machine.">
 </picture>
 </p>
 
@@ -62,7 +62,7 @@
 <p align="center">
 <picture>
 <source media="(max-width: 600px)" srcset="cards/activity-m.svg">
-<img src="cards/activity.svg" width="100%" alt="Section: Activity Contributions per month, Jan 2026 to Dec 2026: 4559 in total. Current streak 1 days, longest 39, 241 active days, busiest day Dec 13, 2026 with 124 contributions. Languages across my repositories: HTML 35.0%, JavaScript 20.2%, TypeScript 11.6%, Dart 10.4%, Python 10.1%, CSS 9.2%, C++ 2.2%, Other 1.4% (bytes of code). Contribution graph for the last year in red: 4691 contributions in the last year, 5444 all time.">
+<img src="cards/activity.svg" width="100%" alt="Section: Activity Contributions per month, Jan 2026 to Dec 2026: 4559 in total. Current streak 0 days, longest 39, 241 active days, busiest day Dec 13, 2026 with 124 contributions. Languages across my repositories: HTML 35.0%, JavaScript 20.2%, TypeScript 11.6%, Dart 10.4%, Python 10.1%, CSS 9.2%, C++ 2.2%, Other 1.4% (bytes of code). Contribution graph for the last year in red: 4691 contributions in the last year, 5444 all time.">
 </picture>
 </p>
 
@@ -74,31 +74,31 @@
 </p>
 
 <p align="center">
-<a href="https://blog.sourav.com.bd/article/coinbase-deposit-bug-corporate-cash-stolen"><picture>
+<a href="https://blog.sourav.com.bd/article/pope-leo-xiv-christmas-ai-warning-what-he-said"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-1-m.svg">
-<img src="cards/art-1.svg" width="49.5%" alt="Article: Coinbase Bug Theft: Company Cash Taken, Users Say Safe, Dec 25, 2026">
+<img src="cards/art-1.svg" width="49.5%" alt="Article: Pope Leo XIV&#x27;s Christmas AI Warning: What He Actually Said, Dec 25, 2026">
 </picture></a>
-<a href="https://blog.sourav.com.bd/article/south-korea-customs-breach-860000-travellers"><picture>
+<a href="https://blog.sourav.com.bd/article/coinbase-deposit-bug-corporate-cash-stolen"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-2-m.svg">
-<img src="cards/art-2.svg" width="49.5%" alt="Article: South Korea Customs Breach: 860,000 Travellers&#x27; Data, Dec 25, 2026">
+<img src="cards/art-2.svg" width="49.5%" alt="Article: Coinbase Bug Theft: Company Cash Taken, Users Say Safe, Dec 25, 2026">
 </picture></a>
 </p>
 
 <p align="center">
-<a href="https://blog.sourav.com.bd/article/altman-federal-ai-agency-proposal-explained"><picture>
+<a href="https://blog.sourav.com.bd/article/south-korea-customs-breach-860000-travellers"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-3-m.svg">
-<img src="cards/art-3.svg" width="49.5%" alt="Article: Altman Wants a Federal AI Agency: What He Proposed, Dec 25, 2026">
+<img src="cards/art-3.svg" width="49.5%" alt="Article: South Korea Customs Breach: 860,000 Travellers&#x27; Data, Dec 25, 2026">
 </picture></a>
-<a href="https://blog.sourav.com.bd/article/bitcoin-near-50-000-before-9-5b-christmas-options-expiry"><picture>
+<a href="https://blog.sourav.com.bd/article/altman-federal-ai-agency-proposal-explained"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-4-m.svg">
-<img src="cards/art-4.svg" width="49.5%" alt="Article: Bitcoin Near $50,000 Before $9.5B Christmas Options Expiry, Dec 24, 2026">
+<img src="cards/art-4.svg" width="49.5%" alt="Article: Altman Wants a Federal AI Agency: What He Proposed, Dec 25, 2026">
 </picture></a>
 </p>
 
 <p align="center">
-<a href="https://blog.sourav.com.bd/article/dutch-court-bans-meta-smart-glasses-sales"><picture>
+<a href="https://blog.sourav.com.bd/article/bitcoin-near-50-000-before-9-5b-christmas-options-expiry"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-5-m.svg">
-<img src="cards/art-5.svg" width="49.5%" alt="Article: Dutch Court Bans Meta Smart Glasses Sales: What It Means, Dec 24, 2026">
+<img src="cards/art-5.svg" width="49.5%" alt="Article: Bitcoin Near $50,000 Before $9.5B Christmas Options Expiry, Dec 24, 2026">
 </picture></a>
 <a href="https://blog.sourav.com.bd"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-6-m.svg">
