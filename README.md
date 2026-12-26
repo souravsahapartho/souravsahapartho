@@ -23,8 +23,8 @@
 
 <p align="center">
 <picture>
-<source media="(max-width: 600px)" srcset="cards/wrapped-2026-c83235ab-m.svg">
-<img src="cards/wrapped-2026-bf471136.svg" width="100%" alt="2026 Wrapped (Jan 1 - Dec 25, 2026): 4,559 contributions, 234 active days, longest streak 39 days, peak month July with 741, busiest day Dec 13, 2026 with 124. Developer type: The Streak Machine.">
+<source media="(max-width: 600px)" srcset="cards/wrapped-2026-f223a88f-m.svg">
+<img src="cards/wrapped-2026-bfd22178.svg" width="100%" alt="2026 Wrapped (Jan 1 - Dec 26, 2026): 4,559 contributions, 234 active days, longest streak 39 days, peak month July with 741, busiest day Dec 13, 2026 with 124. Developer type: The Streak Machine.">
 </picture>
 </p>
 
@@ -62,7 +62,7 @@
 <p align="center">
 <picture>
 <source media="(max-width: 600px)" srcset="cards/activity-m.svg">
-<img src="cards/activity.svg" width="100%" alt="Section: Activity Contributions per month, Jan 2026 to Dec 2026: 4559 in total. Current streak 0 days, longest 39, 241 active days, busiest day Dec 13, 2026 with 124 contributions. Languages across my repositories: HTML 35.0%, JavaScript 20.2%, TypeScript 11.6%, Dart 10.4%, Python 10.1%, CSS 9.2%, C++ 2.2%, Other 1.4% (bytes of code). Contribution graph for the last year in red: 4691 contributions in the last year, 5444 all time.">
+<img src="cards/activity.svg" width="100%" alt="Section: Activity Contributions per month, Jan 2026 to Dec 2026: 4559 in total. Current streak 0 days, longest 39, 238 active days, busiest day Dec 13, 2026 with 124 contributions. Languages across my repositories: HTML 35.0%, JavaScript 20.2%, TypeScript 11.6%, Dart 10.4%, Python 10.1%, CSS 9.2%, C++ 2.2%, Other 1.4% (bytes of code). Contribution graph for the last year in red: 4691 contributions in the last year, 5444 all time.">
 </picture>
 </p>
 
@@ -74,31 +74,31 @@
 </p>
 
 <p align="center">
-<a href="https://blog.sourav.com.bd/article/nexi-breach-card-data-42000-transactions-cvv"><picture>
+<a href="https://blog.sourav.com.bd/article/rogers-data-breach-internet-tv-customers-what-to-do"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-1-m.svg">
-<img src="cards/art-1.svg" width="49.5%" alt="Article: Nexi Breach: Card Data From 42,000 Payments Stolen, Dec 26, 2026">
+<img src="cards/art-1.svg" width="49.5%" alt="Article: Rogers Data Breach: What Internet and TV Customers Should Do, Dec 26, 2026">
 </picture></a>
-<a href="https://blog.sourav.com.bd/article/bangladesh-bank-cyberattacks-when-banks-must-refund-you"><picture>
+<a href="https://blog.sourav.com.bd/article/nexi-breach-card-data-42000-transactions-cvv"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-2-m.svg">
-<img src="cards/art-2.svg" width="49.5%" alt="Article: Bangladesh Bank Cyberattacks: When Banks Must Refund You, Dec 26, 2026">
+<img src="cards/art-2.svg" width="49.5%" alt="Article: Nexi Breach: Card Data From 42,000 Payments Stolen, Dec 26, 2026">
 </picture></a>
 </p>
 
 <p align="center">
-<a href="https://blog.sourav.com.bd/article/pope-leo-xiv-christmas-ai-warning-what-he-said"><picture>
+<a href="https://blog.sourav.com.bd/article/bangladesh-bank-cyberattacks-when-banks-must-refund-you"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-3-m.svg">
-<img src="cards/art-3.svg" width="49.5%" alt="Article: Pope Leo XIV&#x27;s Christmas AI Warning: What He Actually Said, Dec 25, 2026">
+<img src="cards/art-3.svg" width="49.5%" alt="Article: Bangladesh Bank Cyberattacks: When Banks Must Refund You, Dec 26, 2026">
 </picture></a>
-<a href="https://blog.sourav.com.bd/article/coinbase-deposit-bug-corporate-cash-stolen"><picture>
+<a href="https://blog.sourav.com.bd/article/pope-leo-xiv-christmas-ai-warning-what-he-said"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-4-m.svg">
-<img src="cards/art-4.svg" width="49.5%" alt="Article: Coinbase Bug Theft: Company Cash Taken, Users Say Safe, Dec 25, 2026">
+<img src="cards/art-4.svg" width="49.5%" alt="Article: Pope Leo XIV&#x27;s Christmas AI Warning: What He Actually Said, Dec 25, 2026">
 </picture></a>
 </p>
 
 <p align="center">
-<a href="https://blog.sourav.com.bd/article/south-korea-customs-breach-860000-travellers"><picture>
+<a href="https://blog.sourav.com.bd/article/coinbase-deposit-bug-corporate-cash-stolen"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-5-m.svg">
-<img src="cards/art-5.svg" width="49.5%" alt="Article: South Korea Customs Breach: 860,000 Travellers&#x27; Data, Dec 25, 2026">
+<img src="cards/art-5.svg" width="49.5%" alt="Article: Coinbase Bug Theft: Company Cash Taken, Users Say Safe, Dec 25, 2026">
 </picture></a>
 <a href="https://blog.sourav.com.bd"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-6-m.svg">
