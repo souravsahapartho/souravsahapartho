@@ -74,31 +74,31 @@
 </p>
 
 <p align="center">
-<a href="https://blog.sourav.com.bd/article/pope-leo-xiv-christmas-ai-warning-what-he-said"><picture>
+<a href="https://blog.sourav.com.bd/article/nexi-breach-card-data-42000-transactions-cvv"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-1-m.svg">
-<img src="cards/art-1.svg" width="49.5%" alt="Article: Pope Leo XIV&#x27;s Christmas AI Warning: What He Actually Said, Dec 25, 2026">
+<img src="cards/art-1.svg" width="49.5%" alt="Article: Nexi Breach: Card Data From 42,000 Payments Stolen, Dec 26, 2026">
+</picture></a>
+<a href="https://blog.sourav.com.bd/article/bangladesh-bank-cyberattacks-when-banks-must-refund-you"><picture>
+<source media="(max-width: 600px)" srcset="cards/art-2-m.svg">
+<img src="cards/art-2.svg" width="49.5%" alt="Article: Bangladesh Bank Cyberattacks: When Banks Must Refund You, Dec 26, 2026">
+</picture></a>
+</p>
+
+<p align="center">
+<a href="https://blog.sourav.com.bd/article/pope-leo-xiv-christmas-ai-warning-what-he-said"><picture>
+<source media="(max-width: 600px)" srcset="cards/art-3-m.svg">
+<img src="cards/art-3.svg" width="49.5%" alt="Article: Pope Leo XIV&#x27;s Christmas AI Warning: What He Actually Said, Dec 25, 2026">
 </picture></a>
 <a href="https://blog.sourav.com.bd/article/coinbase-deposit-bug-corporate-cash-stolen"><picture>
-<source media="(max-width: 600px)" srcset="cards/art-2-m.svg">
-<img src="cards/art-2.svg" width="49.5%" alt="Article: Coinbase Bug Theft: Company Cash Taken, Users Say Safe, Dec 25, 2026">
+<source media="(max-width: 600px)" srcset="cards/art-4-m.svg">
+<img src="cards/art-4.svg" width="49.5%" alt="Article: Coinbase Bug Theft: Company Cash Taken, Users Say Safe, Dec 25, 2026">
 </picture></a>
 </p>
 
 <p align="center">
 <a href="https://blog.sourav.com.bd/article/south-korea-customs-breach-860000-travellers"><picture>
-<source media="(max-width: 600px)" srcset="cards/art-3-m.svg">
-<img src="cards/art-3.svg" width="49.5%" alt="Article: South Korea Customs Breach: 860,000 Travellers&#x27; Data, Dec 25, 2026">
-</picture></a>
-<a href="https://blog.sourav.com.bd/article/altman-federal-ai-agency-proposal-explained"><picture>
-<source media="(max-width: 600px)" srcset="cards/art-4-m.svg">
-<img src="cards/art-4.svg" width="49.5%" alt="Article: Altman Wants a Federal AI Agency: What He Proposed, Dec 25, 2026">
-</picture></a>
-</p>
-
-<p align="center">
-<a href="https://blog.sourav.com.bd/article/bitcoin-near-50-000-before-9-5b-christmas-options-expiry"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-5-m.svg">
-<img src="cards/art-5.svg" width="49.5%" alt="Article: Bitcoin Near $50,000 Before $9.5B Christmas Options Expiry, Dec 24, 2026">
+<img src="cards/art-5.svg" width="49.5%" alt="Article: South Korea Customs Breach: 860,000 Travellers&#x27; Data, Dec 25, 2026">
 </picture></a>
 <a href="https://blog.sourav.com.bd"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-6-m.svg">
