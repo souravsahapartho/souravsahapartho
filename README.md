@@ -74,31 +74,31 @@
 </p>
 
 <p align="center">
-<a href="https://blog.sourav.com.bd/article/japan-mynaportal-hack-300000-people-my-number"><picture>
+<a href="https://blog.sourav.com.bd/article/ai-hack-chinese-payment-firms-caixin-what-we-know"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-1-m.svg">
-<img src="cards/art-1.svg" width="49.5%" alt="Article: Japan Mynaportal Hack: 300,000 People&#x27;s Data May Be Exposed, Dec 27, 2026">
+<img src="cards/art-1.svg" width="49.5%" alt="Article: AI Hack Hits 50+ Chinese Payment Firms: What We Know, Dec 27, 2026">
 </picture></a>
-<a href="https://blog.sourav.com.bd/article/rogers-data-breach-internet-tv-customers-what-to-do"><picture>
+<a href="https://blog.sourav.com.bd/article/japan-mynaportal-hack-300000-people-my-number"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-2-m.svg">
-<img src="cards/art-2.svg" width="49.5%" alt="Article: Rogers Data Breach: What Internet and TV Customers Should Do, Dec 26, 2026">
+<img src="cards/art-2.svg" width="49.5%" alt="Article: Japan Mynaportal Hack: 300,000 People&#x27;s Data May Be Exposed, Dec 27, 2026">
 </picture></a>
 </p>
 
 <p align="center">
-<a href="https://blog.sourav.com.bd/article/nexi-breach-card-data-42000-transactions-cvv"><picture>
+<a href="https://blog.sourav.com.bd/article/rogers-data-breach-internet-tv-customers-what-to-do"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-3-m.svg">
-<img src="cards/art-3.svg" width="49.5%" alt="Article: Nexi Breach: Card Data From 42,000 Payments Stolen, Dec 26, 2026">
+<img src="cards/art-3.svg" width="49.5%" alt="Article: Rogers Data Breach: What Internet and TV Customers Should Do, Dec 26, 2026">
 </picture></a>
-<a href="https://blog.sourav.com.bd/article/bangladesh-bank-cyberattacks-when-banks-must-refund-you"><picture>
+<a href="https://blog.sourav.com.bd/article/nexi-breach-card-data-42000-transactions-cvv"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-4-m.svg">
-<img src="cards/art-4.svg" width="49.5%" alt="Article: Bangladesh Bank Cyberattacks: When Banks Must Refund You, Dec 26, 2026">
+<img src="cards/art-4.svg" width="49.5%" alt="Article: Nexi Breach: Card Data From 42,000 Payments Stolen, Dec 26, 2026">
 </picture></a>
 </p>
 
 <p align="center">
-<a href="https://blog.sourav.com.bd/article/pope-leo-xiv-christmas-ai-warning-what-he-said"><picture>
+<a href="https://blog.sourav.com.bd/article/bangladesh-bank-cyberattacks-when-banks-must-refund-you"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-5-m.svg">
-<img src="cards/art-5.svg" width="49.5%" alt="Article: Pope Leo XIV&#x27;s Christmas AI Warning: What He Actually Said, Dec 25, 2026">
+<img src="cards/art-5.svg" width="49.5%" alt="Article: Bangladesh Bank Cyberattacks: When Banks Must Refund You, Dec 26, 2026">
 </picture></a>
 <a href="https://blog.sourav.com.bd"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-6-m.svg">
