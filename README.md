@@ -74,31 +74,31 @@
 </p>
 
 <p align="center">
-<a href="https://blog.sourav.com.bd/article/axis-bank-cyber-incident-indian-bank-attacks-timeline"><picture>
+<a href="https://blog.sourav.com.bd/article/cacti-flaw-cvss-9-8-unpatched-admin-takeover-on-nginx"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-1-m.svg">
-<img src="cards/art-1.svg" width="49.5%" alt="Article: Axis Bank Reports Cyber Incident as Indian Bank Attacks Mount, Dec 28, 2026">
+<img src="cards/art-1.svg" width="49.5%" alt="Article: Cacti Flaw CVSS 9.8: Unpatched Admin Takeover on nginx, Dec 28, 2026">
 </picture></a>
-<a href="https://blog.sourav.com.bd/article/megaspeed-charged-in-singapore-over-161-84m-of-servers"><picture>
+<a href="https://blog.sourav.com.bd/article/meta-india-meity-automated-takedowns-131-fold-rise"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-2-m.svg">
-<img src="cards/art-2.svg" width="49.5%" alt="Article: Megaspeed Charged in Singapore Over $161.84M of Servers, Dec 28, 2026">
+<img src="cards/art-2.svg" width="49.5%" alt="Article: Meta Faces India Takedown Probe After 131-Fold Jump in Blocks, Dec 28, 2026">
 </picture></a>
 </p>
 
 <p align="center">
-<a href="https://blog.sourav.com.bd/article/china-draft-ai-law-first-review-npc-standing-committee"><picture>
+<a href="https://blog.sourav.com.bd/article/strategy-buys-no-bitcoin-strc-buyback-242-million"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-3-m.svg">
-<img src="cards/art-3.svg" width="49.5%" alt="Article: China Submits Draft AI Law: 81 Articles, First Review Begins, Dec 28, 2026">
+<img src="cards/art-3.svg" width="49.5%" alt="Article: Strategy Buys No Bitcoin, Spends $242.6M on STRC Buyback, Dec 28, 2026">
 </picture></a>
-<a href="https://blog.sourav.com.bd/article/sk-hynix-starts-hbm4e-production-with-8-layer-32gb-stacks"><picture>
+<a href="https://blog.sourav.com.bd/article/springer-nature-offline-nature-springerlink-cyber-incident"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-4-m.svg">
-<img src="cards/art-4.svg" width="49.5%" alt="Article: SK hynix Starts HBM4E Production With 8-Layer 32GB Stacks, Dec 28, 2026">
+<img src="cards/art-4.svg" width="49.5%" alt="Article: Springer Nature Offline: Nature and SpringerLink Still Down, Dec 28, 2026">
 </picture></a>
 </p>
 
 <p align="center">
-<a href="https://blog.sourav.com.bd/article/samsung-chip-unit-hacked-via-supplier-1-625-data-items-leaked"><picture>
+<a href="https://blog.sourav.com.bd/article/samsung-isocell-hpu-200mp-sensor-skips-the-galaxy-s27-ultra"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-5-m.svg">
-<img src="cards/art-5.svg" width="49.5%" alt="Article: Samsung Chip Unit Hacked via Supplier: 1,625 Data Items Leaked, Dec 28, 2026">
+<img src="cards/art-5.svg" width="49.5%" alt="Article: Samsung ISOCELL HPU: 200MP Sensor Skips the Galaxy S27 Ultra, Dec 28, 2026">
 </picture></a>
 <a href="https://blog.sourav.com.bd"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-6-m.svg">
