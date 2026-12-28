@@ -74,31 +74,31 @@
 </p>
 
 <p align="center">
-<a href="https://blog.sourav.com.bd/article/bank-of-cyprus-pulls-web-banking-after-suspected-attack"><picture>
+<a href="https://blog.sourav.com.bd/article/trump-wont-sign-chip-export-bill-lets-it-become-law"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-1-m.svg">
-<img src="cards/art-1.svg" width="49.5%" alt="Article: Bank of Cyprus Pulls Web Banking After Suspected Attack, Dec 27, 2026">
+<img src="cards/art-1.svg" width="49.5%" alt="Article: Trump Won&#x27;t Sign Chip Export Bill, but Lets It Become Law, Dec 27, 2026">
 </picture></a>
-<a href="https://blog.sourav.com.bd/article/whatsapp-adds-quantum-resistant-layer-to-one-to-one-chats"><picture>
+<a href="https://blog.sourav.com.bd/article/bank-of-cyprus-pulls-web-banking-after-suspected-attack"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-2-m.svg">
-<img src="cards/art-2.svg" width="49.5%" alt="Article: WhatsApp Adds Quantum-Resistant Layer to One-to-One Chats, Dec 27, 2026">
+<img src="cards/art-2.svg" width="49.5%" alt="Article: Bank of Cyprus Pulls Web Banking After Suspected Attack, Dec 27, 2026">
 </picture></a>
 </p>
 
 <p align="center">
-<a href="https://blog.sourav.com.bd/article/youtube-link-sharing-can-reveal-your-channel-turn-it-off"><picture>
+<a href="https://blog.sourav.com.bd/article/whatsapp-adds-quantum-resistant-layer-to-one-to-one-chats"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-3-m.svg">
-<img src="cards/art-3.svg" width="49.5%" alt="Article: YouTube Link Sharing Can Reveal Your Channel: Turn It Off, Dec 27, 2026">
+<img src="cards/art-3.svg" width="49.5%" alt="Article: WhatsApp Adds Quantum-Resistant Layer to One-to-One Chats, Dec 27, 2026">
 </picture></a>
-<a href="https://blog.sourav.com.bd/article/vodafone-uk-breach-bank-details-of-under-25-000-customers"><picture>
+<a href="https://blog.sourav.com.bd/article/youtube-link-sharing-can-reveal-your-channel-turn-it-off"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-4-m.svg">
-<img src="cards/art-4.svg" width="49.5%" alt="Article: Vodafone UK Breach: Bank Details of Under 25,000 Customers, Dec 27, 2026">
+<img src="cards/art-4.svg" width="49.5%" alt="Article: YouTube Link Sharing Can Reveal Your Channel: Turn It Off, Dec 27, 2026">
 </picture></a>
 </p>
 
 <p align="center">
-<a href="https://blog.sourav.com.bd/article/samsung-display-1100hz-qd-oled-panel-ces-2027"><picture>
+<a href="https://blog.sourav.com.bd/article/vodafone-uk-breach-bank-details-of-under-25-000-customers"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-5-m.svg">
-<img src="cards/art-5.svg" width="49.5%" alt="Article: Samsung Display Shows 1,100Hz QD-OLED Panel Before CES 2027, Dec 27, 2026">
+<img src="cards/art-5.svg" width="49.5%" alt="Article: Vodafone UK Breach: Bank Details of Under 25,000 Customers, Dec 27, 2026">
 </picture></a>
 <a href="https://blog.sourav.com.bd"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-6-m.svg">
