@@ -74,31 +74,31 @@
 </p>
 
 <p align="center">
-<a href="https://blog.sourav.com.bd/article/fca-warns-never-give-ai-agents-bank-login"><picture>
+<a href="https://blog.sourav.com.bd/article/citrix-endpoint-management-cloud-breach-rotate-credentials"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-1-m.svg">
-<img src="cards/art-1.svg" width="49.5%" alt="Article: FCA Warns: Never Give AI Agents Your Bank Login, Dec 29, 2026">
+<img src="cards/art-1.svg" width="49.5%" alt="Article: Citrix Cloud Breach: Rotate Every Endpoint Management Key, Dec 29, 2026">
 </picture></a>
-<a href="https://blog.sourav.com.bd/article/amazon-health-ai-was-talked-into-revealing-its-own-code"><picture>
+<a href="https://blog.sourav.com.bd/article/pentagon-removes-cxmt-1260h-list-ram-prices"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-2-m.svg">
-<img src="cards/art-2.svg" width="49.5%" alt="Article: Amazon Health AI Was Talked Into Revealing Its Own Code, Dec 29, 2026">
+<img src="cards/art-2.svg" width="49.5%" alt="Article: Pentagon Drops Chinese RAM Maker CXMT From Military List, Dec 29, 2026">
 </picture></a>
 </p>
 
 <p align="center">
-<a href="https://blog.sourav.com.bd/article/playstation-privacy-policy-sony-ai-training-personal-data"><picture>
+<a href="https://blog.sourav.com.bd/article/mailcow-sogo-flaw-exploited-update-2026-12b"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-3-m.svg">
-<img src="cards/art-3.svg" width="49.5%" alt="Article: PlayStation Privacy Policy Now Lets Sony Train AI on Your Data, Dec 28, 2026">
+<img src="cards/art-3.svg" width="49.5%" alt="Article: mailcow SOGo Flaw Exploited: Update to 2026-12b Now, Dec 29, 2026">
 </picture></a>
-<a href="https://blog.sourav.com.bd/article/north-korean-hackers-used-four-ai-chatbots-in-crypto-theft"><picture>
+<a href="https://blog.sourav.com.bd/article/fake-bitget-wallet-ai-tools-pypi-private-key-theft"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-4-m.svg">
-<img src="cards/art-4.svg" width="49.5%" alt="Article: North Korean Hackers Used Four AI Chatbots in Crypto Theft, Dec 28, 2026">
+<img src="cards/art-4.svg" width="49.5%" alt="Article: Fake Bitget Wallet AI Tools on PyPI Stole Private Keys, Dec 29, 2026">
 </picture></a>
 </p>
 
 <p align="center">
-<a href="https://blog.sourav.com.bd/article/amazon-bedrock-managed-agents-openai-codex-preview-explained"><picture>
+<a href="https://blog.sourav.com.bd/article/fca-warns-never-give-ai-agents-bank-login"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-5-m.svg">
-<img src="cards/art-5.svg" width="49.5%" alt="Article: Bedrock Managed Agents for OpenAI: What AWS Is Offering, Dec 28, 2026">
+<img src="cards/art-5.svg" width="49.5%" alt="Article: FCA Warns: Never Give AI Agents Your Bank Login, Dec 29, 2026">
 </picture></a>
 <a href="https://blog.sourav.com.bd"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-6-m.svg">
