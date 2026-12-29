@@ -74,31 +74,31 @@
 </p>
 
 <p align="center">
-<a href="https://blog.sourav.com.bd/article/ai-ceos-testify-house-committee-9-february"><picture>
+<a href="https://blog.sourav.com.bd/article/galaxy-buds-3-pro-and-4-pro-now-work-as-us-hearing-aids"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-1-m.svg">
-<img src="cards/art-1.svg" width="49.5%" alt="Article: Five AI CEOs to Testify in Congress on 9 February, Dec 29, 2026">
+<img src="cards/art-1.svg" width="49.5%" alt="Article: Galaxy Buds 3 Pro and 4 Pro Now Work as US Hearing Aids, Dec 29, 2026">
 </picture></a>
-<a href="https://blog.sourav.com.bd/article/wyoming-cyberattack-emergency-national-guard-data-stolen"><picture>
+<a href="https://blog.sourav.com.bd/article/judge-blocks-coinbase-kalshi-bitnomial-stock-perpetuals"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-2-m.svg">
-<img src="cards/art-2.svg" width="49.5%" alt="Article: Wyoming Cyberattack Emergency: Guard Called, Data Stolen, Dec 29, 2026">
+<img src="cards/art-2.svg" width="49.5%" alt="Article: Judge Blocks Coinbase and Kalshi Stock Perpetuals, Dec 29, 2026">
 </picture></a>
 </p>
 
 <p align="center">
-<a href="https://blog.sourav.com.bd/article/singapore-pools-endowus-ihh-three-breaches-one-day"><picture>
+<a href="https://blog.sourav.com.bd/article/qemu-flaw-cve-2026-137688-why-hosts-force-vps-restarts"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-3-m.svg">
-<img src="cards/art-3.svg" width="49.5%" alt="Article: Singapore Pools, Endowus, IHH: Three Breaches in One Day, Dec 29, 2026">
+<img src="cards/art-3.svg" width="49.5%" alt="Article: QEMU Flaw CVE-2026-137688: Why Hosts Force VPS Restarts, Dec 29, 2026">
 </picture></a>
-<a href="https://blog.sourav.com.bd/article/polymarket-bets-before-cuba-strikes-what-the-data-shows"><picture>
+<a href="https://blog.sourav.com.bd/article/starlink-dish-hacked-by-two-students-spacex-paid-100-000"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-4-m.svg">
-<img src="cards/art-4.svg" width="49.5%" alt="Article: Polymarket Bets Before Cuba Strikes: What the Data Shows, Dec 29, 2026">
+<img src="cards/art-4.svg" width="49.5%" alt="Article: Starlink Dish Hacked by Two Students; SpaceX Paid $100,000, Dec 29, 2026">
 </picture></a>
 </p>
 
 <p align="center">
-<a href="https://blog.sourav.com.bd/article/north-korea-s-record-6-9bn-crypto-theft-what-seoul-says"><picture>
+<a href="https://blog.sourav.com.bd/article/ai-ceos-testify-house-committee-9-february"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-5-m.svg">
-<img src="cards/art-5.svg" width="49.5%" alt="Article: North Korea&#x27;s Record $6.9bn Crypto Theft: What Seoul Says, Dec 29, 2026">
+<img src="cards/art-5.svg" width="49.5%" alt="Article: Five AI CEOs to Testify in Congress on 9 February, Dec 29, 2026">
 </picture></a>
 <a href="https://blog.sourav.com.bd"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-6-m.svg">
