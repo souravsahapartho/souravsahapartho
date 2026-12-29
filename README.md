@@ -74,31 +74,31 @@
 </p>
 
 <p align="center">
-<a href="https://blog.sourav.com.bd/article/citrix-endpoint-management-cloud-breach-rotate-credentials"><picture>
+<a href="https://blog.sourav.com.bd/article/ai-ceos-testify-house-committee-9-february"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-1-m.svg">
-<img src="cards/art-1.svg" width="49.5%" alt="Article: Citrix Cloud Breach: Rotate Every Endpoint Management Key, Dec 29, 2026">
+<img src="cards/art-1.svg" width="49.5%" alt="Article: Five AI CEOs to Testify in Congress on 9 February, Dec 29, 2026">
 </picture></a>
-<a href="https://blog.sourav.com.bd/article/pentagon-removes-cxmt-1260h-list-ram-prices"><picture>
+<a href="https://blog.sourav.com.bd/article/wyoming-cyberattack-emergency-national-guard-data-stolen"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-2-m.svg">
-<img src="cards/art-2.svg" width="49.5%" alt="Article: Pentagon Drops Chinese RAM Maker CXMT From Military List, Dec 29, 2026">
+<img src="cards/art-2.svg" width="49.5%" alt="Article: Wyoming Cyberattack Emergency: Guard Called, Data Stolen, Dec 29, 2026">
 </picture></a>
 </p>
 
 <p align="center">
-<a href="https://blog.sourav.com.bd/article/mailcow-sogo-flaw-exploited-update-2026-12b"><picture>
+<a href="https://blog.sourav.com.bd/article/singapore-pools-endowus-ihh-three-breaches-one-day"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-3-m.svg">
-<img src="cards/art-3.svg" width="49.5%" alt="Article: mailcow SOGo Flaw Exploited: Update to 2026-12b Now, Dec 29, 2026">
+<img src="cards/art-3.svg" width="49.5%" alt="Article: Singapore Pools, Endowus, IHH: Three Breaches in One Day, Dec 29, 2026">
 </picture></a>
-<a href="https://blog.sourav.com.bd/article/fake-bitget-wallet-ai-tools-pypi-private-key-theft"><picture>
+<a href="https://blog.sourav.com.bd/article/polymarket-bets-before-cuba-strikes-what-the-data-shows"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-4-m.svg">
-<img src="cards/art-4.svg" width="49.5%" alt="Article: Fake Bitget Wallet AI Tools on PyPI Stole Private Keys, Dec 29, 2026">
+<img src="cards/art-4.svg" width="49.5%" alt="Article: Polymarket Bets Before Cuba Strikes: What the Data Shows, Dec 29, 2026">
 </picture></a>
 </p>
 
 <p align="center">
-<a href="https://blog.sourav.com.bd/article/fca-warns-never-give-ai-agents-bank-login"><picture>
+<a href="https://blog.sourav.com.bd/article/north-korea-s-record-6-9bn-crypto-theft-what-seoul-says"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-5-m.svg">
-<img src="cards/art-5.svg" width="49.5%" alt="Article: FCA Warns: Never Give AI Agents Your Bank Login, Dec 29, 2026">
+<img src="cards/art-5.svg" width="49.5%" alt="Article: North Korea&#x27;s Record $6.9bn Crypto Theft: What Seoul Says, Dec 29, 2026">
 </picture></a>
 <a href="https://blog.sourav.com.bd"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-6-m.svg">
