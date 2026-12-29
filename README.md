@@ -74,31 +74,31 @@
 </p>
 
 <p align="center">
-<a href="https://blog.sourav.com.bd/article/cacti-flaw-cvss-9-8-unpatched-admin-takeover-on-nginx"><picture>
+<a href="https://blog.sourav.com.bd/article/fca-warns-never-give-ai-agents-bank-login"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-1-m.svg">
-<img src="cards/art-1.svg" width="49.5%" alt="Article: Cacti Flaw CVSS 9.8: Unpatched Admin Takeover on nginx, Dec 28, 2026">
+<img src="cards/art-1.svg" width="49.5%" alt="Article: FCA Warns: Never Give AI Agents Your Bank Login, Dec 29, 2026">
 </picture></a>
-<a href="https://blog.sourav.com.bd/article/meta-india-meity-automated-takedowns-131-fold-rise"><picture>
+<a href="https://blog.sourav.com.bd/article/amazon-health-ai-was-talked-into-revealing-its-own-code"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-2-m.svg">
-<img src="cards/art-2.svg" width="49.5%" alt="Article: Meta Faces India Takedown Probe After 131-Fold Jump in Blocks, Dec 28, 2026">
+<img src="cards/art-2.svg" width="49.5%" alt="Article: Amazon Health AI Was Talked Into Revealing Its Own Code, Dec 29, 2026">
 </picture></a>
 </p>
 
 <p align="center">
-<a href="https://blog.sourav.com.bd/article/strategy-buys-no-bitcoin-strc-buyback-242-million"><picture>
+<a href="https://blog.sourav.com.bd/article/playstation-privacy-policy-sony-ai-training-personal-data"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-3-m.svg">
-<img src="cards/art-3.svg" width="49.5%" alt="Article: Strategy Buys No Bitcoin, Spends $242.6M on STRC Buyback, Dec 28, 2026">
+<img src="cards/art-3.svg" width="49.5%" alt="Article: PlayStation Privacy Policy Now Lets Sony Train AI on Your Data, Dec 28, 2026">
 </picture></a>
-<a href="https://blog.sourav.com.bd/article/springer-nature-offline-nature-springerlink-cyber-incident"><picture>
+<a href="https://blog.sourav.com.bd/article/north-korean-hackers-used-four-ai-chatbots-in-crypto-theft"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-4-m.svg">
-<img src="cards/art-4.svg" width="49.5%" alt="Article: Springer Nature Offline: Nature and SpringerLink Still Down, Dec 28, 2026">
+<img src="cards/art-4.svg" width="49.5%" alt="Article: North Korean Hackers Used Four AI Chatbots in Crypto Theft, Dec 28, 2026">
 </picture></a>
 </p>
 
 <p align="center">
-<a href="https://blog.sourav.com.bd/article/samsung-isocell-hpu-200mp-sensor-skips-the-galaxy-s27-ultra"><picture>
+<a href="https://blog.sourav.com.bd/article/amazon-bedrock-managed-agents-openai-codex-preview-explained"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-5-m.svg">
-<img src="cards/art-5.svg" width="49.5%" alt="Article: Samsung ISOCELL HPU: 200MP Sensor Skips the Galaxy S27 Ultra, Dec 28, 2026">
+<img src="cards/art-5.svg" width="49.5%" alt="Article: Bedrock Managed Agents for OpenAI: What AWS Is Offering, Dec 28, 2026">
 </picture></a>
 <a href="https://blog.sourav.com.bd"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-6-m.svg">
