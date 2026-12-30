@@ -74,31 +74,31 @@
 </p>
 
 <p align="center">
-<a href="https://blog.sourav.com.bd/article/meta-ai-chief-alexandr-wang-apologises-for-leaked-remarks"><picture>
+<a href="https://blog.sourav.com.bd/article/bunkerbuster-linux-ipv6-bug-lets-traffic-slip-past-firewalls"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-1-m.svg">
-<img src="cards/art-1.svg" width="49.5%" alt="Article: Meta AI Chief Alexandr Wang Apologises for Leaked Remarks, Dec 30, 2026">
+<img src="cards/art-1.svg" width="49.5%" alt="Article: BunkerBuster: Linux IPv6 Bug Lets Traffic Slip Past Firewalls, Dec 30, 2026">
 </picture></a>
-<a href="https://blog.sourav.com.bd/article/glibc-output-charset-root-bug-cve-2026-136270-patch-linux"><picture>
+<a href="https://blog.sourav.com.bd/article/openssh-10-7-record-bug-fixes-ssh-keygen-default-ecdsa-p-384"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-2-m.svg">
-<img src="cards/art-2.svg" width="49.5%" alt="Article: glibc Root Bug CVE-2026-136270: Which Linux Systems Need a Patch, Dec 29, 2026">
+<img src="cards/art-2.svg" width="49.5%" alt="Article: OpenSSH 10.7: Record Bug Fixes and a New Default Key, Dec 30, 2026">
 </picture></a>
 </p>
 
 <p align="center">
-<a href="https://blog.sourav.com.bd/article/galaxy-buds-3-pro-and-4-pro-now-work-as-us-hearing-aids"><picture>
+<a href="https://blog.sourav.com.bd/article/spacex-lunarlink-605-satellite-moon-network-fcc"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-3-m.svg">
-<img src="cards/art-3.svg" width="49.5%" alt="Article: Galaxy Buds 3 Pro and 4 Pro Now Work as US Hearing Aids, Dec 29, 2026">
+<img src="cards/art-3.svg" width="49.5%" alt="Article: SpaceX Lunarlink: 605 Satellites Planned for the Moon, Dec 30, 2026">
 </picture></a>
-<a href="https://blog.sourav.com.bd/article/judge-blocks-coinbase-kalshi-bitnomial-stock-perpetuals"><picture>
+<a href="https://blog.sourav.com.bd/article/meta-ai-chief-alexandr-wang-apologises-for-leaked-remarks"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-4-m.svg">
-<img src="cards/art-4.svg" width="49.5%" alt="Article: Judge Blocks Coinbase and Kalshi Stock Perpetuals, Dec 29, 2026">
+<img src="cards/art-4.svg" width="49.5%" alt="Article: Meta AI Chief Alexandr Wang Apologises for Leaked Remarks, Dec 30, 2026">
 </picture></a>
 </p>
 
 <p align="center">
-<a href="https://blog.sourav.com.bd/article/qemu-flaw-cve-2026-137688-why-hosts-force-vps-restarts"><picture>
+<a href="https://blog.sourav.com.bd/article/glibc-output-charset-root-bug-cve-2026-136270-patch-linux"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-5-m.svg">
-<img src="cards/art-5.svg" width="49.5%" alt="Article: QEMU Flaw CVE-2026-137688: Why Hosts Force VPS Restarts, Dec 29, 2026">
+<img src="cards/art-5.svg" width="49.5%" alt="Article: glibc Root Bug CVE-2026-136270: Which Linux Systems Need a Patch, Dec 29, 2026">
 </picture></a>
 <a href="https://blog.sourav.com.bd"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-6-m.svg">
