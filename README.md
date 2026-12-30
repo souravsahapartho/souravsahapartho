@@ -23,8 +23,8 @@
 
 <p align="center">
 <picture>
-<source media="(max-width: 600px)" srcset="cards/wrapped-2026-4fd5afde-m.svg">
-<img src="cards/wrapped-2026-b49333de.svg" width="100%" alt="2026 Wrapped (Jan 1 - Dec 29, 2026): 4,562 contributions, 235 active days, longest streak 39 days, peak month July with 741, busiest day Dec 13, 2026 with 124. Developer type: The Streak Machine.">
+<source media="(max-width: 600px)" srcset="cards/wrapped-2026-64c5e651-m.svg">
+<img src="cards/wrapped-2026-57f0acfb.svg" width="100%" alt="2026 Wrapped (Jan 1 - Dec 30, 2026): 4,562 contributions, 235 active days, longest streak 39 days, peak month July with 741, busiest day Dec 13, 2026 with 124. Developer type: The Streak Machine.">
 </picture>
 </p>
 
