@@ -74,31 +74,31 @@
 </p>
 
 <p align="center">
-<a href="https://blog.sourav.com.bd/article/coinbase-87-5-million-solana-deposit-bug-explained"><picture>
+<a href="https://blog.sourav.com.bd/article/us-agencies-name-four-encryption-types-to-fix-now"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-1-m.svg">
-<img src="cards/art-1.svg" width="49.5%" alt="Article: Coinbase Confirms $87.5M Loss From Solana Deposit Bug, Dec 30, 2026">
+<img src="cards/art-1.svg" width="49.5%" alt="Article: US Agencies Name Four Encryption Types to Fix Now, Dec 30, 2026">
 </picture></a>
-<a href="https://blog.sourav.com.bd/article/snap-350-million-settlement-states-snapchat-teen-changes"><picture>
+<a href="https://blog.sourav.com.bd/article/ubiquiti-unifi-os-login-bypass-update-6-1-13"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-2-m.svg">
-<img src="cards/art-2.svg" width="49.5%" alt="Article: Snap Pays $350M to States, Adds Teen Limits on Snapchat, Dec 30, 2026">
+<img src="cards/art-2.svg" width="49.5%" alt="Article: UniFi OS Login Bypass and 9 Flaws: Update to 6.1.13, Dec 30, 2026">
 </picture></a>
 </p>
 
 <p align="center">
-<a href="https://blog.sourav.com.bd/article/apache-software-foundation-breach-public-syncope-demo"><picture>
+<a href="https://blog.sourav.com.bd/article/death-bets-act-signed-what-polymarket-and-kalshi-can-t-list"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-3-m.svg">
-<img src="cards/art-3.svg" width="49.5%" alt="Article: Apache Foundation Breach Began at a Public Syncope Demo, Dec 30, 2026">
+<img src="cards/art-3.svg" width="49.5%" alt="Article: Death Bets Act Signed: What Polymarket and Kalshi Can&#x27;t List, Dec 30, 2026">
 </picture></a>
-<a href="https://blog.sourav.com.bd/article/oracle-lines-up-15-7b-broadcom-loan-for-openai-chips"><picture>
+<a href="https://blog.sourav.com.bd/article/p7-iphone-infostealer-hides-server-list-in-logo-images"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-4-m.svg">
-<img src="cards/art-4.svg" width="49.5%" alt="Article: Oracle Lines Up $15.7B Broadcom Loan for OpenAI Chips, Dec 30, 2026">
+<img src="cards/art-4.svg" width="49.5%" alt="Article: P7 iPhone Malware Hides Server List in Nike, Facebook Logos, Dec 30, 2026">
 </picture></a>
 </p>
 
 <p align="center">
-<a href="https://blog.sourav.com.bd/article/asian-bank-cyberattacks-20-million-transfers-slower-banking-2027"><picture>
+<a href="https://blog.sourav.com.bd/article/spacex-used-claude-to-train-grok-nyt-report-timeline"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-5-m.svg">
-<img src="cards/art-5.svg" width="49.5%" alt="Article: Asian Bank Hacks Moved $20M: What Changes for Customers, Dec 30, 2026">
+<img src="cards/art-5.svg" width="49.5%" alt="Article: SpaceX Used Claude to Train Grok for a Year, NYT Says, Dec 30, 2026">
 </picture></a>
 <a href="https://blog.sourav.com.bd"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-6-m.svg">
