@@ -74,31 +74,31 @@
 </p>
 
 <p align="center">
-<a href="https://blog.sourav.com.bd/article/us-agencies-name-four-encryption-types-to-fix-now"><picture>
+<a href="https://blog.sourav.com.bd/article/california-under-16-feed-law-starts-1-jan-after-judge-ruling"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-1-m.svg">
-<img src="cards/art-1.svg" width="49.5%" alt="Article: US Agencies Name Four Encryption Types to Fix Now, Dec 30, 2026">
+<img src="cards/art-1.svg" width="49.5%" alt="Article: California Under-16 Feed Law Starts 1 Jan After Judge Ruling, Dec 31, 2026">
+</picture></a>
+<a href="https://blog.sourav.com.bd/article/37signals-leaks-76-000-basecamp-and-hey-accounts"><picture>
+<source media="(max-width: 600px)" srcset="cards/art-2-m.svg">
+<img src="cards/art-2.svg" width="49.5%" alt="Article: 37signals Leaks 76,000 Basecamp and HEY Accounts, Dec 31, 2026">
+</picture></a>
+</p>
+
+<p align="center">
+<a href="https://blog.sourav.com.bd/article/us-agencies-name-four-encryption-types-to-fix-now"><picture>
+<source media="(max-width: 600px)" srcset="cards/art-3-m.svg">
+<img src="cards/art-3.svg" width="49.5%" alt="Article: US Agencies Name Four Encryption Types to Fix Now, Dec 30, 2026">
 </picture></a>
 <a href="https://blog.sourav.com.bd/article/ubiquiti-unifi-os-login-bypass-update-6-1-13"><picture>
-<source media="(max-width: 600px)" srcset="cards/art-2-m.svg">
-<img src="cards/art-2.svg" width="49.5%" alt="Article: UniFi OS Login Bypass and 9 Flaws: Update to 6.1.13, Dec 30, 2026">
+<source media="(max-width: 600px)" srcset="cards/art-4-m.svg">
+<img src="cards/art-4.svg" width="49.5%" alt="Article: UniFi OS Login Bypass and 9 Flaws: Update to 6.1.13, Dec 30, 2026">
 </picture></a>
 </p>
 
 <p align="center">
 <a href="https://blog.sourav.com.bd/article/death-bets-act-signed-what-polymarket-and-kalshi-can-t-list"><picture>
-<source media="(max-width: 600px)" srcset="cards/art-3-m.svg">
-<img src="cards/art-3.svg" width="49.5%" alt="Article: Death Bets Act Signed: What Polymarket and Kalshi Can&#x27;t List, Dec 30, 2026">
-</picture></a>
-<a href="https://blog.sourav.com.bd/article/p7-iphone-infostealer-hides-server-list-in-logo-images"><picture>
-<source media="(max-width: 600px)" srcset="cards/art-4-m.svg">
-<img src="cards/art-4.svg" width="49.5%" alt="Article: P7 iPhone Malware Hides Server List in Nike, Facebook Logos, Dec 30, 2026">
-</picture></a>
-</p>
-
-<p align="center">
-<a href="https://blog.sourav.com.bd/article/spacex-used-claude-to-train-grok-nyt-report-timeline"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-5-m.svg">
-<img src="cards/art-5.svg" width="49.5%" alt="Article: SpaceX Used Claude to Train Grok for a Year, NYT Says, Dec 30, 2026">
+<img src="cards/art-5.svg" width="49.5%" alt="Article: Death Bets Act Signed: What Polymarket and Kalshi Can&#x27;t List, Dec 30, 2026">
 </picture></a>
 <a href="https://blog.sourav.com.bd"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-6-m.svg">
