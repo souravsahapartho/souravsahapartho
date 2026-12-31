@@ -74,31 +74,31 @@
 </p>
 
 <p align="center">
-<a href="https://blog.sourav.com.bd/article/amodei-says-anthropic-dodged-hacks-vows-security-first-in-2027"><picture>
+<a href="https://blog.sourav.com.bd/article/fcc-approves-starcloud-88000-orbital-data-center-satellites"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-1-m.svg">
-<img src="cards/art-1.svg" width="49.5%" alt="Article: Amodei Says Anthropic Dodged Hacks, Vows Security First in 2027, Dec 31, 2026">
+<img src="cards/art-1.svg" width="49.5%" alt="Article: FCC Approves Starcloud&#x27;s 88,000 Data Center Satellites, Dec 31, 2026">
 </picture></a>
-<a href="https://blog.sourav.com.bd/article/vail-resorts-leak-8-9-million-emails-added-to-have-i-been-pwned"><picture>
+<a href="https://blog.sourav.com.bd/article/openai-desktop-app-sent-code-changes-analytics-off-bug"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-2-m.svg">
-<img src="cards/art-2.svg" width="49.5%" alt="Article: Vail Resorts Leak: 8.9 Million Emails Added to Have I Been Pwned, Dec 31, 2026">
+<img src="cards/art-2.svg" width="49.5%" alt="Article: OpenAI Desktop App Sent Users&#x27; Code Changes With Analytics Off, Dec 31, 2026">
 </picture></a>
 </p>
 
 <p align="center">
-<a href="https://blog.sourav.com.bd/article/france-shuts-passport-and-id-site-after-titres-data-breach"><picture>
+<a href="https://blog.sourav.com.bd/article/virginia-declares-cyber-emergency-fifth-us-state-in-december"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-3-m.svg">
-<img src="cards/art-3.svg" width="49.5%" alt="Article: France Shuts Passport and ID Site After Titres Data Breach, Dec 31, 2026">
+<img src="cards/art-3.svg" width="49.5%" alt="Article: Virginia Declares Cyber Emergency, Fifth US State in December, Dec 31, 2026">
 </picture></a>
-<a href="https://blog.sourav.com.bd/article/bitcoin-above-50000-waystone-quantum-plan-revision"><picture>
+<a href="https://blog.sourav.com.bd/article/claude-users-sue-anthropic-umber-finch-class-action"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-4-m.svg">
-<img src="cards/art-4.svg" width="49.5%" alt="Article: Bitcoin Tops $50,000 as Quantum Plan Drops Contested Rule, Dec 31, 2026">
+<img src="cards/art-4.svg" width="49.5%" alt="Article: Claude Users Sue Anthropic Over Umber Finch Device Check, Dec 31, 2026">
 </picture></a>
 </p>
 
 <p align="center">
-<a href="https://blog.sourav.com.bd/article/crypto-hack-losses-hit-a-record-9bn-in-2026-data-shows"><picture>
+<a href="https://blog.sourav.com.bd/article/grok-5-beta-launches-spacex-scores-60-claude-opus-5-6-65"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-5-m.svg">
-<img src="cards/art-5.svg" width="49.5%" alt="Article: Crypto Hack Losses Hit a Record $9bn in 2026, Data Shows, Dec 31, 2026">
+<img src="cards/art-5.svg" width="49.5%" alt="Article: Grok 5 Beta Launches: SpaceX Scores 60, Claude Opus 5.6 65, Dec 31, 2026">
 </picture></a>
 <a href="https://blog.sourav.com.bd"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-6-m.svg">
