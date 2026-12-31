@@ -74,31 +74,31 @@
 </p>
 
 <p align="center">
-<a href="https://blog.sourav.com.bd/article/california-under-16-feed-law-starts-1-jan-after-judge-ruling"><picture>
+<a href="https://blog.sourav.com.bd/article/connected-vehicle-security-act-chinese-cars-software-ban-2042"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-1-m.svg">
-<img src="cards/art-1.svg" width="49.5%" alt="Article: California Under-16 Feed Law Starts 1 Jan After Judge Ruling, Dec 31, 2026">
+<img src="cards/art-1.svg" width="49.5%" alt="Article: US Law Bans Chinese Cars and Their Software Until 2042, Dec 31, 2026">
 </picture></a>
-<a href="https://blog.sourav.com.bd/article/37signals-leaks-76-000-basecamp-and-hey-accounts"><picture>
+<a href="https://blog.sourav.com.bd/article/zoho-breach-two-employee-accounts-customer-records-copied"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-2-m.svg">
-<img src="cards/art-2.svg" width="49.5%" alt="Article: 37signals Leaks 76,000 Basecamp and HEY Accounts, Dec 31, 2026">
+<img src="cards/art-2.svg" width="49.5%" alt="Article: Zoho Says Hackers Copied Customer Records via Two Staff Accounts, Dec 31, 2026">
 </picture></a>
 </p>
 
 <p align="center">
-<a href="https://blog.sourav.com.bd/article/us-agencies-name-four-encryption-types-to-fix-now"><picture>
+<a href="https://blog.sourav.com.bd/article/woolworths-cyber-attacks-a1-billion-lost-sales-timeline"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-3-m.svg">
-<img src="cards/art-3.svg" width="49.5%" alt="Article: US Agencies Name Four Encryption Types to Fix Now, Dec 30, 2026">
+<img src="cards/art-3.svg" width="49.5%" alt="Article: Woolworths Says Cyber-Attacks Cost It A$1 Billion in Sales, Dec 31, 2026">
 </picture></a>
-<a href="https://blog.sourav.com.bd/article/ubiquiti-unifi-os-login-bypass-update-6-1-13"><picture>
+<a href="https://blog.sourav.com.bd/article/california-under-16-feed-law-starts-1-jan-after-judge-ruling"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-4-m.svg">
-<img src="cards/art-4.svg" width="49.5%" alt="Article: UniFi OS Login Bypass and 9 Flaws: Update to 6.1.13, Dec 30, 2026">
+<img src="cards/art-4.svg" width="49.5%" alt="Article: California Under-16 Feed Law Starts 1 Jan After Judge Ruling, Dec 31, 2026">
 </picture></a>
 </p>
 
 <p align="center">
-<a href="https://blog.sourav.com.bd/article/death-bets-act-signed-what-polymarket-and-kalshi-can-t-list"><picture>
+<a href="https://blog.sourav.com.bd/article/37signals-leaks-76-000-basecamp-and-hey-accounts"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-5-m.svg">
-<img src="cards/art-5.svg" width="49.5%" alt="Article: Death Bets Act Signed: What Polymarket and Kalshi Can&#x27;t List, Dec 30, 2026">
+<img src="cards/art-5.svg" width="49.5%" alt="Article: 37signals Leaks 76,000 Basecamp and HEY Accounts, Dec 31, 2026">
 </picture></a>
 <a href="https://blog.sourav.com.bd"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-6-m.svg">
