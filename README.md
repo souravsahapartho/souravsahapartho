@@ -74,31 +74,31 @@
 </p>
 
 <p align="center">
-<a href="https://blog.sourav.com.bd/article/connected-vehicle-security-act-chinese-cars-software-ban-2042"><picture>
+<a href="https://blog.sourav.com.bd/article/amodei-says-anthropic-dodged-hacks-vows-security-first-in-2027"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-1-m.svg">
-<img src="cards/art-1.svg" width="49.5%" alt="Article: US Law Bans Chinese Cars and Their Software Until 2042, Dec 31, 2026">
+<img src="cards/art-1.svg" width="49.5%" alt="Article: Amodei Says Anthropic Dodged Hacks, Vows Security First in 2027, Dec 31, 2026">
 </picture></a>
-<a href="https://blog.sourav.com.bd/article/zoho-breach-two-employee-accounts-customer-records-copied"><picture>
+<a href="https://blog.sourav.com.bd/article/vail-resorts-leak-8-9-million-emails-added-to-have-i-been-pwned"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-2-m.svg">
-<img src="cards/art-2.svg" width="49.5%" alt="Article: Zoho Says Hackers Copied Customer Records via Two Staff Accounts, Dec 31, 2026">
+<img src="cards/art-2.svg" width="49.5%" alt="Article: Vail Resorts Leak: 8.9 Million Emails Added to Have I Been Pwned, Dec 31, 2026">
 </picture></a>
 </p>
 
 <p align="center">
-<a href="https://blog.sourav.com.bd/article/woolworths-cyber-attacks-a1-billion-lost-sales-timeline"><picture>
+<a href="https://blog.sourav.com.bd/article/france-shuts-passport-and-id-site-after-titres-data-breach"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-3-m.svg">
-<img src="cards/art-3.svg" width="49.5%" alt="Article: Woolworths Says Cyber-Attacks Cost It A$1 Billion in Sales, Dec 31, 2026">
+<img src="cards/art-3.svg" width="49.5%" alt="Article: France Shuts Passport and ID Site After Titres Data Breach, Dec 31, 2026">
 </picture></a>
-<a href="https://blog.sourav.com.bd/article/california-under-16-feed-law-starts-1-jan-after-judge-ruling"><picture>
+<a href="https://blog.sourav.com.bd/article/bitcoin-above-50000-waystone-quantum-plan-revision"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-4-m.svg">
-<img src="cards/art-4.svg" width="49.5%" alt="Article: California Under-16 Feed Law Starts 1 Jan After Judge Ruling, Dec 31, 2026">
+<img src="cards/art-4.svg" width="49.5%" alt="Article: Bitcoin Tops $50,000 as Quantum Plan Drops Contested Rule, Dec 31, 2026">
 </picture></a>
 </p>
 
 <p align="center">
-<a href="https://blog.sourav.com.bd/article/37signals-leaks-76-000-basecamp-and-hey-accounts"><picture>
+<a href="https://blog.sourav.com.bd/article/crypto-hack-losses-hit-a-record-9bn-in-2026-data-shows"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-5-m.svg">
-<img src="cards/art-5.svg" width="49.5%" alt="Article: 37signals Leaks 76,000 Basecamp and HEY Accounts, Dec 31, 2026">
+<img src="cards/art-5.svg" width="49.5%" alt="Article: Crypto Hack Losses Hit a Record $9bn in 2026, Data Shows, Dec 31, 2026">
 </picture></a>
 <a href="https://blog.sourav.com.bd"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-6-m.svg">
