@@ -74,31 +74,31 @@
 </p>
 
 <p align="center">
-<a href="https://blog.sourav.com.bd/article/fcc-approves-starcloud-88000-orbital-data-center-satellites"><picture>
+<a href="https://blog.sourav.com.bd/article/datadog-leaked-employee-credentials-partner-api-keys-exposed"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-1-m.svg">
-<img src="cards/art-1.svg" width="49.5%" alt="Article: FCC Approves Starcloud&#x27;s 88,000 Data Center Satellites, Dec 31, 2026">
+<img src="cards/art-1.svg" width="49.5%" alt="Article: Datadog Says Leaked Employee Login Exposed Partner Data, Jan 1, 2027">
 </picture></a>
-<a href="https://blog.sourav.com.bd/article/openai-desktop-app-sent-code-changes-analytics-off-bug"><picture>
+<a href="https://blog.sourav.com.bd/article/fcc-approves-starcloud-88000-orbital-data-center-satellites"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-2-m.svg">
-<img src="cards/art-2.svg" width="49.5%" alt="Article: OpenAI Desktop App Sent Users&#x27; Code Changes With Analytics Off, Dec 31, 2026">
+<img src="cards/art-2.svg" width="49.5%" alt="Article: FCC Approves Starcloud&#x27;s 88,000 Data Center Satellites, Dec 31, 2026">
 </picture></a>
 </p>
 
 <p align="center">
-<a href="https://blog.sourav.com.bd/article/virginia-declares-cyber-emergency-fifth-us-state-in-december"><picture>
+<a href="https://blog.sourav.com.bd/article/openai-desktop-app-sent-code-changes-analytics-off-bug"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-3-m.svg">
-<img src="cards/art-3.svg" width="49.5%" alt="Article: Virginia Declares Cyber Emergency, Fifth US State in December, Dec 31, 2026">
+<img src="cards/art-3.svg" width="49.5%" alt="Article: OpenAI Desktop App Sent Users&#x27; Code Changes With Analytics Off, Dec 31, 2026">
 </picture></a>
-<a href="https://blog.sourav.com.bd/article/claude-users-sue-anthropic-umber-finch-class-action"><picture>
+<a href="https://blog.sourav.com.bd/article/virginia-declares-cyber-emergency-fifth-us-state-in-december"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-4-m.svg">
-<img src="cards/art-4.svg" width="49.5%" alt="Article: Claude Users Sue Anthropic Over Umber Finch Device Check, Dec 31, 2026">
+<img src="cards/art-4.svg" width="49.5%" alt="Article: Virginia Declares Cyber Emergency, Fifth US State in December, Dec 31, 2026">
 </picture></a>
 </p>
 
 <p align="center">
-<a href="https://blog.sourav.com.bd/article/grok-5-beta-launches-spacex-scores-60-claude-opus-5-6-65"><picture>
+<a href="https://blog.sourav.com.bd/article/claude-users-sue-anthropic-umber-finch-class-action"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-5-m.svg">
-<img src="cards/art-5.svg" width="49.5%" alt="Article: Grok 5 Beta Launches: SpaceX Scores 60, Claude Opus 5.6 65, Dec 31, 2026">
+<img src="cards/art-5.svg" width="49.5%" alt="Article: Claude Users Sue Anthropic Over Umber Finch Device Check, Dec 31, 2026">
 </picture></a>
 <a href="https://blog.sourav.com.bd"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-6-m.svg">
