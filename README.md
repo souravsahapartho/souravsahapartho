@@ -74,31 +74,31 @@
 </p>
 
 <p align="center">
-<a href="https://blog.sourav.com.bd/article/projectdiscovery-nuclei-signed-templates-nuclei-action-secrets-leak"><picture>
+<a href="https://blog.sourav.com.bd/article/jeffries-calls-for-a-pause-on-advanced-ai-models"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-1-m.svg">
-<img src="cards/art-1.svg" width="49.5%" alt="Article: ProjectDiscovery Breach: Signed Nuclei Templates Carried Stealers, Jan 1, 2027">
+<img src="cards/art-1.svg" width="49.5%" alt="Article: Jeffries Calls for a Pause on Advanced AI Models, Jan 1, 2027">
 </picture></a>
-<a href="https://blog.sourav.com.bd/article/meta-to-pay-texas-150-million-over-cambridge-analytica"><picture>
+<a href="https://blog.sourav.com.bd/article/binance-wallet-suspends-relay-bridge-security-incident"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-2-m.svg">
-<img src="cards/art-2.svg" width="49.5%" alt="Article: Meta to Pay Texas $150 Million Over Cambridge Analytica, Jan 1, 2027">
+<img src="cards/art-2.svg" width="49.5%" alt="Article: Binance Wallet Suspends Relay Bridge After Security Incident, Jan 1, 2027">
 </picture></a>
 </p>
 
 <p align="center">
-<a href="https://blog.sourav.com.bd/article/zapier-looker-breach-rotate-credentials-in-zap-steps"><picture>
+<a href="https://blog.sourav.com.bd/article/plaud-breach-recordings-and-ai-summaries-accessed-in-aws-hack"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-3-m.svg">
-<img src="cards/art-3.svg" width="49.5%" alt="Article: Zapier Breach: Treat Keys Typed Into Zap Steps as Exposed, Jan 1, 2027">
+<img src="cards/art-3.svg" width="49.5%" alt="Article: Plaud Breach: Recordings and AI Summaries Accessed in AWS Hack, Jan 1, 2027">
 </picture></a>
-<a href="https://blog.sourav.com.bd/article/foxit-admin-console-breach-revoke-entra-client-secret"><picture>
+<a href="https://blog.sourav.com.bd/article/whatsapp-sim-binding-starts-in-india-who-is-affected-and-who-is-not"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-4-m.svg">
-<img src="cards/art-4.svg" width="49.5%" alt="Article: Foxit Breach: Stolen Entra App Secrets Used in 100 Tenants, Jan 1, 2027">
+<img src="cards/art-4.svg" width="49.5%" alt="Article: WhatsApp SIM Binding Starts in India: Who Is Affected and Who Is Not, Jan 1, 2027">
 </picture></a>
 </p>
 
 <p align="center">
-<a href="https://blog.sourav.com.bd/article/anthropic-admits-sending-claude-chat-titles-to-sift"><picture>
+<a href="https://blog.sourav.com.bd/article/google-raises-pixel-11-prices-pro-now-1-199-1tb-up-350"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-5-m.svg">
-<img src="cards/art-5.svg" width="49.5%" alt="Article: Anthropic Admits Sending Claude Chat Titles to Sift, Jan 1, 2027">
+<img src="cards/art-5.svg" width="49.5%" alt="Article: Google Raises Pixel 11 Prices: Pro Now $1,199, 1TB Up $350, Jan 1, 2027">
 </picture></a>
 <a href="https://blog.sourav.com.bd"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-6-m.svg">
