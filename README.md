@@ -16,15 +16,15 @@
 
 <details>
 <summary><picture>
-<source media="(max-width: 600px)" srcset="cards/wrapped-2026-button-454097f8-m.svg">
-<img src="cards/wrapped-2026-button-1ca2b3a4.svg" width="94%" align="middle" alt="2026 Wrapped: my year in code. 4,563 contributions. Click to open or close.">
+<source media="(max-width: 600px)" srcset="cards/wrapped-2027-button-6e92950e-m.svg">
+<img src="cards/wrapped-2027-button-b682dd7c.svg" width="94%" align="middle" alt="2027 Wrapped: my year in code. 81 contributions. Click to open or close.">
 </picture></summary>
 <br>
 
 <p align="center">
 <picture>
-<source media="(max-width: 600px)" srcset="cards/wrapped-2026-4ec5b3b8-m.svg">
-<img src="cards/wrapped-2026-5241cb40.svg" width="100%" alt="2026 Wrapped (Jan 1 - Dec 31, 2026): 4,563 contributions, 236 active days, longest streak 39 days, peak month July with 741, busiest day Dec 13, 2026 with 124. Developer type: The Streak Machine.">
+<source media="(max-width: 600px)" srcset="cards/wrapped-2027-116f82f5-m.svg">
+<img src="cards/wrapped-2027-f8ad453b.svg" width="100%" alt="2027 Wrapped (Jan 1 - Jan 1, 2027): 81 contributions, 1 active days, longest streak 1 days, peak month January with 81, busiest day Jan 1, 2027 with 81. Developer type: The Sprinter.">
 </picture>
 </p>
 
@@ -62,7 +62,7 @@
 <p align="center">
 <picture>
 <source media="(max-width: 600px)" srcset="cards/activity-m.svg">
-<img src="cards/activity.svg" width="100%" alt="Section: Activity Contributions per month, Feb 2026 to Jan 2027: 4492 in total. Current streak 1 days, longest 39, 240 active days, busiest day Dec 13, 2026 with 124 contributions. Languages across my repositories: HTML 35.0%, JavaScript 20.2%, TypeScript 11.6%, Dart 10.4%, Python 10.1%, CSS 9.2%, C++ 2.2%, Other 1.4% (bytes of code). Contribution graph for the last year in red: 4687 contributions in the last year, 5448 all time.">
+<img src="cards/activity.svg" width="100%" alt="Section: Activity Contributions per month, Feb 2026 to Jan 2027: 4572 in total. Current streak 2 days, longest 39, 241 active days, busiest day Dec 13, 2026 with 124 contributions. Languages across my repositories: HTML 35.1%, JavaScript 20.2%, TypeScript 11.5%, Dart 10.4%, Python 10.1%, CSS 9.2%, C++ 2.2%, Other 1.4% (bytes of code). Contribution graph for the last year in red: 4767 contributions in the last year, 5528 all time.">
 </picture>
 </p>
 
@@ -74,31 +74,31 @@
 </p>
 
 <p align="center">
-<a href="https://blog.sourav.com.bd/article/jeffries-calls-for-a-pause-on-advanced-ai-models"><picture>
+<a href="https://blog.sourav.com.bd/article/france-wants-its-under-15-social-media-ban-live-on-1-april"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-1-m.svg">
-<img src="cards/art-1.svg" width="49.5%" alt="Article: Jeffries Calls for a Pause on Advanced AI Models, Jan 1, 2027">
+<img src="cards/art-1.svg" width="49.5%" alt="Article: France Wants Its Under-15 Social Media Ban Live on 1 April, Jan 1, 2027">
 </picture></a>
-<a href="https://blog.sourav.com.bd/article/binance-wallet-suspends-relay-bridge-security-incident"><picture>
+<a href="https://blog.sourav.com.bd/article/california-digital-age-assurance-act-phones-share-age-range-apps"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-2-m.svg">
-<img src="cards/art-2.svg" width="49.5%" alt="Article: Binance Wallet Suspends Relay Bridge After Security Incident, Jan 1, 2027">
+<img src="cards/art-2.svg" width="49.5%" alt="Article: California Law Makes Phones Share Your Age Range With Apps, Jan 1, 2027">
 </picture></a>
 </p>
 
 <p align="center">
-<a href="https://blog.sourav.com.bd/article/plaud-breach-recordings-and-ai-summaries-accessed-in-aws-hack"><picture>
+<a href="https://blog.sourav.com.bd/article/android-quantum-safe-app-encryption-android-12-january-2027"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-3-m.svg">
-<img src="cards/art-3.svg" width="49.5%" alt="Article: Plaud Breach: Recordings and AI Summaries Accessed in AWS Hack, Jan 1, 2027">
+<img src="cards/art-3.svg" width="49.5%" alt="Article: Android Gets Quantum-Safe App Encryption on Android 12+ in January, Jan 1, 2027">
 </picture></a>
-<a href="https://blog.sourav.com.bd/article/whatsapp-sim-binding-starts-in-india-who-is-affected-and-who-is-not"><picture>
+<a href="https://blog.sourav.com.bd/article/jeffries-calls-for-a-pause-on-advanced-ai-models"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-4-m.svg">
-<img src="cards/art-4.svg" width="49.5%" alt="Article: WhatsApp SIM Binding Starts in India: Who Is Affected and Who Is Not, Jan 1, 2027">
+<img src="cards/art-4.svg" width="49.5%" alt="Article: Jeffries Calls for a Pause on Advanced AI Models, Jan 1, 2027">
 </picture></a>
 </p>
 
 <p align="center">
-<a href="https://blog.sourav.com.bd/article/google-raises-pixel-11-prices-pro-now-1-199-1tb-up-350"><picture>
+<a href="https://blog.sourav.com.bd/article/binance-wallet-suspends-relay-bridge-security-incident"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-5-m.svg">
-<img src="cards/art-5.svg" width="49.5%" alt="Article: Google Raises Pixel 11 Prices: Pro Now $1,199, 1TB Up $350, Jan 1, 2027">
+<img src="cards/art-5.svg" width="49.5%" alt="Article: Binance Wallet Suspends Relay Bridge After Security Incident, Jan 1, 2027">
 </picture></a>
 <a href="https://blog.sourav.com.bd"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-6-m.svg">
