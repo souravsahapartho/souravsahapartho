@@ -74,31 +74,31 @@
 </p>
 
 <p align="center">
-<a href="https://blog.sourav.com.bd/article/france-wants-its-under-15-social-media-ban-live-on-1-april"><picture>
+<a href="https://blog.sourav.com.bd/article/us-startups-record-618-5-billion-2026-ai-80-percent"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-1-m.svg">
-<img src="cards/art-1.svg" width="49.5%" alt="Article: France Wants Its Under-15 Social Media Ban Live on 1 April, Jan 1, 2027">
+<img src="cards/art-1.svg" width="49.5%" alt="Article: US Startups Raised a Record $618.5B in 2026, 80% to AI, Jan 2, 2027">
 </picture></a>
-<a href="https://blog.sourav.com.bd/article/california-digital-age-assurance-act-phones-share-age-range-apps"><picture>
+<a href="https://blog.sourav.com.bd/article/asus-touchpad-driver-flaw-cve-2026-137719-removal-tool-keep-laptop"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-2-m.svg">
-<img src="cards/art-2.svg" width="49.5%" alt="Article: California Law Makes Phones Share Your Age Range With Apps, Jan 1, 2027">
+<img src="cards/art-2.svg" width="49.5%" alt="Article: ASUS Says Old Laptops With a Touchpad Flaw Can Stay in Use, Jan 2, 2027">
 </picture></a>
 </p>
 
 <p align="center">
-<a href="https://blog.sourav.com.bd/article/android-quantum-safe-app-encryption-android-12-january-2027"><picture>
+<a href="https://blog.sourav.com.bd/article/us-ai-chip-export-law-ecma-becomes-law-without-trump-signature"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-3-m.svg">
-<img src="cards/art-3.svg" width="49.5%" alt="Article: Android Gets Quantum-Safe App Encryption on Android 12+ in January, Jan 1, 2027">
+<img src="cards/art-3.svg" width="49.5%" alt="Article: US AI Chip Export Bill Becomes Law Without Trump&#x27;s Signature, Jan 2, 2027">
 </picture></a>
-<a href="https://blog.sourav.com.bd/article/jeffries-calls-for-a-pause-on-advanced-ai-models"><picture>
+<a href="https://blog.sourav.com.bd/article/bitcoin-falls-below-47000-us-israel-strikes-iran"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-4-m.svg">
-<img src="cards/art-4.svg" width="49.5%" alt="Article: Jeffries Calls for a Pause on Advanced AI Models, Jan 1, 2027">
+<img src="cards/art-4.svg" width="49.5%" alt="Article: Bitcoin Falls Below $47,000 After US-Israel Strikes on Iran, Jan 2, 2027">
 </picture></a>
 </p>
 
 <p align="center">
-<a href="https://blog.sourav.com.bd/article/binance-wallet-suspends-relay-bridge-security-incident"><picture>
+<a href="https://blog.sourav.com.bd/article/france-wants-its-under-15-social-media-ban-live-on-1-april"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-5-m.svg">
-<img src="cards/art-5.svg" width="49.5%" alt="Article: Binance Wallet Suspends Relay Bridge After Security Incident, Jan 1, 2027">
+<img src="cards/art-5.svg" width="49.5%" alt="Article: France Wants Its Under-15 Social Media Ban Live on 1 April, Jan 1, 2027">
 </picture></a>
 <a href="https://blog.sourav.com.bd"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-6-m.svg">
