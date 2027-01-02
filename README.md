@@ -74,31 +74,31 @@
 </p>
 
 <p align="center">
-<a href="https://blog.sourav.com.bd/article/us-startups-record-618-5-billion-2026-ai-80-percent"><picture>
+<a href="https://blog.sourav.com.bd/article/23-900-whatsapp-business-keys-stolen-cloudsek-says"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-1-m.svg">
-<img src="cards/art-1.svg" width="49.5%" alt="Article: US Startups Raised a Record $618.5B in 2026, 80% to AI, Jan 2, 2027">
+<img src="cards/art-1.svg" width="49.5%" alt="Article: 23,900 WhatsApp Business Keys Stolen, CloudSEK Says, Jan 2, 2027">
 </picture></a>
-<a href="https://blog.sourav.com.bd/article/asus-touchpad-driver-flaw-cve-2026-137719-removal-tool-keep-laptop"><picture>
+<a href="https://blog.sourav.com.bd/article/alby-confirms-bitcoin-stolen-from-cloud-wallets-hubs-told-to-stop"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-2-m.svg">
-<img src="cards/art-2.svg" width="49.5%" alt="Article: ASUS Says Old Laptops With a Touchpad Flaw Can Stay in Use, Jan 2, 2027">
+<img src="cards/art-2.svg" width="49.5%" alt="Article: Alby Confirms Bitcoin Stolen From Cloud Wallets, Hubs Told to Stop, Jan 2, 2027">
 </picture></a>
 </p>
 
 <p align="center">
-<a href="https://blog.sourav.com.bd/article/us-ai-chip-export-law-ecma-becomes-law-without-trump-signature"><picture>
+<a href="https://blog.sourav.com.bd/article/iran-s-internet-falls-to-2-as-us-israeli-strikes-resume"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-3-m.svg">
-<img src="cards/art-3.svg" width="49.5%" alt="Article: US AI Chip Export Bill Becomes Law Without Trump&#x27;s Signature, Jan 2, 2027">
+<img src="cards/art-3.svg" width="49.5%" alt="Article: Iran&#x27;s Internet Falls to 2% as US-Israeli Strikes Resume, Jan 2, 2027">
 </picture></a>
-<a href="https://blog.sourav.com.bd/article/bitcoin-falls-below-47000-us-israel-strikes-iran"><picture>
+<a href="https://blog.sourav.com.bd/article/gmail-ends-pop-fetching-gmailify-check-if-affected"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-4-m.svg">
-<img src="cards/art-4.svg" width="49.5%" alt="Article: Bitcoin Falls Below $47,000 After US-Israel Strikes on Iran, Jan 2, 2027">
+<img src="cards/art-4.svg" width="49.5%" alt="Article: Gmail Ends POP Fetching and Gmailify: What to Do Now, Jan 2, 2027">
 </picture></a>
 </p>
 
 <p align="center">
-<a href="https://blog.sourav.com.bd/article/france-wants-its-under-15-social-media-ban-live-on-1-april"><picture>
+<a href="https://blog.sourav.com.bd/article/whatsapp-mac-metadata-study-symbolic-software-what-it-logs"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-5-m.svg">
-<img src="cards/art-5.svg" width="49.5%" alt="Article: France Wants Its Under-15 Social Media Ban Live on 1 April, Jan 1, 2027">
+<img src="cards/art-5.svg" width="49.5%" alt="Article: WhatsApp for Mac Logs More Than You Think, Study Finds, Jan 2, 2027">
 </picture></a>
 <a href="https://blog.sourav.com.bd"><picture>
 <source media="(max-width: 600px)" srcset="cards/art-6-m.svg">
